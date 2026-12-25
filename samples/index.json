@@ -1430,5 +1430,105 @@
   "file": "transformers-archetypes/trf-006-gunner-sample.pdf",
   "title": "The Gunner",
   "author": "Aiman Sterling"
+ },
+ "TRF-007-Guard": {
+  "file": "transformers-archetypes/trf-007-guard-sample.pdf",
+  "title": "The Guard",
+  "author": "Aiman Sterling"
+ },
+ "TRF-008-Duelist": {
+  "file": "transformers-archetypes/trf-008-duelist-sample.pdf",
+  "title": "The Duelist",
+  "author": "Aiman Sterling"
+ },
+ "TRF-009-Flyer": {
+  "file": "transformers-archetypes/trf-009-flyer-sample.pdf",
+  "title": "The Flyer",
+  "author": "Aiman Sterling"
+ },
+ "TRF-010-Interceptor": {
+  "file": "transformers-archetypes/trf-010-interceptor-sample.pdf",
+  "title": "The Interceptor",
+  "author": "Aiman Sterling"
+ },
+ "TRF-011-Courier": {
+  "file": "transformers-archetypes/trf-011-courier-sample.pdf",
+  "title": "The Courier",
+  "author": "Aiman Sterling"
+ },
+ "TRF-012-Spotter": {
+  "file": "transformers-archetypes/trf-012-spotter-sample.pdf",
+  "title": "The Spotter",
+  "author": "Aiman Sterling"
+ },
+ "TRF-013-Scientist": {
+  "file": "transformers-archetypes/trf-013-scientist-sample.pdf",
+  "title": "The Scientist",
+  "author": "Aiman Sterling"
+ },
+ "TRF-014-Medic": {
+  "file": "transformers-archetypes/trf-014-medic-sample.pdf",
+  "title": "The Medic",
+  "author": "Aiman Sterling"
+ },
+ "TRF-015-Inventor": {
+  "file": "transformers-archetypes/trf-015-inventor-sample.pdf",
+  "title": "The Inventor",
+  "author": "Aiman Sterling"
+ },
+ "TRF-016-Archivist": {
+  "file": "transformers-archetypes/trf-016-archivist-sample.pdf",
+  "title": "The Archivist",
+  "author": "Aiman Sterling"
+ },
+ "TRF-017-Spy": {
+  "file": "transformers-archetypes/trf-017-spy-sample.pdf",
+  "title": "The Spy",
+  "author": "Aiman Sterling"
+ },
+ "TRF-018-Saboteur": {
+  "file": "transformers-archetypes/trf-018-saboteur-sample.pdf",
+  "title": "The Saboteur",
+  "author": "Aiman Sterling"
+ },
+ "TRF-019-Communicator": {
+  "file": "transformers-archetypes/trf-019-communicator-sample.pdf",
+  "title": "The Communicator",
+  "author": "Aiman Sterling"
+ },
+ "TRF-020-Tracker": {
+  "file": "transformers-archetypes/trf-020-tracker-sample.pdf",
+  "title": "The Tracker",
+  "author": "Aiman Sterling"
+ },
+ "TRF-021-Engineer": {
+  "file": "transformers-archetypes/trf-021-engineer-sample.pdf",
+  "title": "The Engineer",
+  "author": "Aiman Sterling"
+ },
+ "TRF-022-Hauler": {
+  "file": "transformers-archetypes/trf-022-hauler-sample.pdf",
+  "title": "The Hauler",
+  "author": "Aiman Sterling"
+ },
+ "TRF-023-Mechanic": {
+  "file": "transformers-archetypes/trf-023-mechanic-sample.pdf",
+  "title": "The Mechanic",
+  "author": "Aiman Sterling"
+ },
+ "TRF-024-Quartermaster": {
+  "file": "transformers-archetypes/trf-024-quartermaster-sample.pdf",
+  "title": "The Quartermaster",
+  "author": "Aiman Sterling"
+ },
+ "TRF-025-Traitor": {
+  "file": "transformers-archetypes/trf-025-traitor-sample.pdf",
+  "title": "The Traitor",
+  "author": "Aiman Sterling"
+ },
+ "TRF-026-Fanatic": {
+  "file": "transformers-archetypes/trf-026-fanatic-sample.pdf",
+  "title": "The Fanatic",
+  "author": "Aiman Sterling"
  }
 }
