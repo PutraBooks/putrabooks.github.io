@@ -930,5 +930,105 @@
   "file": "smurfs-archetypes/smf-012-clockmaker-sample.pdf",
   "title": "The Clockmaker",
   "author": "Aiman Sterling"
+ },
+ "SMF-013-Gardener": {
+  "file": "smurfs-archetypes/smf-013-gardener-sample.pdf",
+  "title": "The Gardener",
+  "author": "Aiman Sterling"
+ },
+ "SMF-014-Fisherman": {
+  "file": "smurfs-archetypes/smf-014-fisherman-sample.pdf",
+  "title": "The Fisherman",
+  "author": "Aiman Sterling"
+ },
+ "SMF-015-Miner": {
+  "file": "smurfs-archetypes/smf-015-miner-sample.pdf",
+  "title": "The Miner",
+  "author": "Aiman Sterling"
+ },
+ "SMF-016-Scholar": {
+  "file": "smurfs-archetypes/smf-016-scholar-sample.pdf",
+  "title": "The Scholar",
+  "author": "Aiman Sterling"
+ },
+ "SMF-017-Teacher": {
+  "file": "smurfs-archetypes/smf-017-teacher-sample.pdf",
+  "title": "The Teacher",
+  "author": "Aiman Sterling"
+ },
+ "SMF-018-Astronomer": {
+  "file": "smurfs-archetypes/smf-018-astronomer-sample.pdf",
+  "title": "The Astronomer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-019-Cartographer": {
+  "file": "smurfs-archetypes/smf-019-cartographer-sample.pdf",
+  "title": "The Cartographer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-020-Linguist": {
+  "file": "smurfs-archetypes/smf-020-linguist-sample.pdf",
+  "title": "The Linguist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-021-Mathematician": {
+  "file": "smurfs-archetypes/smf-021-mathematician-sample.pdf",
+  "title": "The Mathematician",
+  "author": "Aiman Sterling"
+ },
+ "SMF-022-Healer": {
+  "file": "smurfs-archetypes/smf-022-healer-sample.pdf",
+  "title": "The Healer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-023-Herbalist": {
+  "file": "smurfs-archetypes/smf-023-herbalist-sample.pdf",
+  "title": "The Herbalist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-024-Alchemist": {
+  "file": "smurfs-archetypes/smf-024-alchemist-sample.pdf",
+  "title": "The Alchemist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-025-Inventor": {
+  "file": "smurfs-archetypes/smf-025-inventor-sample.pdf",
+  "title": "The Inventor",
+  "author": "Aiman Sterling"
+ },
+ "SMF-026-Engineer": {
+  "file": "smurfs-archetypes/smf-026-engineer-sample.pdf",
+  "title": "The Engineer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-027-Judge": {
+  "file": "smurfs-archetypes/smf-027-judge-sample.pdf",
+  "title": "The Judge",
+  "author": "Aiman Sterling"
+ },
+ "SMF-028-Philosopher": {
+  "file": "smurfs-archetypes/smf-028-philosopher-sample.pdf",
+  "title": "The Philosopher",
+  "author": "Aiman Sterling"
+ },
+ "SMF-029-Skeptic": {
+  "file": "smurfs-archetypes/smf-029-skeptic-sample.pdf",
+  "title": "The Skeptic",
+  "author": "Aiman Sterling"
+ },
+ "SMF-030-Analyst": {
+  "file": "smurfs-archetypes/smf-030-analyst-sample.pdf",
+  "title": "The Analyst",
+  "author": "Aiman Sterling"
+ },
+ "SMF-031-Strategist": {
+  "file": "smurfs-archetypes/smf-031-strategist-sample.pdf",
+  "title": "The Strategist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-032-Librarian": {
+  "file": "smurfs-archetypes/smf-032-librarian-sample.pdf",
+  "title": "The Librarian",
+  "author": "Aiman Sterling"
  }
 }
