@@ -1330,5 +1330,105 @@
   "file": "smurfs-archetypes/smf-092-forgetter-sample.pdf",
   "title": "The Forgetter",
   "author": "Aiman Sterling"
+ },
+ "SMF-093-Made": {
+  "file": "smurfs-archetypes/smf-093-made-sample.pdf",
+  "title": "The Made",
+  "author": "Aiman Sterling"
+ },
+ "SMF-094-Second": {
+  "file": "smurfs-archetypes/smf-094-second-sample.pdf",
+  "title": "The Second",
+  "author": "Aiman Sterling"
+ },
+ "SMF-095-Elder-Woman": {
+  "file": "smurfs-archetypes/smf-095-elder-woman-sample.pdf",
+  "title": "The Elder Woman",
+  "author": "Aiman Sterling"
+ },
+ "SMF-096-Grove-Leader": {
+  "file": "smurfs-archetypes/smf-096-grove-leader-sample.pdf",
+  "title": "The Grove Leader",
+  "author": "Aiman Sterling"
+ },
+ "SMF-097-Bright": {
+  "file": "smurfs-archetypes/smf-097-bright-sample.pdf",
+  "title": "The Bright",
+  "author": "Aiman Sterling"
+ },
+ "SMF-098-Fighter": {
+  "file": "smurfs-archetypes/smf-098-fighter-sample.pdf",
+  "title": "The Fighter",
+  "author": "Aiman Sterling"
+ },
+ "SMF-099-Quiet": {
+  "file": "smurfs-archetypes/smf-099-quiet-sample.pdf",
+  "title": "The Quiet",
+  "author": "Aiman Sterling"
+ },
+ "SMF-100-Turned": {
+  "file": "smurfs-archetypes/smf-100-turned-sample.pdf",
+  "title": "The Turned",
+  "author": "Aiman Sterling"
+ },
+ "SMF-101-Wizard": {
+  "file": "smurfs-archetypes/smf-101-wizard-sample.pdf",
+  "title": "The Wizard",
+  "author": "Aiman Sterling"
+ },
+ "SMF-102-Familiar": {
+  "file": "smurfs-archetypes/smf-102-familiar-sample.pdf",
+  "title": "The Familiar",
+  "author": "Aiman Sterling"
+ },
+ "SMF-103-Witch": {
+  "file": "smurfs-archetypes/smf-103-witch-sample.pdf",
+  "title": "The Witch",
+  "author": "Aiman Sterling"
+ },
+ "SMF-104-Elder-Wizard": {
+  "file": "smurfs-archetypes/smf-104-elder-wizard-sample.pdf",
+  "title": "The Elder Wizard",
+  "author": "Aiman Sterling"
+ },
+ "SMF-105-Apprentice": {
+  "file": "smurfs-archetypes/smf-105-apprentice-sample.pdf",
+  "title": "The Apprentice",
+  "author": "Aiman Sterling"
+ },
+ "SMF-106-Rival-Witch": {
+  "file": "smurfs-archetypes/smf-106-rival-witch-sample.pdf",
+  "title": "The Rival Witch",
+  "author": "Aiman Sterling"
+ },
+ "TRF-001-Commander": {
+  "file": "transformers-archetypes/trf-001-commander-sample.pdf",
+  "title": "The Commander",
+  "author": "Aiman Sterling"
+ },
+ "TRF-002-Lieutenant": {
+  "file": "transformers-archetypes/trf-002-lieutenant-sample.pdf",
+  "title": "The Lieutenant",
+  "author": "Aiman Sterling"
+ },
+ "TRF-003-Warlord": {
+  "file": "transformers-archetypes/trf-003-warlord-sample.pdf",
+  "title": "The Warlord",
+  "author": "Aiman Sterling"
+ },
+ "TRF-004-Councilor": {
+  "file": "transformers-archetypes/trf-004-councilor-sample.pdf",
+  "title": "The Councilor",
+  "author": "Aiman Sterling"
+ },
+ "TRF-005-Warrior": {
+  "file": "transformers-archetypes/trf-005-warrior-sample.pdf",
+  "title": "The Warrior",
+  "author": "Aiman Sterling"
+ },
+ "TRF-006-Gunner": {
+  "file": "transformers-archetypes/trf-006-gunner-sample.pdf",
+  "title": "The Gunner",
+  "author": "Aiman Sterling"
  }
 }
