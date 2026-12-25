@@ -81,3 +81,5 @@ the fulfillment runbook `Documents/carousell-order-fulfillment.md`).
 - Folder hashes are unique random 12-hex values per book.
 - QR codes: ISO standard, error correction level M, black on white, RGB mode.
 - The QR for a book never changes; the same QR serves every future buyer of that book.
+
+- `art/the-captain/the-captain-cover.jpg` — The Captain (Avengers-Archetypes #1) cover art, 25 Dec 2026.
