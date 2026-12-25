@@ -635,5 +635,100 @@
  },
  "XMA-048-SURVEYOR": {
   "file": "mutant-archetypes/xma-048-surveyor-sample.pdf"
+ },
+ "BOOK": {
+  "file": "other-samples/book-sample.pdf",
+  "title": "The Dark Mysteries of Houska Castle",
+  "author": "Aiden Nightfall"
+ },
+ "THE-DARK-MYSTERIES-OF-HASHIMA-ISLAND": {
+  "file": "the-dark-mysteries/the-dark-mysteries-of-hashima-island-sample.pdf",
+  "title": "The Dark Mysteries of Hashima Island",
+  "author": "Aiden Nightfall"
+ },
+ "THE-DARK-MYSTERIES-OF-HERCULANEUM": {
+  "file": "the-dark-mysteries/the-dark-mysteries-of-herculaneum-sample.pdf",
+  "title": "The Dark Mysteries of Herculaneum",
+  "author": "Aiden Nightfall"
+ },
+ "THE-DARK-MYSTERIES-OF-HOIA-BACIU-FOREST": {
+  "file": "the-dark-mysteries/the-dark-mysteries-of-hoia-baciu-forest-sample.pdf",
+  "title": "The Dark Mysteries of Hoia Baciu Forest",
+  "author": "Aiden Nightfall"
+ },
+ "THE-DARK-MYSTERIES-OF-HOUSKA-CASTLE": {
+  "file": "the-dark-mysteries/the-dark-mysteries-of-houska-castle-sample.pdf",
+  "title": "The Dark Mysteries of Houska Castle",
+  "author": "Aiden Nightfall"
+ },
+ "THE-DARK-MYSTERIES-OF-LAWANG-SEWU": {
+  "file": "other-samples/the-dark-mysteries-of-lawang-sewu-sample.pdf",
+  "title": "The Dark Mysteries of Lawang Sewu",
+  "author": "Aiden Nightfall"
+ },
+ "THE-DARK-MYSTERIES-OF-LEAP-CASTLE": {
+  "file": "other-samples/the-dark-mysteries-of-leap-castle-sample.pdf",
+  "title": "The Dark Mysteries of Leap Castle",
+  "author": "Aiden Nightfall"
+ },
+ "BAR-001-Younger-Sister": {
+  "file": "barbie-archetypes/bar-001-younger-sister-sample.pdf",
+  "title": "The Younger Sister",
+  "author": "Aiman Sterling"
+ },
+ "BAR-002-Middle-Child": {
+  "file": "barbie-archetypes/bar-002-middle-child-sample.pdf",
+  "title": "The Middle Child",
+  "author": "Aiman Sterling"
+ },
+ "BAR-003-Smallest": {
+  "file": "barbie-archetypes/bar-003-smallest-sample.pdf",
+  "title": "The Smallest",
+  "author": "Aiman Sterling"
+ },
+ "BAR-004-Father": {
+  "file": "barbie-archetypes/bar-004-father-sample.pdf",
+  "title": "The Father",
+  "author": "Aiman Sterling"
+ },
+ "BAR-005-Mother": {
+  "file": "barbie-archetypes/bar-005-mother-sample.pdf",
+  "title": "The Mother",
+  "author": "Aiman Sterling"
+ },
+ "BAR-006-Cousin": {
+  "file": "barbie-archetypes/bar-006-cousin-sample.pdf",
+  "title": "The Cousin",
+  "author": "Aiman Sterling"
+ },
+ "BAR-007-Older-Cousin": {
+  "file": "barbie-archetypes/bar-007-older-cousin-sample.pdf",
+  "title": "The Older Cousin",
+  "author": "Aiman Sterling"
+ },
+ "BAR-008-Best-Friend": {
+  "file": "barbie-archetypes/bar-008-best-friend-sample.pdf",
+  "title": "The Best Friend",
+  "author": "Aiman Sterling"
+ },
+ "BAR-009-Friend's-Husband": {
+  "file": "barbie-archetypes/bar-009-friend-s-husband-sample.pdf",
+  "title": "The Friend's Husband",
+  "author": "Aiman Sterling"
+ },
+ "BAR-010-Steady-One": {
+  "file": "barbie-archetypes/bar-010-steady-one-sample.pdf",
+  "title": "The Steady One",
+  "author": "Aiman Sterling"
+ },
+ "BAR-011-Blunt-One": {
+  "file": "barbie-archetypes/bar-011-blunt-one-sample.pdf",
+  "title": "The Blunt One",
+  "author": "Aiman Sterling"
+ },
+ "BAR-012-Sporty-One": {
+  "file": "barbie-archetypes/bar-012-sporty-one-sample.pdf",
+  "title": "The Sporty One",
+  "author": "Aiman Sterling"
  }
 }
