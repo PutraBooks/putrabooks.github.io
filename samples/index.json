@@ -278,5 +278,125 @@
   "title": "The Parasite",
   "bytes": 641002,
   "file": "dca-027-parasite.pdf"
+ },
+ "DCA-028-Mirror": {
+  "title": "The Mirror",
+  "bytes": 675027,
+  "file": "dca-028-mirror.pdf"
+ },
+ "DCA-029-Hollow": {
+  "title": "The Hollow",
+  "bytes": 528416,
+  "file": "dca-029-hollow.pdf"
+ },
+ "DCA-030-Apostate": {
+  "title": "The Apostate",
+  "bytes": 491745,
+  "file": "dca-030-apostate.pdf"
+ },
+ "DCA-031-Addict": {
+  "title": "The Addict",
+  "bytes": 535141,
+  "file": "dca-031-addict.pdf"
+ },
+ "DCA-032-Renegade": {
+  "title": "The Renegade",
+  "bytes": 737699,
+  "file": "dca-032-renegade.pdf"
+ },
+ "DCA-033-Protege": {
+  "title": "The Protege",
+  "bytes": 583772,
+  "file": "dca-033-protege.pdf"
+ },
+ "DCA-034-Confidant": {
+  "title": "The Confidant",
+  "bytes": 518967,
+  "file": "dca-034-confidant.pdf"
+ },
+ "DCA-035-Chronicler": {
+  "title": "The Chronicler",
+  "bytes": 752191,
+  "file": "dca-035-chronicler.pdf"
+ },
+ "DCA-036-Companion": {
+  "title": "The Companion",
+  "bytes": 598032,
+  "file": "dca-036-companion.pdf"
+ },
+ "DCA-037-Handler": {
+  "title": "The Handler",
+  "bytes": 563139,
+  "file": "dca-037-handler.pdf"
+ },
+ "DCA-038-Successor": {
+  "title": "The Successor",
+  "bytes": 576097,
+  "file": "dca-038-successor.pdf"
+ },
+ "DCA-039-Bystander": {
+  "title": "The Bystander",
+  "bytes": 544219,
+  "file": "dca-039-bystander.pdf"
+ },
+ "DCA-040-Benefactor": {
+  "title": "The Benefactor",
+  "bytes": 789204,
+  "file": "dca-040-benefactor.pdf"
+ },
+ "DCA-041-Surveyor": {
+  "title": "The Surveyor",
+  "bytes": 226043,
+  "file": "dca-041-surveyor.pdf"
+ },
+ "LLORONA-FIXED": {
+  "title": "The Dark Mysteries of La Llorona",
+  "bytes": 3043942,
+  "file": "llorona-fixed.pdf"
+ },
+ "XMA-018-Waif": {
+  "title": "The Waif",
+  "bytes": 799385,
+  "file": "xma-018-waif.pdf"
+ },
+ "XMA-023-Refugee": {
+  "title": "The Refugee",
+  "bytes": 924468,
+  "file": "xma-023-refugee.pdf"
+ },
+ "XMA-024-Prophet": {
+  "title": "The Prophet",
+  "bytes": 432919,
+  "file": "xma-024-prophet.pdf"
+ },
+ "XMA-041-Counterpart": {
+  "title": "The Counterpart",
+  "bytes": 1056855,
+  "file": "xma-041-counterpart.pdf"
+ },
+ "XMA-044-Apprentice": {
+  "title": "The Apprentice",
+  "bytes": 697797,
+  "file": "xma-044-apprentice.pdf"
+ },
+ "XMA-045-Quartermaster": {
+  "title": "The Quartermaster",
+  "bytes": 444078,
+  "file": "xma-045-quartermaster.pdf"
+ },
+ "XMA-046-Interpreter": {
+  "title": "The Interpreter",
+  "bytes": 205492,
+  "file": "xma-046-interpreter.pdf"
+ },
+ "XMA-047-Registrar": {
+  "title": "The Registrar",
+  "bytes": 308448,
+  "file": "xma-047-registrar.pdf"
+ },
+ "XMA-048-Surveyor": {
+  "title": "The Surveyor",
+  "bytes": 780343,
+  "file": "xma-048-surveyor.pdf"
  }
 }
