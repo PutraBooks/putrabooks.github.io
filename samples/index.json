@@ -1030,5 +1030,105 @@
   "file": "smurfs-archetypes/smf-032-librarian-sample.pdf",
   "title": "The Librarian",
   "author": "Aiman Sterling"
+ },
+ "SMF-033-Trickster": {
+  "file": "smurfs-archetypes/smf-033-trickster-sample.pdf",
+  "title": "The Trickster",
+  "author": "Aiman Sterling"
+ },
+ "SMF-034-Grouch": {
+  "file": "smurfs-archetypes/smf-034-grouch-sample.pdf",
+  "title": "The Grouch",
+  "author": "Aiman Sterling"
+ },
+ "SMF-035-Worrier": {
+  "file": "smurfs-archetypes/smf-035-worrier-sample.pdf",
+  "title": "The Worrier",
+  "author": "Aiman Sterling"
+ },
+ "SMF-036-Braggart": {
+  "file": "smurfs-archetypes/smf-036-braggart-sample.pdf",
+  "title": "The Braggart",
+  "author": "Aiman Sterling"
+ },
+ "SMF-037-Miser": {
+  "file": "smurfs-archetypes/smf-037-miser-sample.pdf",
+  "title": "The Miser",
+  "author": "Aiman Sterling"
+ },
+ "SMF-038-Gossip": {
+  "file": "smurfs-archetypes/smf-038-gossip-sample.pdf",
+  "title": "The Gossip",
+  "author": "Aiman Sterling"
+ },
+ "SMF-039-Dreamer": {
+  "file": "smurfs-archetypes/smf-039-dreamer-sample.pdf",
+  "title": "The Dreamer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-040-Stoic": {
+  "file": "smurfs-archetypes/smf-040-stoic-sample.pdf",
+  "title": "The Stoic",
+  "author": "Aiman Sterling"
+ },
+ "SMF-041-Hothead": {
+  "file": "smurfs-archetypes/smf-041-hothead-sample.pdf",
+  "title": "The Hothead",
+  "author": "Aiman Sterling"
+ },
+ "SMF-042-Optimist": {
+  "file": "smurfs-archetypes/smf-042-optimist-sample.pdf",
+  "title": "The Optimist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-043-Perfectionist": {
+  "file": "smurfs-archetypes/smf-043-perfectionist-sample.pdf",
+  "title": "The Perfectionist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-044-Meddler": {
+  "file": "smurfs-archetypes/smf-044-meddler-sample.pdf",
+  "title": "The Meddler",
+  "author": "Aiman Sterling"
+ },
+ "SMF-045-Peacemaker": {
+  "file": "smurfs-archetypes/smf-045-peacemaker-sample.pdf",
+  "title": "The Peacemaker",
+  "author": "Aiman Sterling"
+ },
+ "SMF-046-Rebel": {
+  "file": "smurfs-archetypes/smf-046-rebel-sample.pdf",
+  "title": "The Rebel",
+  "author": "Aiman Sterling"
+ },
+ "SMF-047-Hermit": {
+  "file": "smurfs-archetypes/smf-047-hermit-sample.pdf",
+  "title": "The Hermit",
+  "author": "Aiman Sterling"
+ },
+ "SMF-048-Bully": {
+  "file": "smurfs-archetypes/smf-048-bully-sample.pdf",
+  "title": "The Bully",
+  "author": "Aiman Sterling"
+ },
+ "SMF-049-Coward": {
+  "file": "smurfs-archetypes/smf-049-coward-sample.pdf",
+  "title": "The Coward",
+  "author": "Aiman Sterling"
+ },
+ "SMF-050-Schemer": {
+  "file": "smurfs-archetypes/smf-050-schemer-sample.pdf",
+  "title": "The Schemer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-051-Idealist": {
+  "file": "smurfs-archetypes/smf-051-idealist-sample.pdf",
+  "title": "The Idealist",
+  "author": "Aiman Sterling"
+ },
+ "SMF-052-Leader": {
+  "file": "smurfs-archetypes/smf-052-leader-sample.pdf",
+  "title": "The Leader",
+  "author": "Aiman Sterling"
  }
 }
