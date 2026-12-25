@@ -352,7 +352,7 @@
  "LLORONA-FIXED": {
   "title": "The Dark Mysteries of La Llorona",
   "bytes": 3043942,
-  "file": "llorona-fixed.pdf"
+  "file": "the-dark-mysteries/llorona-fixed-sample.pdf"
  },
  "XMA-018-Waif": {
   "title": "The Waif",
@@ -398,5 +398,242 @@
   "title": "The Surveyor",
   "bytes": 780343,
   "file": "xma-048-surveyor.pdf"
+ },
+ "AVR-001-CAPTAIN": {
+  "file": "the-archetype-series/avr-001-captain-sample.pdf"
+ },
+ "AVR-002-BOSUN": {
+  "file": "the-archetype-series/avr-002-bosun-sample.pdf"
+ },
+ "AVR-003-SCOUT": {
+  "file": "the-archetype-series/avr-003-scout-sample.pdf"
+ },
+ "AVR-004-MARKSMAN": {
+  "file": "the-archetype-series/avr-004-marksman-sample.pdf"
+ },
+ "AVR-005-BRUISER": {
+  "file": "the-archetype-series/avr-005-bruiser-sample.pdf"
+ },
+ "AVR-006-RIGGER": {
+  "file": "the-archetype-series/avr-006-rigger-sample.pdf"
+ },
+ "AVR-007-SURGEON": {
+  "file": "the-archetype-series/avr-007-surgeon-sample.pdf"
+ },
+ "AVR-008-SIGNALLER": {
+  "file": "the-archetype-series/avr-008-signaller-sample.pdf"
+ },
+ "AVR-009-SHIPWRIGHT": {
+  "file": "the-archetype-series/avr-009-shipwright-sample.pdf"
+ },
+ "AVR-014-CUSTODIAN": {
+  "file": "the-archetype-series/avr-014-custodian-sample.pdf"
+ },
+ "AVR-041-LAMPLIGHTER": {
+  "file": "the-archetype-series/avr-041-lamplighter-sample.pdf"
+ },
+ "AVR-042-CAULKER": {
+  "file": "the-archetype-series/avr-042-caulker-sample.pdf"
+ },
+ "DCA-001-FOUNDLING": {
+  "file": "the-archetype-series/dca-001-foundling-sample.pdf"
+ },
+ "DCA-002-CASTAWAY": {
+  "file": "the-archetype-series/dca-002-castaway-sample.pdf"
+ },
+ "DCA-003-EMISSARY": {
+  "file": "the-archetype-series/dca-003-emissary-sample.pdf"
+ },
+ "DCA-004-PRODIGY": {
+  "file": "the-archetype-series/dca-004-prodigy-sample.pdf"
+ },
+ "DCA-005-NIGHTWATCH": {
+  "file": "the-archetype-series/dca-005-nightwatch-sample.pdf"
+ },
+ "DCA-006-DETECTIVE": {
+  "file": "the-archetype-series/dca-006-detective-sample.pdf"
+ },
+ "DCA-007-SENTINEL": {
+  "file": "the-archetype-series/dca-007-sentinel-sample.pdf"
+ },
+ "DCA-008-MARSHAL": {
+  "file": "the-archetype-series/dca-008-marshal-sample.pdf"
+ },
+ "DCA-009-RANGER": {
+  "file": "the-archetype-series/dca-009-ranger-sample.pdf"
+ },
+ "DCA-010-CONSTABLE": {
+  "file": "the-archetype-series/dca-010-constable-sample.pdf"
+ },
+ "DCA-011-CORONER": {
+  "file": "the-archetype-series/dca-011-coroner-sample.pdf"
+ },
+ "DCA-012-PARAGON": {
+  "file": "the-archetype-series/dca-012-paragon-sample.pdf"
+ },
+ "DCA-013-BULWARK": {
+  "file": "the-archetype-series/dca-013-bulwark-sample.pdf"
+ },
+ "DCA-014-DYNAMO": {
+  "file": "the-archetype-series/dca-014-dynamo-sample.pdf"
+ },
+ "DCA-015-TEMPEST": {
+  "file": "the-archetype-series/dca-015-tempest-sample.pdf"
+ },
+ "DCA-016-EMBER": {
+  "file": "the-archetype-series/dca-016-ember-sample.pdf"
+ },
+ "DCA-017-VANGUARD": {
+  "file": "the-archetype-series/dca-017-vanguard-sample.pdf"
+ },
+ "DCA-018-AEGIS": {
+  "file": "the-archetype-series/dca-018-aegis-sample.pdf"
+ },
+ "DCA-019-TITAN": {
+  "file": "the-archetype-series/dca-019-titan-sample.pdf"
+ },
+ "DCA-020-MACHINIST": {
+  "file": "the-archetype-series/dca-020-machinist-sample.pdf"
+ },
+ "DCA-021-CHEMIST": {
+  "file": "the-archetype-series/dca-021-chemist-sample.pdf"
+ },
+ "DCA-022-REGISTRAR": {
+  "file": "the-archetype-series/dca-022-registrar-sample.pdf"
+ },
+ "DCA-023-BOMBARDIER": {
+  "file": "the-archetype-series/dca-023-bombardier-sample.pdf"
+ },
+ "DCA-024-AERONAUT": {
+  "file": "the-archetype-series/dca-024-aeronaut-sample.pdf"
+ },
+ "DCA-025-CRYPTOGRAPHER": {
+  "file": "the-archetype-series/dca-025-cryptographer-sample.pdf"
+ },
+ "DCA-026-USURPER": {
+  "file": "the-archetype-series/dca-026-usurper-sample.pdf"
+ },
+ "DCA-027-PARASITE": {
+  "file": "the-archetype-series/dca-027-parasite-sample.pdf"
+ },
+ "DCA-028-MIRROR": {
+  "file": "the-archetype-series/dca-028-mirror-sample.pdf"
+ },
+ "DCA-029-HOLLOW": {
+  "file": "the-archetype-series/dca-029-hollow-sample.pdf"
+ },
+ "DCA-030-APOSTATE": {
+  "file": "the-archetype-series/dca-030-apostate-sample.pdf"
+ },
+ "DCA-031-ADDICT": {
+  "file": "the-archetype-series/dca-031-addict-sample.pdf"
+ },
+ "DCA-032-RENEGADE": {
+  "file": "the-archetype-series/dca-032-renegade-sample.pdf"
+ },
+ "DCA-033-PROTEGE": {
+  "file": "the-archetype-series/dca-033-protege-sample.pdf"
+ },
+ "DCA-034-CONFIDANT": {
+  "file": "the-archetype-series/dca-034-confidant-sample.pdf"
+ },
+ "DCA-035-CHRONICLER": {
+  "file": "the-archetype-series/dca-035-chronicler-sample.pdf"
+ },
+ "DCA-036-COMPANION": {
+  "file": "the-archetype-series/dca-036-companion-sample.pdf"
+ },
+ "DCA-037-HANDLER": {
+  "file": "the-archetype-series/dca-037-handler-sample.pdf"
+ },
+ "DCA-038-SUCCESSOR": {
+  "file": "the-archetype-series/dca-038-successor-sample.pdf"
+ },
+ "DCA-039-BYSTANDER": {
+  "file": "the-archetype-series/dca-039-bystander-sample.pdf"
+ },
+ "DCA-040-BENEFACTOR": {
+  "file": "the-archetype-series/dca-040-benefactor-sample.pdf"
+ },
+ "DCA-041-SURVEYOR": {
+  "file": "the-archetype-series/dca-041-surveyor-sample.pdf"
+ },
+ "XMA-001-CONVENER": {
+  "file": "the-archetype-series/xma-001-convener-sample.pdf"
+ },
+ "XMA-002-TELEPATH": {
+  "file": "the-archetype-series/xma-002-telepath-sample.pdf"
+ },
+ "XMA-003-TELEKINETIC": {
+  "file": "the-archetype-series/xma-003-telekinetic-sample.pdf"
+ },
+ "XMA-004-SHAPESHIFTER": {
+  "file": "the-archetype-series/xma-004-shapeshifter-sample.pdf"
+ },
+ "XMA-005-MENDER": {
+  "file": "the-archetype-series/xma-005-mender-sample.pdf"
+ },
+ "XMA-006-SPEEDSTER": {
+  "file": "the-archetype-series/xma-006-speedster-sample.pdf"
+ },
+ "XMA-007-BERSERKER": {
+  "file": "the-archetype-series/xma-007-berserker-sample.pdf"
+ },
+ "XMA-008-SEER": {
+  "file": "the-archetype-series/xma-008-seer-sample.pdf"
+ },
+ "XMA-009-ELDER": {
+  "file": "the-archetype-series/xma-009-elder-sample.pdf"
+ },
+ "XMA-010-RECRUITER": {
+  "file": "the-archetype-series/xma-010-recruiter-sample.pdf"
+ },
+ "XMA-011-WARDEN": {
+  "file": "the-archetype-series/xma-011-warden-sample.pdf"
+ },
+ "XMA-012-ENVOY": {
+  "file": "the-archetype-series/xma-012-envoy-sample.pdf"
+ },
+ "XMA-013-SOLDIER": {
+  "file": "the-archetype-series/xma-013-soldier-sample.pdf"
+ },
+ "XMA-014-INFORMANT": {
+  "file": "the-archetype-series/xma-014-informant-sample.pdf"
+ },
+ "XMA-015-DEFECTOR": {
+  "file": "the-archetype-series/xma-015-defector-sample.pdf"
+ },
+ "XMA-016-OUTSIDER": {
+  "file": "the-archetype-series/xma-016-outsider-sample.pdf"
+ },
+ "XMA-017-ESCAPEE": {
+  "file": "the-archetype-series/xma-017-escapee-sample.pdf"
+ },
+ "XMA-018-WAIF": {
+  "file": "the-archetype-series/xma-018-waif-sample.pdf"
+ },
+ "XMA-023-REFUGEE": {
+  "file": "the-archetype-series/xma-023-refugee-sample.pdf"
+ },
+ "XMA-024-PROPHET": {
+  "file": "the-archetype-series/xma-024-prophet-sample.pdf"
+ },
+ "XMA-041-COUNTERPART": {
+  "file": "the-archetype-series/xma-041-counterpart-sample.pdf"
+ },
+ "XMA-044-APPRENTICE": {
+  "file": "the-archetype-series/xma-044-apprentice-sample.pdf"
+ },
+ "XMA-045-QUARTERMASTER": {
+  "file": "the-archetype-series/xma-045-quartermaster-sample.pdf"
+ },
+ "XMA-046-INTERPRETER": {
+  "file": "the-archetype-series/xma-046-interpreter-sample.pdf"
+ },
+ "XMA-047-REGISTRAR": {
+  "file": "the-archetype-series/xma-047-registrar-sample.pdf"
+ },
+ "XMA-048-SURVEYOR": {
+  "file": "the-archetype-series/xma-048-surveyor-sample.pdf"
  }
 }
