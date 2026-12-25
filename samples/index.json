@@ -830,5 +830,105 @@
   "file": "barbie-archetypes/bar-032-storyteller-sample.pdf",
   "title": "The Storyteller",
   "author": "Aiman Sterling"
+ },
+ "BAR-033-Musician": {
+  "file": "barbie-archetypes/bar-033-musician-sample.pdf",
+  "title": "The Musician",
+  "author": "Aiman Sterling"
+ },
+ "BAR-034-Coach": {
+  "file": "barbie-archetypes/bar-034-coach-sample.pdf",
+  "title": "The Coach",
+  "author": "Aiman Sterling"
+ },
+ "BAR-035-Kid-Brother": {
+  "file": "barbie-archetypes/bar-035-kid-brother-sample.pdf",
+  "title": "The Kid Brother",
+  "author": "Aiman Sterling"
+ },
+ "BAR-036-Neighbour-Kid": {
+  "file": "barbie-archetypes/bar-036-neighbour-kid-sample.pdf",
+  "title": "The Neighbour Kid",
+  "author": "Aiman Sterling"
+ },
+ "BAR-037-Boy-Next-Door": {
+  "file": "barbie-archetypes/bar-037-boy-next-door-sample.pdf",
+  "title": "The Boy Next Door",
+  "author": "Aiman Sterling"
+ },
+ "BAR-038-Playmate": {
+  "file": "barbie-archetypes/bar-038-playmate-sample.pdf",
+  "title": "The Playmate",
+  "author": "Aiman Sterling"
+ },
+ "BAR-039-Twin": {
+  "file": "barbie-archetypes/bar-039-twin-sample.pdf",
+  "title": "The Twin",
+  "author": "Aiman Sterling"
+ },
+ "BAR-040-Baby": {
+  "file": "barbie-archetypes/bar-040-baby-sample.pdf",
+  "title": "The Baby",
+  "author": "Aiman Sterling"
+ },
+ "SMF-001-Builder": {
+  "file": "smurfs-archetypes/smf-001-builder-sample.pdf",
+  "title": "The Builder",
+  "author": "Aiman Sterling"
+ },
+ "SMF-002-Carpenter": {
+  "file": "smurfs-archetypes/smf-002-carpenter-sample.pdf",
+  "title": "The Carpenter",
+  "author": "Aiman Sterling"
+ },
+ "SMF-003-Blacksmith": {
+  "file": "smurfs-archetypes/smf-003-blacksmith-sample.pdf",
+  "title": "The Blacksmith",
+  "author": "Aiman Sterling"
+ },
+ "SMF-004-Mason": {
+  "file": "smurfs-archetypes/smf-004-mason-sample.pdf",
+  "title": "The Mason",
+  "author": "Aiman Sterling"
+ },
+ "SMF-005-Tailor": {
+  "file": "smurfs-archetypes/smf-005-tailor-sample.pdf",
+  "title": "The Tailor",
+  "author": "Aiman Sterling"
+ },
+ "SMF-006-Baker": {
+  "file": "smurfs-archetypes/smf-006-baker-sample.pdf",
+  "title": "The Baker",
+  "author": "Aiman Sterling"
+ },
+ "SMF-007-Farmer": {
+  "file": "smurfs-archetypes/smf-007-farmer-sample.pdf",
+  "title": "The Farmer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-008-Weaver": {
+  "file": "smurfs-archetypes/smf-008-weaver-sample.pdf",
+  "title": "The Weaver",
+  "author": "Aiman Sterling"
+ },
+ "SMF-009-Painter": {
+  "file": "smurfs-archetypes/smf-009-painter-sample.pdf",
+  "title": "The Painter",
+  "author": "Aiman Sterling"
+ },
+ "SMF-010-Sculptor": {
+  "file": "smurfs-archetypes/smf-010-sculptor-sample.pdf",
+  "title": "The Sculptor",
+  "author": "Aiman Sterling"
+ },
+ "SMF-011-Musician": {
+  "file": "smurfs-archetypes/smf-011-musician-sample.pdf",
+  "title": "The Musician",
+  "author": "Aiman Sterling"
+ },
+ "SMF-012-Clockmaker": {
+  "file": "smurfs-archetypes/smf-012-clockmaker-sample.pdf",
+  "title": "The Clockmaker",
+  "author": "Aiman Sterling"
  }
 }
