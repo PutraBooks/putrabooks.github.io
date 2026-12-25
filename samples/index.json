@@ -2,352 +2,352 @@
  "AVR-001-Captain": {
   "title": "The Captain",
   "bytes": 989105,
-  "file": "assembly-archetypes/avr-001-captain.pdf"
+  "file": "avr-001-captain.pdf"
  },
  "AVR-002-Bosun": {
   "title": "The Bosun",
   "bytes": 681971,
-  "file": "assembly-archetypes/avr-002-bosun.pdf"
+  "file": "avr-002-bosun.pdf"
  },
  "AVR-003-Scout": {
   "title": "The Scout",
   "bytes": 755234,
-  "file": "assembly-archetypes/avr-003-scout.pdf"
+  "file": "avr-003-scout.pdf"
  },
  "AVR-004-Marksman": {
   "title": "The Marksman",
   "bytes": 955771,
-  "file": "assembly-archetypes/avr-004-marksman.pdf"
+  "file": "avr-004-marksman.pdf"
  },
  "AVR-005-Bruiser": {
   "title": "The Bruiser",
   "bytes": 837170,
-  "file": "assembly-archetypes/avr-005-bruiser.pdf"
+  "file": "avr-005-bruiser.pdf"
  },
  "AVR-006-Rigger": {
   "title": "The Rigger",
   "bytes": 828079,
-  "file": "assembly-archetypes/avr-006-rigger.pdf"
+  "file": "avr-006-rigger.pdf"
  },
  "DCA-001-Foundling": {
   "title": "The Foundling",
   "bytes": 1090651,
-  "file": "sentinel-archetypes/dca-001-foundling.pdf"
+  "file": "dca-001-foundling.pdf"
  },
  "DCA-002-Castaway": {
   "title": "The Castaway",
   "bytes": 750648,
-  "file": "sentinel-archetypes/dca-002-castaway.pdf"
+  "file": "dca-002-castaway.pdf"
  },
  "DCA-003-Emissary": {
   "title": "The Emissary",
   "bytes": 906027,
-  "file": "sentinel-archetypes/dca-003-emissary.pdf"
+  "file": "dca-003-emissary.pdf"
  },
  "DCA-004-Prodigy": {
   "title": "The Prodigy",
   "bytes": 804652,
-  "file": "sentinel-archetypes/dca-004-prodigy.pdf"
+  "file": "dca-004-prodigy.pdf"
  },
  "DCA-005-Nightwatch": {
   "title": "The Nightwatch",
   "bytes": 761384,
-  "file": "sentinel-archetypes/dca-005-nightwatch.pdf"
+  "file": "dca-005-nightwatch.pdf"
  },
  "DCA-006-Detective": {
   "title": "The Detective",
   "bytes": 940021,
-  "file": "sentinel-archetypes/dca-006-detective.pdf"
+  "file": "dca-006-detective.pdf"
  },
  "DCA-007-Sentinel": {
   "title": "The Sentinel",
   "bytes": 868905,
-  "file": "sentinel-archetypes/dca-007-sentinel.pdf"
+  "file": "dca-007-sentinel.pdf"
  },
  "DCA-008-Marshal": {
   "title": "The Marshal",
   "bytes": 802373,
-  "file": "sentinel-archetypes/dca-008-marshal.pdf"
+  "file": "dca-008-marshal.pdf"
  },
  "XMA-001-Convener": {
   "title": "The Convener",
   "bytes": 1070198,
-  "file": "mutant-archetypes/xma-001-convener.pdf"
+  "file": "xma-001-convener.pdf"
  },
  "XMA-002-Telepath": {
   "title": "The Telepath",
   "bytes": 832645,
-  "file": "mutant-archetypes/xma-002-telepath.pdf"
+  "file": "xma-002-telepath.pdf"
  },
  "XMA-003-Telekinetic": {
   "title": "The Telekinetic",
   "bytes": 714727,
-  "file": "mutant-archetypes/xma-003-telekinetic.pdf"
+  "file": "xma-003-telekinetic.pdf"
  },
  "XMA-004-Shapeshifter": {
   "title": "The Shapeshifter",
   "bytes": 918999,
-  "file": "mutant-archetypes/xma-004-shapeshifter.pdf"
+  "file": "xma-004-shapeshifter.pdf"
  },
  "XMA-005-Mender": {
   "title": "The Mender",
   "bytes": 890726,
-  "file": "mutant-archetypes/xma-005-mender.pdf"
+  "file": "xma-005-mender.pdf"
  },
  "XMA-006-Speedster": {
   "title": "The Speedster",
   "bytes": 894656,
-  "file": "mutant-archetypes/xma-006-speedster.pdf"
+  "file": "xma-006-speedster.pdf"
  },
  "XMA-007-Berserker": {
   "title": "The Berserker",
   "bytes": 923570,
-  "file": "mutant-archetypes/xma-007-berserker.pdf"
+  "file": "xma-007-berserker.pdf"
  },
  "XMA-008-Seer": {
   "title": "The Seer",
   "bytes": 891603,
-  "file": "mutant-archetypes/xma-008-seer.pdf"
+  "file": "xma-008-seer.pdf"
  },
  "XMA-009-Elder": {
   "title": "The Elder",
   "bytes": 933185,
-  "file": "mutant-archetypes/xma-009-elder.pdf"
+  "file": "xma-009-elder.pdf"
  },
  "XMA-010-Recruiter": {
   "title": "The Recruiter",
   "bytes": 952140,
-  "file": "mutant-archetypes/xma-010-recruiter.pdf"
+  "file": "xma-010-recruiter.pdf"
  },
  "XMA-011-Warden": {
   "title": "The Warden",
   "bytes": 913352,
-  "file": "mutant-archetypes/xma-011-warden.pdf"
+  "file": "xma-011-warden.pdf"
  },
  "XMA-012-Envoy": {
   "title": "The Envoy",
   "bytes": 962607,
-  "file": "mutant-archetypes/xma-012-envoy.pdf"
+  "file": "xma-012-envoy.pdf"
  },
  "XMA-013-Soldier": {
   "title": "The Soldier",
   "bytes": 1043280,
-  "file": "mutant-archetypes/xma-013-soldier.pdf"
+  "file": "xma-013-soldier.pdf"
  },
  "XMA-014-Informant": {
   "title": "The Informant",
   "bytes": 1019412,
-  "file": "mutant-archetypes/xma-014-informant.pdf"
+  "file": "xma-014-informant.pdf"
  },
  "XMA-015-Defector": {
   "title": "The Defector",
   "bytes": 937469,
-  "file": "mutant-archetypes/xma-015-defector.pdf"
+  "file": "xma-015-defector.pdf"
  },
  "XMA-016-Outsider": {
   "title": "The Outsider",
   "bytes": 900549,
-  "file": "mutant-archetypes/xma-016-outsider.pdf"
+  "file": "xma-016-outsider.pdf"
  },
  "XMA-017-Escapee": {
   "title": "The Escapee",
   "bytes": 1058134,
-  "file": "mutant-archetypes/xma-017-escapee.pdf"
+  "file": "xma-017-escapee.pdf"
  },
  "AVR-007-Surgeon": {
   "title": "The Surgeon",
   "bytes": 792092,
-  "file": "assembly-archetypes/avr-007-surgeon.pdf"
+  "file": "avr-007-surgeon.pdf"
  },
  "AVR-008-Signaller": {
   "title": "The Signaller",
   "bytes": 778289,
-  "file": "assembly-archetypes/avr-008-signaller.pdf"
+  "file": "avr-008-signaller.pdf"
  },
  "AVR-009-Shipwright": {
   "title": "The Shipwright",
   "bytes": 784252,
-  "file": "assembly-archetypes/avr-009-shipwright.pdf"
+  "file": "avr-009-shipwright.pdf"
  },
  "AVR-014-Custodian": {
   "title": "The Custodian",
   "bytes": 474001,
-  "file": "assembly-archetypes/avr-014-custodian.pdf"
+  "file": "avr-014-custodian.pdf"
  },
  "AVR-041-Lamplighter": {
   "title": "The Lamplighter",
   "bytes": 929134,
-  "file": "assembly-archetypes/avr-041-lamplighter.pdf"
+  "file": "avr-041-lamplighter.pdf"
  },
  "AVR-042-Caulker": {
   "title": "The Caulker",
   "bytes": 695217,
-  "file": "assembly-archetypes/avr-042-caulker.pdf"
+  "file": "avr-042-caulker.pdf"
  },
  "DCA-009-Ranger": {
   "title": "The Ranger",
   "bytes": 842907,
-  "file": "sentinel-archetypes/dca-009-ranger.pdf"
+  "file": "dca-009-ranger.pdf"
  },
  "DCA-010-Constable": {
   "title": "The Constable",
   "bytes": 755751,
-  "file": "sentinel-archetypes/dca-010-constable.pdf"
+  "file": "dca-010-constable.pdf"
  },
  "DCA-011-Coroner": {
   "title": "The Coroner",
   "bytes": 649041,
-  "file": "sentinel-archetypes/dca-011-coroner.pdf"
+  "file": "dca-011-coroner.pdf"
  },
  "DCA-012-Paragon": {
   "title": "The Paragon",
   "bytes": 741458,
-  "file": "sentinel-archetypes/dca-012-paragon.pdf"
+  "file": "dca-012-paragon.pdf"
  },
  "DCA-013-Bulwark": {
   "title": "The Bulwark",
   "bytes": 897947,
-  "file": "sentinel-archetypes/dca-013-bulwark.pdf"
+  "file": "dca-013-bulwark.pdf"
  },
  "DCA-014-Dynamo": {
   "title": "The Dynamo",
   "bytes": 794491,
-  "file": "sentinel-archetypes/dca-014-dynamo.pdf"
+  "file": "dca-014-dynamo.pdf"
  },
  "DCA-015-Tempest": {
   "title": "The Tempest",
   "bytes": 749322,
-  "file": "sentinel-archetypes/dca-015-tempest.pdf"
+  "file": "dca-015-tempest.pdf"
  },
  "DCA-016-Ember": {
   "title": "The Ember",
   "bytes": 758153,
-  "file": "sentinel-archetypes/dca-016-ember.pdf"
+  "file": "dca-016-ember.pdf"
  },
  "DCA-017-Vanguard": {
   "title": "The Vanguard",
   "bytes": 855743,
-  "file": "sentinel-archetypes/dca-017-vanguard.pdf"
+  "file": "dca-017-vanguard.pdf"
  },
  "DCA-018-Aegis": {
   "title": "The Aegis",
   "bytes": 786286,
-  "file": "sentinel-archetypes/dca-018-aegis.pdf"
+  "file": "dca-018-aegis.pdf"
  },
  "DCA-019-Titan": {
   "title": "The Titan",
   "bytes": 649561,
-  "file": "sentinel-archetypes/dca-019-titan.pdf"
+  "file": "dca-019-titan.pdf"
  },
  "DCA-020-Machinist": {
   "title": "The Machinist",
   "bytes": 650344,
-  "file": "sentinel-archetypes/dca-020-machinist.pdf"
+  "file": "dca-020-machinist.pdf"
  },
  "DCA-021-Chemist": {
   "title": "The Chemist",
   "bytes": 668536,
-  "file": "sentinel-archetypes/dca-021-chemist.pdf"
+  "file": "dca-021-chemist.pdf"
  },
  "DCA-022-Registrar": {
   "title": "The Registrar",
   "bytes": 618451,
-  "file": "sentinel-archetypes/dca-022-registrar.pdf"
+  "file": "dca-022-registrar.pdf"
  },
  "DCA-023-Bombardier": {
   "title": "The Bombardier",
   "bytes": 755235,
-  "file": "sentinel-archetypes/dca-023-bombardier.pdf"
+  "file": "dca-023-bombardier.pdf"
  },
  "DCA-024-Aeronaut": {
   "title": "The Aeronaut",
   "bytes": 754803,
-  "file": "sentinel-archetypes/dca-024-aeronaut.pdf"
+  "file": "dca-024-aeronaut.pdf"
  },
  "DCA-025-Cryptographer": {
   "title": "The Cryptographer",
   "bytes": 697757,
-  "file": "sentinel-archetypes/dca-025-cryptographer.pdf"
+  "file": "dca-025-cryptographer.pdf"
  },
  "DCA-026-Usurper": {
   "title": "The Usurper",
   "bytes": 623880,
-  "file": "sentinel-archetypes/dca-026-usurper.pdf"
+  "file": "dca-026-usurper.pdf"
  },
  "DCA-027-Parasite": {
   "title": "The Parasite",
   "bytes": 641002,
-  "file": "sentinel-archetypes/dca-027-parasite.pdf"
+  "file": "dca-027-parasite.pdf"
  },
  "DCA-028-Mirror": {
   "title": "The Mirror",
   "bytes": 675027,
-  "file": "sentinel-archetypes/dca-028-mirror.pdf"
+  "file": "dca-028-mirror.pdf"
  },
  "DCA-029-Hollow": {
   "title": "The Hollow",
   "bytes": 528416,
-  "file": "sentinel-archetypes/dca-029-hollow.pdf"
+  "file": "dca-029-hollow.pdf"
  },
  "DCA-030-Apostate": {
   "title": "The Apostate",
   "bytes": 491745,
-  "file": "sentinel-archetypes/dca-030-apostate.pdf"
+  "file": "dca-030-apostate.pdf"
  },
  "DCA-031-Addict": {
   "title": "The Addict",
   "bytes": 535141,
-  "file": "sentinel-archetypes/dca-031-addict.pdf"
+  "file": "dca-031-addict.pdf"
  },
  "DCA-032-Renegade": {
   "title": "The Renegade",
   "bytes": 737699,
-  "file": "sentinel-archetypes/dca-032-renegade.pdf"
+  "file": "dca-032-renegade.pdf"
  },
  "DCA-033-Protege": {
   "title": "The Protege",
   "bytes": 583772,
-  "file": "sentinel-archetypes/dca-033-protege.pdf"
+  "file": "dca-033-protege.pdf"
  },
  "DCA-034-Confidant": {
   "title": "The Confidant",
   "bytes": 518967,
-  "file": "sentinel-archetypes/dca-034-confidant.pdf"
+  "file": "dca-034-confidant.pdf"
  },
  "DCA-035-Chronicler": {
   "title": "The Chronicler",
   "bytes": 752191,
-  "file": "sentinel-archetypes/dca-035-chronicler.pdf"
+  "file": "dca-035-chronicler.pdf"
  },
  "DCA-036-Companion": {
   "title": "The Companion",
   "bytes": 598032,
-  "file": "sentinel-archetypes/dca-036-companion.pdf"
+  "file": "dca-036-companion.pdf"
  },
  "DCA-037-Handler": {
   "title": "The Handler",
   "bytes": 563139,
-  "file": "sentinel-archetypes/dca-037-handler.pdf"
+  "file": "dca-037-handler.pdf"
  },
  "DCA-038-Successor": {
   "title": "The Successor",
   "bytes": 576097,
-  "file": "sentinel-archetypes/dca-038-successor.pdf"
+  "file": "dca-038-successor.pdf"
  },
  "DCA-039-Bystander": {
   "title": "The Bystander",
   "bytes": 544219,
-  "file": "sentinel-archetypes/dca-039-bystander.pdf"
+  "file": "dca-039-bystander.pdf"
  },
  "DCA-040-Benefactor": {
   "title": "The Benefactor",
   "bytes": 789204,
-  "file": "sentinel-archetypes/dca-040-benefactor.pdf"
+  "file": "dca-040-benefactor.pdf"
  },
  "DCA-041-Surveyor": {
   "title": "The Surveyor",
   "bytes": 226043,
-  "file": "sentinel-archetypes/dca-041-surveyor.pdf"
+  "file": "dca-041-surveyor.pdf"
  },
  "LLORONA-FIXED": {
   "title": "The Dark Mysteries of La Llorona",
@@ -357,283 +357,283 @@
  "XMA-018-Waif": {
   "title": "The Waif",
   "bytes": 799385,
-  "file": "mutant-archetypes/xma-018-waif.pdf"
+  "file": "xma-018-waif.pdf"
  },
  "XMA-023-Refugee": {
   "title": "The Refugee",
   "bytes": 924468,
-  "file": "mutant-archetypes/xma-023-refugee.pdf"
+  "file": "xma-023-refugee.pdf"
  },
  "XMA-024-Prophet": {
   "title": "The Prophet",
   "bytes": 432919,
-  "file": "mutant-archetypes/xma-024-prophet.pdf"
+  "file": "xma-024-prophet.pdf"
  },
  "XMA-041-Counterpart": {
   "title": "The Counterpart",
   "bytes": 1056855,
-  "file": "mutant-archetypes/xma-041-counterpart.pdf"
+  "file": "xma-041-counterpart.pdf"
  },
  "XMA-044-Apprentice": {
   "title": "The Apprentice",
   "bytes": 697797,
-  "file": "mutant-archetypes/xma-044-apprentice.pdf"
+  "file": "xma-044-apprentice.pdf"
  },
  "XMA-045-Quartermaster": {
   "title": "The Quartermaster",
   "bytes": 444078,
-  "file": "mutant-archetypes/xma-045-quartermaster.pdf"
+  "file": "xma-045-quartermaster.pdf"
  },
  "XMA-046-Interpreter": {
   "title": "The Interpreter",
   "bytes": 205492,
-  "file": "mutant-archetypes/xma-046-interpreter.pdf"
+  "file": "xma-046-interpreter.pdf"
  },
  "XMA-047-Registrar": {
   "title": "The Registrar",
   "bytes": 308448,
-  "file": "mutant-archetypes/xma-047-registrar.pdf"
+  "file": "xma-047-registrar.pdf"
  },
  "XMA-048-Surveyor": {
   "title": "The Surveyor",
   "bytes": 780343,
-  "file": "mutant-archetypes/xma-048-surveyor.pdf"
+  "file": "xma-048-surveyor.pdf"
  },
  "AVR-001-CAPTAIN": {
-  "file": "assembly-archetypes/avr-001-captain-sample.pdf"
+  "file": "the-archetype-series/avr-001-captain-sample.pdf"
  },
  "AVR-002-BOSUN": {
-  "file": "assembly-archetypes/avr-002-bosun-sample.pdf"
+  "file": "the-archetype-series/avr-002-bosun-sample.pdf"
  },
  "AVR-003-SCOUT": {
-  "file": "assembly-archetypes/avr-003-scout-sample.pdf"
+  "file": "the-archetype-series/avr-003-scout-sample.pdf"
  },
  "AVR-004-MARKSMAN": {
-  "file": "assembly-archetypes/avr-004-marksman-sample.pdf"
+  "file": "the-archetype-series/avr-004-marksman-sample.pdf"
  },
  "AVR-005-BRUISER": {
-  "file": "assembly-archetypes/avr-005-bruiser-sample.pdf"
+  "file": "the-archetype-series/avr-005-bruiser-sample.pdf"
  },
  "AVR-006-RIGGER": {
-  "file": "assembly-archetypes/avr-006-rigger-sample.pdf"
+  "file": "the-archetype-series/avr-006-rigger-sample.pdf"
  },
  "AVR-007-SURGEON": {
-  "file": "assembly-archetypes/avr-007-surgeon-sample.pdf"
+  "file": "the-archetype-series/avr-007-surgeon-sample.pdf"
  },
  "AVR-008-SIGNALLER": {
-  "file": "assembly-archetypes/avr-008-signaller-sample.pdf"
+  "file": "the-archetype-series/avr-008-signaller-sample.pdf"
  },
  "AVR-009-SHIPWRIGHT": {
-  "file": "assembly-archetypes/avr-009-shipwright-sample.pdf"
+  "file": "the-archetype-series/avr-009-shipwright-sample.pdf"
  },
  "AVR-014-CUSTODIAN": {
-  "file": "assembly-archetypes/avr-014-custodian-sample.pdf"
+  "file": "the-archetype-series/avr-014-custodian-sample.pdf"
  },
  "AVR-041-LAMPLIGHTER": {
-  "file": "assembly-archetypes/avr-041-lamplighter-sample.pdf"
+  "file": "the-archetype-series/avr-041-lamplighter-sample.pdf"
  },
  "AVR-042-CAULKER": {
-  "file": "assembly-archetypes/avr-042-caulker-sample.pdf"
+  "file": "the-archetype-series/avr-042-caulker-sample.pdf"
  },
  "DCA-001-FOUNDLING": {
-  "file": "sentinel-archetypes/dca-001-foundling-sample.pdf"
+  "file": "the-archetype-series/dca-001-foundling-sample.pdf"
  },
  "DCA-002-CASTAWAY": {
-  "file": "sentinel-archetypes/dca-002-castaway-sample.pdf"
+  "file": "the-archetype-series/dca-002-castaway-sample.pdf"
  },
  "DCA-003-EMISSARY": {
-  "file": "sentinel-archetypes/dca-003-emissary-sample.pdf"
+  "file": "the-archetype-series/dca-003-emissary-sample.pdf"
  },
  "DCA-004-PRODIGY": {
-  "file": "sentinel-archetypes/dca-004-prodigy-sample.pdf"
+  "file": "the-archetype-series/dca-004-prodigy-sample.pdf"
  },
  "DCA-005-NIGHTWATCH": {
-  "file": "sentinel-archetypes/dca-005-nightwatch-sample.pdf"
+  "file": "the-archetype-series/dca-005-nightwatch-sample.pdf"
  },
  "DCA-006-DETECTIVE": {
-  "file": "sentinel-archetypes/dca-006-detective-sample.pdf"
+  "file": "the-archetype-series/dca-006-detective-sample.pdf"
  },
  "DCA-007-SENTINEL": {
-  "file": "sentinel-archetypes/dca-007-sentinel-sample.pdf"
+  "file": "the-archetype-series/dca-007-sentinel-sample.pdf"
  },
  "DCA-008-MARSHAL": {
-  "file": "sentinel-archetypes/dca-008-marshal-sample.pdf"
+  "file": "the-archetype-series/dca-008-marshal-sample.pdf"
  },
  "DCA-009-RANGER": {
-  "file": "sentinel-archetypes/dca-009-ranger-sample.pdf"
+  "file": "the-archetype-series/dca-009-ranger-sample.pdf"
  },
  "DCA-010-CONSTABLE": {
-  "file": "sentinel-archetypes/dca-010-constable-sample.pdf"
+  "file": "the-archetype-series/dca-010-constable-sample.pdf"
  },
  "DCA-011-CORONER": {
-  "file": "sentinel-archetypes/dca-011-coroner-sample.pdf"
+  "file": "the-archetype-series/dca-011-coroner-sample.pdf"
  },
  "DCA-012-PARAGON": {
-  "file": "sentinel-archetypes/dca-012-paragon-sample.pdf"
+  "file": "the-archetype-series/dca-012-paragon-sample.pdf"
  },
  "DCA-013-BULWARK": {
-  "file": "sentinel-archetypes/dca-013-bulwark-sample.pdf"
+  "file": "the-archetype-series/dca-013-bulwark-sample.pdf"
  },
  "DCA-014-DYNAMO": {
-  "file": "sentinel-archetypes/dca-014-dynamo-sample.pdf"
+  "file": "the-archetype-series/dca-014-dynamo-sample.pdf"
  },
  "DCA-015-TEMPEST": {
-  "file": "sentinel-archetypes/dca-015-tempest-sample.pdf"
+  "file": "the-archetype-series/dca-015-tempest-sample.pdf"
  },
  "DCA-016-EMBER": {
-  "file": "sentinel-archetypes/dca-016-ember-sample.pdf"
+  "file": "the-archetype-series/dca-016-ember-sample.pdf"
  },
  "DCA-017-VANGUARD": {
-  "file": "sentinel-archetypes/dca-017-vanguard-sample.pdf"
+  "file": "the-archetype-series/dca-017-vanguard-sample.pdf"
  },
  "DCA-018-AEGIS": {
-  "file": "sentinel-archetypes/dca-018-aegis-sample.pdf"
+  "file": "the-archetype-series/dca-018-aegis-sample.pdf"
  },
  "DCA-019-TITAN": {
-  "file": "sentinel-archetypes/dca-019-titan-sample.pdf"
+  "file": "the-archetype-series/dca-019-titan-sample.pdf"
  },
  "DCA-020-MACHINIST": {
-  "file": "sentinel-archetypes/dca-020-machinist-sample.pdf"
+  "file": "the-archetype-series/dca-020-machinist-sample.pdf"
  },
  "DCA-021-CHEMIST": {
-  "file": "sentinel-archetypes/dca-021-chemist-sample.pdf"
+  "file": "the-archetype-series/dca-021-chemist-sample.pdf"
  },
  "DCA-022-REGISTRAR": {
-  "file": "sentinel-archetypes/dca-022-registrar-sample.pdf"
+  "file": "the-archetype-series/dca-022-registrar-sample.pdf"
  },
  "DCA-023-BOMBARDIER": {
-  "file": "sentinel-archetypes/dca-023-bombardier-sample.pdf"
+  "file": "the-archetype-series/dca-023-bombardier-sample.pdf"
  },
  "DCA-024-AERONAUT": {
-  "file": "sentinel-archetypes/dca-024-aeronaut-sample.pdf"
+  "file": "the-archetype-series/dca-024-aeronaut-sample.pdf"
  },
  "DCA-025-CRYPTOGRAPHER": {
-  "file": "sentinel-archetypes/dca-025-cryptographer-sample.pdf"
+  "file": "the-archetype-series/dca-025-cryptographer-sample.pdf"
  },
  "DCA-026-USURPER": {
-  "file": "sentinel-archetypes/dca-026-usurper-sample.pdf"
+  "file": "the-archetype-series/dca-026-usurper-sample.pdf"
  },
  "DCA-027-PARASITE": {
-  "file": "sentinel-archetypes/dca-027-parasite-sample.pdf"
+  "file": "the-archetype-series/dca-027-parasite-sample.pdf"
  },
  "DCA-028-MIRROR": {
-  "file": "sentinel-archetypes/dca-028-mirror-sample.pdf"
+  "file": "the-archetype-series/dca-028-mirror-sample.pdf"
  },
  "DCA-029-HOLLOW": {
-  "file": "sentinel-archetypes/dca-029-hollow-sample.pdf"
+  "file": "the-archetype-series/dca-029-hollow-sample.pdf"
  },
  "DCA-030-APOSTATE": {
-  "file": "sentinel-archetypes/dca-030-apostate-sample.pdf"
+  "file": "the-archetype-series/dca-030-apostate-sample.pdf"
  },
  "DCA-031-ADDICT": {
-  "file": "sentinel-archetypes/dca-031-addict-sample.pdf"
+  "file": "the-archetype-series/dca-031-addict-sample.pdf"
  },
  "DCA-032-RENEGADE": {
-  "file": "sentinel-archetypes/dca-032-renegade-sample.pdf"
+  "file": "the-archetype-series/dca-032-renegade-sample.pdf"
  },
  "DCA-033-PROTEGE": {
-  "file": "sentinel-archetypes/dca-033-protege-sample.pdf"
+  "file": "the-archetype-series/dca-033-protege-sample.pdf"
  },
  "DCA-034-CONFIDANT": {
-  "file": "sentinel-archetypes/dca-034-confidant-sample.pdf"
+  "file": "the-archetype-series/dca-034-confidant-sample.pdf"
  },
  "DCA-035-CHRONICLER": {
-  "file": "sentinel-archetypes/dca-035-chronicler-sample.pdf"
+  "file": "the-archetype-series/dca-035-chronicler-sample.pdf"
  },
  "DCA-036-COMPANION": {
-  "file": "sentinel-archetypes/dca-036-companion-sample.pdf"
+  "file": "the-archetype-series/dca-036-companion-sample.pdf"
  },
  "DCA-037-HANDLER": {
-  "file": "sentinel-archetypes/dca-037-handler-sample.pdf"
+  "file": "the-archetype-series/dca-037-handler-sample.pdf"
  },
  "DCA-038-SUCCESSOR": {
-  "file": "sentinel-archetypes/dca-038-successor-sample.pdf"
+  "file": "the-archetype-series/dca-038-successor-sample.pdf"
  },
  "DCA-039-BYSTANDER": {
-  "file": "sentinel-archetypes/dca-039-bystander-sample.pdf"
+  "file": "the-archetype-series/dca-039-bystander-sample.pdf"
  },
  "DCA-040-BENEFACTOR": {
-  "file": "sentinel-archetypes/dca-040-benefactor-sample.pdf"
+  "file": "the-archetype-series/dca-040-benefactor-sample.pdf"
  },
  "DCA-041-SURVEYOR": {
-  "file": "sentinel-archetypes/dca-041-surveyor-sample.pdf"
+  "file": "the-archetype-series/dca-041-surveyor-sample.pdf"
  },
  "XMA-001-CONVENER": {
-  "file": "mutant-archetypes/xma-001-convener-sample.pdf"
+  "file": "the-archetype-series/xma-001-convener-sample.pdf"
  },
  "XMA-002-TELEPATH": {
-  "file": "mutant-archetypes/xma-002-telepath-sample.pdf"
+  "file": "the-archetype-series/xma-002-telepath-sample.pdf"
  },
  "XMA-003-TELEKINETIC": {
-  "file": "mutant-archetypes/xma-003-telekinetic-sample.pdf"
+  "file": "the-archetype-series/xma-003-telekinetic-sample.pdf"
  },
  "XMA-004-SHAPESHIFTER": {
-  "file": "mutant-archetypes/xma-004-shapeshifter-sample.pdf"
+  "file": "the-archetype-series/xma-004-shapeshifter-sample.pdf"
  },
  "XMA-005-MENDER": {
-  "file": "mutant-archetypes/xma-005-mender-sample.pdf"
+  "file": "the-archetype-series/xma-005-mender-sample.pdf"
  },
  "XMA-006-SPEEDSTER": {
-  "file": "mutant-archetypes/xma-006-speedster-sample.pdf"
+  "file": "the-archetype-series/xma-006-speedster-sample.pdf"
  },
  "XMA-007-BERSERKER": {
-  "file": "mutant-archetypes/xma-007-berserker-sample.pdf"
+  "file": "the-archetype-series/xma-007-berserker-sample.pdf"
  },
  "XMA-008-SEER": {
-  "file": "mutant-archetypes/xma-008-seer-sample.pdf"
+  "file": "the-archetype-series/xma-008-seer-sample.pdf"
  },
  "XMA-009-ELDER": {
-  "file": "mutant-archetypes/xma-009-elder-sample.pdf"
+  "file": "the-archetype-series/xma-009-elder-sample.pdf"
  },
  "XMA-010-RECRUITER": {
-  "file": "mutant-archetypes/xma-010-recruiter-sample.pdf"
+  "file": "the-archetype-series/xma-010-recruiter-sample.pdf"
  },
  "XMA-011-WARDEN": {
-  "file": "mutant-archetypes/xma-011-warden-sample.pdf"
+  "file": "the-archetype-series/xma-011-warden-sample.pdf"
  },
  "XMA-012-ENVOY": {
-  "file": "mutant-archetypes/xma-012-envoy-sample.pdf"
+  "file": "the-archetype-series/xma-012-envoy-sample.pdf"
  },
  "XMA-013-SOLDIER": {
-  "file": "mutant-archetypes/xma-013-soldier-sample.pdf"
+  "file": "the-archetype-series/xma-013-soldier-sample.pdf"
  },
  "XMA-014-INFORMANT": {
-  "file": "mutant-archetypes/xma-014-informant-sample.pdf"
+  "file": "the-archetype-series/xma-014-informant-sample.pdf"
  },
  "XMA-015-DEFECTOR": {
-  "file": "mutant-archetypes/xma-015-defector-sample.pdf"
+  "file": "the-archetype-series/xma-015-defector-sample.pdf"
  },
  "XMA-016-OUTSIDER": {
-  "file": "mutant-archetypes/xma-016-outsider-sample.pdf"
+  "file": "the-archetype-series/xma-016-outsider-sample.pdf"
  },
  "XMA-017-ESCAPEE": {
-  "file": "mutant-archetypes/xma-017-escapee-sample.pdf"
+  "file": "the-archetype-series/xma-017-escapee-sample.pdf"
  },
  "XMA-018-WAIF": {
-  "file": "mutant-archetypes/xma-018-waif-sample.pdf"
+  "file": "the-archetype-series/xma-018-waif-sample.pdf"
  },
  "XMA-023-REFUGEE": {
-  "file": "mutant-archetypes/xma-023-refugee-sample.pdf"
+  "file": "the-archetype-series/xma-023-refugee-sample.pdf"
  },
  "XMA-024-PROPHET": {
-  "file": "mutant-archetypes/xma-024-prophet-sample.pdf"
+  "file": "the-archetype-series/xma-024-prophet-sample.pdf"
  },
  "XMA-041-COUNTERPART": {
-  "file": "mutant-archetypes/xma-041-counterpart-sample.pdf"
+  "file": "the-archetype-series/xma-041-counterpart-sample.pdf"
  },
  "XMA-044-APPRENTICE": {
-  "file": "mutant-archetypes/xma-044-apprentice-sample.pdf"
+  "file": "the-archetype-series/xma-044-apprentice-sample.pdf"
  },
  "XMA-045-QUARTERMASTER": {
-  "file": "mutant-archetypes/xma-045-quartermaster-sample.pdf"
+  "file": "the-archetype-series/xma-045-quartermaster-sample.pdf"
  },
  "XMA-046-INTERPRETER": {
-  "file": "mutant-archetypes/xma-046-interpreter-sample.pdf"
+  "file": "the-archetype-series/xma-046-interpreter-sample.pdf"
  },
  "XMA-047-REGISTRAR": {
-  "file": "mutant-archetypes/xma-047-registrar-sample.pdf"
+  "file": "the-archetype-series/xma-047-registrar-sample.pdf"
  },
  "XMA-048-SURVEYOR": {
-  "file": "mutant-archetypes/xma-048-surveyor-sample.pdf"
+  "file": "the-archetype-series/xma-048-surveyor-sample.pdf"
  }
 }
