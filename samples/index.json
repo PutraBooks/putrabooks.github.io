@@ -123,5 +123,160 @@
   "title": "The Warden",
   "bytes": 913352,
   "file": "xma-011-warden.pdf"
+ },
+ "XMA-012-Envoy": {
+  "title": "The Envoy",
+  "bytes": 962607,
+  "file": "xma-012-envoy.pdf"
+ },
+ "XMA-013-Soldier": {
+  "title": "The Soldier",
+  "bytes": 1043280,
+  "file": "xma-013-soldier.pdf"
+ },
+ "XMA-014-Informant": {
+  "title": "The Informant",
+  "bytes": 1019412,
+  "file": "xma-014-informant.pdf"
+ },
+ "XMA-015-Defector": {
+  "title": "The Defector",
+  "bytes": 937469,
+  "file": "xma-015-defector.pdf"
+ },
+ "XMA-016-Outsider": {
+  "title": "The Outsider",
+  "bytes": 900549,
+  "file": "xma-016-outsider.pdf"
+ },
+ "XMA-017-Escapee": {
+  "title": "The Escapee",
+  "bytes": 1058134,
+  "file": "xma-017-escapee.pdf"
+ },
+ "AVR-007-Surgeon": {
+  "title": "The Surgeon",
+  "bytes": 792092,
+  "file": "avr-007-surgeon.pdf"
+ },
+ "AVR-008-Signaller": {
+  "title": "The Signaller",
+  "bytes": 778289,
+  "file": "avr-008-signaller.pdf"
+ },
+ "AVR-009-Shipwright": {
+  "title": "The Shipwright",
+  "bytes": 784252,
+  "file": "avr-009-shipwright.pdf"
+ },
+ "AVR-014-Custodian": {
+  "title": "The Custodian",
+  "bytes": 474001,
+  "file": "avr-014-custodian.pdf"
+ },
+ "AVR-041-Lamplighter": {
+  "title": "The Lamplighter",
+  "bytes": 929134,
+  "file": "avr-041-lamplighter.pdf"
+ },
+ "AVR-042-Caulker": {
+  "title": "The Caulker",
+  "bytes": 695217,
+  "file": "avr-042-caulker.pdf"
+ },
+ "DCA-009-Ranger": {
+  "title": "The Ranger",
+  "bytes": 842907,
+  "file": "dca-009-ranger.pdf"
+ },
+ "DCA-010-Constable": {
+  "title": "The Constable",
+  "bytes": 755751,
+  "file": "dca-010-constable.pdf"
+ },
+ "DCA-011-Coroner": {
+  "title": "The Coroner",
+  "bytes": 649041,
+  "file": "dca-011-coroner.pdf"
+ },
+ "DCA-012-Paragon": {
+  "title": "The Paragon",
+  "bytes": 741458,
+  "file": "dca-012-paragon.pdf"
+ },
+ "DCA-013-Bulwark": {
+  "title": "The Bulwark",
+  "bytes": 897947,
+  "file": "dca-013-bulwark.pdf"
+ },
+ "DCA-014-Dynamo": {
+  "title": "The Dynamo",
+  "bytes": 794491,
+  "file": "dca-014-dynamo.pdf"
+ },
+ "DCA-015-Tempest": {
+  "title": "The Tempest",
+  "bytes": 749322,
+  "file": "dca-015-tempest.pdf"
+ },
+ "DCA-016-Ember": {
+  "title": "The Ember",
+  "bytes": 758153,
+  "file": "dca-016-ember.pdf"
+ },
+ "DCA-017-Vanguard": {
+  "title": "The Vanguard",
+  "bytes": 855743,
+  "file": "dca-017-vanguard.pdf"
+ },
+ "DCA-018-Aegis": {
+  "title": "The Aegis",
+  "bytes": 786286,
+  "file": "dca-018-aegis.pdf"
+ },
+ "DCA-019-Titan": {
+  "title": "The Titan",
+  "bytes": 649561,
+  "file": "dca-019-titan.pdf"
+ },
+ "DCA-020-Machinist": {
+  "title": "The Machinist",
+  "bytes": 650344,
+  "file": "dca-020-machinist.pdf"
+ },
+ "DCA-021-Chemist": {
+  "title": "The Chemist",
+  "bytes": 668536,
+  "file": "dca-021-chemist.pdf"
+ },
+ "DCA-022-Registrar": {
+  "title": "The Registrar",
+  "bytes": 618451,
+  "file": "dca-022-registrar.pdf"
+ },
+ "DCA-023-Bombardier": {
+  "title": "The Bombardier",
+  "bytes": 755235,
+  "file": "dca-023-bombardier.pdf"
+ },
+ "DCA-024-Aeronaut": {
+  "title": "The Aeronaut",
+  "bytes": 754803,
+  "file": "dca-024-aeronaut.pdf"
+ },
+ "DCA-025-Cryptographer": {
+  "title": "The Cryptographer",
+  "bytes": 697757,
+  "file": "dca-025-cryptographer.pdf"
+ },
+ "DCA-026-Usurper": {
+  "title": "The Usurper",
+  "bytes": 623880,
+  "file": "dca-026-usurper.pdf"
+ },
+ "DCA-027-Parasite": {
+  "title": "The Parasite",
+  "bytes": 641002,
+  "file": "dca-027-parasite.pdf"
  }
 }
