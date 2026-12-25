@@ -730,5 +730,105 @@
   "file": "barbie-archetypes/bar-012-sporty-one-sample.pdf",
   "title": "The Sporty One",
   "author": "Aiman Sterling"
+ },
+ "BAR-013-Newcomer": {
+  "file": "barbie-archetypes/bar-013-newcomer-sample.pdf",
+  "title": "The Newcomer",
+  "author": "Aiman Sterling"
+ },
+ "BAR-014-Traveller": {
+  "file": "barbie-archetypes/bar-014-traveller-sample.pdf",
+  "title": "The Traveller",
+  "author": "Aiman Sterling"
+ },
+ "BAR-015-Rival": {
+  "file": "barbie-archetypes/bar-015-rival-sample.pdf",
+  "title": "The Rival",
+  "author": "Aiman Sterling"
+ },
+ "BAR-016-Self-Appointed-Star": {
+  "file": "barbie-archetypes/bar-016-self-appointed-star-sample.pdf",
+  "title": "The Self-Appointed Star",
+  "author": "Aiman Sterling"
+ },
+ "BAR-017-Doorkeeper": {
+  "file": "barbie-archetypes/bar-017-doorkeeper-sample.pdf",
+  "title": "The Doorkeeper",
+  "author": "Aiman Sterling"
+ },
+ "BAR-018-Trendsetter": {
+  "file": "barbie-archetypes/bar-018-trendsetter-sample.pdf",
+  "title": "The Trendsetter",
+  "author": "Aiman Sterling"
+ },
+ "BAR-019-Cooler-One": {
+  "file": "barbie-archetypes/bar-019-cooler-one-sample.pdf",
+  "title": "The Cooler One",
+  "author": "Aiman Sterling"
+ },
+ "BAR-020-One-Left-Out": {
+  "file": "barbie-archetypes/bar-020-one-left-out-sample.pdf",
+  "title": "The One Left Out",
+  "author": "Aiman Sterling"
+ },
+ "BAR-021-Face": {
+  "file": "barbie-archetypes/bar-021-face-sample.pdf",
+  "title": "The Face",
+  "author": "Aiman Sterling"
+ },
+ "BAR-022-Accessory": {
+  "file": "barbie-archetypes/bar-022-accessory-sample.pdf",
+  "title": "The Accessory",
+  "author": "Aiman Sterling"
+ },
+ "BAR-023-First-Friend": {
+  "file": "barbie-archetypes/bar-023-first-friend-sample.pdf",
+  "title": "The First Friend",
+  "author": "Aiman Sterling"
+ },
+ "BAR-024-Other-Beauty": {
+  "file": "barbie-archetypes/bar-024-other-beauty-sample.pdf",
+  "title": "The Other Beauty",
+  "author": "Aiman Sterling"
+ },
+ "BAR-025-Beau": {
+  "file": "barbie-archetypes/bar-025-beau-sample.pdf",
+  "title": "The Beau",
+  "author": "Aiman Sterling"
+ },
+ "BAR-026-Import": {
+  "file": "barbie-archetypes/bar-026-import-sample.pdf",
+  "title": "The Import",
+  "author": "Aiman Sterling"
+ },
+ "BAR-027-Dancer": {
+  "file": "barbie-archetypes/bar-027-dancer-sample.pdf",
+  "title": "The Dancer",
+  "author": "Aiman Sterling"
+ },
+ "BAR-028-Maker": {
+  "file": "barbie-archetypes/bar-028-maker-sample.pdf",
+  "title": "The Maker",
+  "author": "Aiman Sterling"
+ },
+ "BAR-029-Career-Woman": {
+  "file": "barbie-archetypes/bar-029-career-woman-sample.pdf",
+  "title": "The Career Woman",
+  "author": "Aiman Sterling"
+ },
+ "BAR-030-Artist": {
+  "file": "barbie-archetypes/bar-030-artist-sample.pdf",
+  "title": "The Artist",
+  "author": "Aiman Sterling"
+ },
+ "BAR-031-Editor": {
+  "file": "barbie-archetypes/bar-031-editor-sample.pdf",
+  "title": "The Editor",
+  "author": "Aiman Sterling"
+ },
+ "BAR-032-Storyteller": {
+  "file": "barbie-archetypes/bar-032-storyteller-sample.pdf",
+  "title": "The Storyteller",
+  "author": "Aiman Sterling"
  }
 }
