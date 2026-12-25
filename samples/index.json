@@ -1230,5 +1230,105 @@
   "file": "smurfs-archetypes/smf-072-dancer-sample.pdf",
   "title": "The Dancer",
   "author": "Aiman Sterling"
+ },
+ "SMF-073-Wrestler": {
+  "file": "smurfs-archetypes/smf-073-wrestler-sample.pdf",
+  "title": "The Wrestler",
+  "author": "Aiman Sterling"
+ },
+ "SMF-074-Walker": {
+  "file": "smurfs-archetypes/smf-074-walker-sample.pdf",
+  "title": "The Walker",
+  "author": "Aiman Sterling"
+ },
+ "SMF-075-Restless-One": {
+  "file": "smurfs-archetypes/smf-075-restless-one-sample.pdf",
+  "title": "The Restless One",
+  "author": "Aiman Sterling"
+ },
+ "SMF-076-Child": {
+  "file": "smurfs-archetypes/smf-076-child-sample.pdf",
+  "title": "The Child",
+  "author": "Aiman Sterling"
+ },
+ "SMF-077-Elder": {
+  "file": "smurfs-archetypes/smf-077-elder-sample.pdf",
+  "title": "The Elder",
+  "author": "Aiman Sterling"
+ },
+ "SMF-078-Orphan": {
+  "file": "smurfs-archetypes/smf-078-orphan-sample.pdf",
+  "title": "The Orphan",
+  "author": "Aiman Sterling"
+ },
+ "SMF-079-Widow": {
+  "file": "smurfs-archetypes/smf-079-widow-sample.pdf",
+  "title": "The Widow",
+  "author": "Aiman Sterling"
+ },
+ "SMF-080-Heir": {
+  "file": "smurfs-archetypes/smf-080-heir-sample.pdf",
+  "title": "The Heir",
+  "author": "Aiman Sterling"
+ },
+ "SMF-081-Exile": {
+  "file": "smurfs-archetypes/smf-081-exile-sample.pdf",
+  "title": "The Exile",
+  "author": "Aiman Sterling"
+ },
+ "SMF-082-Survivor": {
+  "file": "smurfs-archetypes/smf-082-survivor-sample.pdf",
+  "title": "The Survivor",
+  "author": "Aiman Sterling"
+ },
+ "SMF-083-Witness": {
+  "file": "smurfs-archetypes/smf-083-witness-sample.pdf",
+  "title": "The Witness",
+  "author": "Aiman Sterling"
+ },
+ "SMF-084-Keeper": {
+  "file": "smurfs-archetypes/smf-084-keeper-sample.pdf",
+  "title": "The Keeper",
+  "author": "Aiman Sterling"
+ },
+ "SMF-085-Loser": {
+  "file": "smurfs-archetypes/smf-085-loser-sample.pdf",
+  "title": "The Loser",
+  "author": "Aiman Sterling"
+ },
+ "SMF-086-Winner": {
+  "file": "smurfs-archetypes/smf-086-winner-sample.pdf",
+  "title": "The Winner",
+  "author": "Aiman Sterling"
+ },
+ "SMF-087-Rememberer": {
+  "file": "smurfs-archetypes/smf-087-rememberer-sample.pdf",
+  "title": "The Rememberer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-088-Doubter": {
+  "file": "smurfs-archetypes/smf-088-doubter-sample.pdf",
+  "title": "The Doubter",
+  "author": "Aiman Sterling"
+ },
+ "SMF-089-Believer": {
+  "file": "smurfs-archetypes/smf-089-believer-sample.pdf",
+  "title": "The Believer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-090-Seeker": {
+  "file": "smurfs-archetypes/smf-090-seeker-sample.pdf",
+  "title": "The Seeker",
+  "author": "Aiman Sterling"
+ },
+ "SMF-091-Confessor": {
+  "file": "smurfs-archetypes/smf-091-confessor-sample.pdf",
+  "title": "The Confessor",
+  "author": "Aiman Sterling"
+ },
+ "SMF-092-Forgetter": {
+  "file": "smurfs-archetypes/smf-092-forgetter-sample.pdf",
+  "title": "The Forgetter",
+  "author": "Aiman Sterling"
  }
 }
