@@ -1530,5 +1530,15 @@
   "file": "transformers-archetypes/trf-026-fanatic-sample.pdf",
   "title": "The Fanatic",
   "author": "Aiman Sterling"
+ },
+ "TRF-027-Pacifist": {
+  "file": "transformers-archetypes/trf-027-pacifist-sample.pdf",
+  "title": "The Pacifist",
+  "author": "Aiman Sterling"
+ },
+ "TRF-028-Relic": {
+  "file": "transformers-archetypes/trf-028-relic-sample.pdf",
+  "title": "The Relic",
+  "author": "Aiman Sterling"
  }
 }
