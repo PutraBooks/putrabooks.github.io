@@ -1,0 +1,127 @@
+{
+ "AVR-001-Captain": {
+  "title": "The Captain",
+  "bytes": 989105,
+  "file": "avr-001-captain.pdf"
+ },
+ "AVR-002-Bosun": {
+  "title": "The Bosun",
+  "bytes": 681971,
+  "file": "avr-002-bosun.pdf"
+ },
+ "AVR-003-Scout": {
+  "title": "The Scout",
+  "bytes": 755234,
+  "file": "avr-003-scout.pdf"
+ },
+ "AVR-004-Marksman": {
+  "title": "The Marksman",
+  "bytes": 955771,
+  "file": "avr-004-marksman.pdf"
+ },
+ "AVR-005-Bruiser": {
+  "title": "The Bruiser",
+  "bytes": 837170,
+  "file": "avr-005-bruiser.pdf"
+ },
+ "AVR-006-Rigger": {
+  "title": "The Rigger",
+  "bytes": 828079,
+  "file": "avr-006-rigger.pdf"
+ },
+ "DCA-001-Foundling": {
+  "title": "The Foundling",
+  "bytes": 1090651,
+  "file": "dca-001-foundling.pdf"
+ },
+ "DCA-002-Castaway": {
+  "title": "The Castaway",
+  "bytes": 750648,
+  "file": "dca-002-castaway.pdf"
+ },
+ "DCA-003-Emissary": {
+  "title": "The Emissary",
+  "bytes": 906027,
+  "file": "dca-003-emissary.pdf"
+ },
+ "DCA-004-Prodigy": {
+  "title": "The Prodigy",
+  "bytes": 804652,
+  "file": "dca-004-prodigy.pdf"
+ },
+ "DCA-005-Nightwatch": {
+  "title": "The Nightwatch",
+  "bytes": 761384,
+  "file": "dca-005-nightwatch.pdf"
+ },
+ "DCA-006-Detective": {
+  "title": "The Detective",
+  "bytes": 940021,
+  "file": "dca-006-detective.pdf"
+ },
+ "DCA-007-Sentinel": {
+  "title": "The Sentinel",
+  "bytes": 868905,
+  "file": "dca-007-sentinel.pdf"
+ },
+ "DCA-008-Marshal": {
+  "title": "The Marshal",
+  "bytes": 802373,
+  "file": "dca-008-marshal.pdf"
+ },
+ "XMA-001-Convener": {
+  "title": "The Convener",
+  "bytes": 1070198,
+  "file": "xma-001-convener.pdf"
+ },
+ "XMA-002-Telepath": {
+  "title": "The Telepath",
+  "bytes": 832645,
+  "file": "xma-002-telepath.pdf"
+ },
+ "XMA-003-Telekinetic": {
+  "title": "The Telekinetic",
+  "bytes": 714727,
+  "file": "xma-003-telekinetic.pdf"
+ },
+ "XMA-004-Shapeshifter": {
+  "title": "The Shapeshifter",
+  "bytes": 918999,
+  "file": "xma-004-shapeshifter.pdf"
+ },
+ "XMA-005-Mender": {
+  "title": "The Mender",
+  "bytes": 890726,
+  "file": "xma-005-mender.pdf"
+ },
+ "XMA-006-Speedster": {
+  "title": "The Speedster",
+  "bytes": 894656,
+  "file": "xma-006-speedster.pdf"
+ },
+ "XMA-007-Berserker": {
+  "title": "The Berserker",
+  "bytes": 923570,
+  "file": "xma-007-berserker.pdf"
+ },
+ "XMA-008-Seer": {
+  "title": "The Seer",
+  "bytes": 891603,
+  "file": "xma-008-seer.pdf"
+ },
+ "XMA-009-Elder": {
+  "title": "The Elder",
+  "bytes": 933185,
+  "file": "xma-009-elder.pdf"
+ },
+ "XMA-010-Recruiter": {
+  "title": "The Recruiter",
+  "bytes": 952140,
+  "file": "xma-010-recruiter.pdf"
+ },
+ "XMA-011-Warden": {
+  "title": "The Warden",
+  "bytes": 913352,
+  "file": "xma-011-warden.pdf"
+ }
+}
