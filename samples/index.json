@@ -1130,5 +1130,105 @@
   "file": "smurfs-archetypes/smf-052-leader-sample.pdf",
   "title": "The Leader",
   "author": "Aiman Sterling"
+ },
+ "SMF-053-Follower": {
+  "file": "smurfs-archetypes/smf-053-follower-sample.pdf",
+  "title": "The Follower",
+  "author": "Aiman Sterling"
+ },
+ "SMF-054-Diplomat": {
+  "file": "smurfs-archetypes/smf-054-diplomat-sample.pdf",
+  "title": "The Diplomat",
+  "author": "Aiman Sterling"
+ },
+ "SMF-055-Negotiator": {
+  "file": "smurfs-archetypes/smf-055-negotiator-sample.pdf",
+  "title": "The Negotiator",
+  "author": "Aiman Sterling"
+ },
+ "SMF-056-Storyteller": {
+  "file": "smurfs-archetypes/smf-056-storyteller-sample.pdf",
+  "title": "The Storyteller",
+  "author": "Aiman Sterling"
+ },
+ "SMF-057-Listener": {
+  "file": "smurfs-archetypes/smf-057-listener-sample.pdf",
+  "title": "The Listener",
+  "author": "Aiman Sterling"
+ },
+ "SMF-058-Matchmaker": {
+  "file": "smurfs-archetypes/smf-058-matchmaker-sample.pdf",
+  "title": "The Matchmaker",
+  "author": "Aiman Sterling"
+ },
+ "SMF-059-Rival": {
+  "file": "smurfs-archetypes/smf-059-rival-sample.pdf",
+  "title": "The Rival",
+  "author": "Aiman Sterling"
+ },
+ "SMF-060-Ally": {
+  "file": "smurfs-archetypes/smf-060-ally-sample.pdf",
+  "title": "The Ally",
+  "author": "Aiman Sterling"
+ },
+ "SMF-061-Mentor": {
+  "file": "smurfs-archetypes/smf-061-mentor-sample.pdf",
+  "title": "The Mentor",
+  "author": "Aiman Sterling"
+ },
+ "SMF-062-Student": {
+  "file": "smurfs-archetypes/smf-062-student-sample.pdf",
+  "title": "The Student",
+  "author": "Aiman Sterling"
+ },
+ "SMF-063-Ruler": {
+  "file": "smurfs-archetypes/smf-063-ruler-sample.pdf",
+  "title": "The Ruler",
+  "author": "Aiman Sterling"
+ },
+ "SMF-064-Servant": {
+  "file": "smurfs-archetypes/smf-064-servant-sample.pdf",
+  "title": "The Servant",
+  "author": "Aiman Sterling"
+ },
+ "SMF-065-Merchant": {
+  "file": "smurfs-archetypes/smf-065-merchant-sample.pdf",
+  "title": "The Merchant",
+  "author": "Aiman Sterling"
+ },
+ "SMF-066-Athlete": {
+  "file": "smurfs-archetypes/smf-066-athlete-sample.pdf",
+  "title": "The Athlete",
+  "author": "Aiman Sterling"
+ },
+ "SMF-067-Hunter": {
+  "file": "smurfs-archetypes/smf-067-hunter-sample.pdf",
+  "title": "The Hunter",
+  "author": "Aiman Sterling"
+ },
+ "SMF-068-Watcher": {
+  "file": "smurfs-archetypes/smf-068-watcher-sample.pdf",
+  "title": "The Watcher",
+  "author": "Aiman Sterling"
+ },
+ "SMF-069-Runner": {
+  "file": "smurfs-archetypes/smf-069-runner-sample.pdf",
+  "title": "The Runner",
+  "author": "Aiman Sterling"
+ },
+ "SMF-070-Climber": {
+  "file": "smurfs-archetypes/smf-070-climber-sample.pdf",
+  "title": "The Climber",
+  "author": "Aiman Sterling"
+ },
+ "SMF-071-Swimmer": {
+  "file": "smurfs-archetypes/smf-071-swimmer-sample.pdf",
+  "title": "The Swimmer",
+  "author": "Aiman Sterling"
+ },
+ "SMF-072-Dancer": {
+  "file": "smurfs-archetypes/smf-072-dancer-sample.pdf",
+  "title": "The Dancer",
+  "author": "Aiman Sterling"
  }
 }
