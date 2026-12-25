@@ -3,3 +3,4 @@ Allow: /
 Sitemap: https://putrabooks.github.io/sitemap.xml
 Sitemap: https://putrabooks.github.io/sitemap-samples.xml
 Sitemap: https://putrabooks.github.io/sitemap-index.xml
+Sitemap: https://putrabooks.github.io/sitemap-fleet-superagents.xml
