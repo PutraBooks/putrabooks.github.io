@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sentinel Archetypes — PutraBooks</title>
+<meta name="description" content="50 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Sentinel Archetypes — PutraBooks">
+<meta property="og:description" content="50 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://putrabooks.github.io/series/sentinel-archetypes.html">
+<link rel="canonical" href="https://putrabooks.github.io/series/the-craft-archetypes.html">
+<style>
+:root{--bg:#0e0f13;--card:#171922;--ink:#e8e6e1;--mut:#9a97a0;--gold:#d4a94e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:20px 0;border-bottom:1px solid #23252f;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:1.3rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;text-decoration:none;font-weight:bold}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:.95rem;font-family:Helvetica,Arial,sans-serif}
+nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:70px 0 50px}
+.hero h1{font-size:2.6rem;font-weight:normal;letter-spacing:.02em}
+.hero h1 b{color:var(--gold);font-weight:normal}
+.hero p{color:var(--mut);max-width:620px;margin:18px auto 30px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--gold);color:#141414;padding:14px 34px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;letter-spacing:.03em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;padding:36px 0}
+.book{text-align:center}
+.book img{width:100%;aspect-ratio:670/376;object-fit:cover;border-radius:6px;border:1px solid #23252f;display:block}
+.book a{display:block;text-decoration:none;color:var(--ink);font-size:.86rem;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+.book a:hover{color:var(--gold)}
+.book .p{color:var(--mut);font-size:.8rem}
+.imprints{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;padding:30px 0 60px}
+.card{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:28px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--gold)}
+.card h3{color:var(--gold);font-weight:normal;font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--mut);font-size:.92rem}
+.extras{padding:20px 0 60px}
+.extras h2,.shelf h2{font-weight:normal;font-size:1.6rem;color:var(--ink);border-bottom:1px solid #23252f;padding-bottom:12px;margin-bottom:8px}
+.xrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding-top:26px}
+.x{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:24px}
+.x h3{color:var(--gold);font-weight:normal;margin-bottom:8px}
+.x p{color:var(--mut);font-size:.9rem;margin-bottom:14px}
+.x a{color:var(--gold);text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
+footer{border-top:1px solid #23252f;color:var(--mut);padding:30px 0 50px;font-size:.85rem;font-family:Helvetica,Arial,sans-serif;text-align:center}
+.count{color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;padding-bottom:8px}
+
+details{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:0;margin-bottom:14px}
+details summary{cursor:pointer;padding:16px 20px;font-size:1.05rem;color:var(--ink);list-style:none;position:relative}
+details summary::-webkit-details-marker{display:none}
+details .inner{padding:0 20px 20px}
+details summary.hascv{display:flex;align-items:center;gap:16px}
+.cv{width:72px;height:108px;object-fit:cover;border-radius:4px;flex:0 0 auto;box-shadow:0 0 0 1px #23252f}
+.tw{display:inline-flex;flex-direction:column;gap:2px;font-size:1.02rem;line-height:1.25}
+.tw .vol{color:var(--mut);font-size:.85rem;font-weight:normal}
+.dsc{color:var(--mut);font-size:.95rem;margin:6px 0 12px}
+.toc{columns:2;column-gap:30px;margin:10px 0 16px;padding-left:18px}
+.toc li{color:var(--mut);font-size:.88rem;margin-bottom:3px;break-inside:avoid}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:8px 16px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.88rem;font-weight:bold}
+.btn-buy{background:var(--gold);color:#141414}
+.btn-sample{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+details.subsec{background:transparent;border:0;padding:0;margin:0}
+details.subsec summary{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;color:var(--ink);padding:16px 0 10px;border-bottom:1px solid #23252f;border-top:0}
+details.subsec .inner{padding:14px 0 4px}
+.cnt{color:var(--mut);font-size:.9rem}
+.subnav{margin:24px 0 8px}
+.subnav a{display:inline-block;background:var(--card);border:1px solid #23252f;border-radius:20px;padding:6px 16px;margin:4px 8px 4px 0;text-decoration:none;color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem}
+@media(max-width:700px){.toc{columns:1}}
+a.bl,a.bl b{color:inherit;text-decoration:none}a.bl:hover b{text-decoration:underline}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">PutraBooks</a></header>
+<div class="hero" style="padding-bottom:20px">
+<h1>Sentinel Archetypes</h1>
+<p>50 volumes — one complete study per archetype. By Aiman Sterling.</p>
+</div>
+<section class="shelf">
+<h2>Sentinel Archetypes — 50 volumes</h2>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-001-foundling.jpg" alt="Cover of The Foundling" loading="lazy">
+<span class="tw"><b>The Foundling</b><span class="vol"> · Vol. 1</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Arriving From Elsewhere</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A baby left on a towpath below the bridge at Barrowmere in the February of 1859, in a good coat with a repair to the left cuff, and the man that baby became. This volume follows Amos Rill from the flooded arch at the Ironworks in 1884, when the city decided what he was without asking him, through a rope walk fire and the arithmetic of a burning shed, a ledger of four hundred and six small jobs nobody voted money for, the night the river took the Lower Wharf while he was somewhere else, a purse that turned a service into a possession, and a boy who died copying him. It is a study of the foundling function rather than of any one man: why a city needs somebody from elsewhere to be good without a reason, what it costs that man to be permanently useful, and why the only change available at that position is four words said to the room instead of the man.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-002-castaway.jpg" alt="Cover of The Castaway" loading="lazy">
+<span class="tw"><b>The Castaway</b><span class="vol"> · Vol. 2</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Wreck That Made a Name</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On the night of 17 November 1887 a collier goes down at the mouth of the Barrowmere with nine aboard, and one man comes ashore at dawn holding the ship&#x27;s bell. Elias Storrow could not swim. The town decides that his survival is proof of a gift for the water, and over the next thirty-four years it makes him a pilot, a lifeboat coxswain, a harbour master and the name at the foot of a breakwater report. Seven families who lost a man in the wreck want to know why he was the one. This volume follows the cast of that wreck, from the Custom House inquiry to a boy on a coal staithe, a new collier named for the drowned master, a missing son, and a bell hung in the porch of the Sailors&#x27; Chapel. It is a study of the castaway function rather than of any one man: how a city turns an accident into a character reference, and what it costs the man who is made into evidence.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-003-emissary.jpg" alt="Cover of The Emissary" loading="lazy">
+<span class="tw"><b>The Emissary</b><span class="vol"> · Vol. 3</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Speaking for a World Not Here</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On 14 April 1884 nine delegates from the five upper river towns wait four hours in the Barrowmere courthouse hall, and are received for eleven minutes. The next month they hire Amos Treloar as their paid agent in the city at a hundred and twenty pounds a year, and for thirty-eight years he speaks for them in committee rooms, corridors, before Parliament and on the Joint River Board. He wins a weir, a dredger and a share of the water, and concedes the spring of Liddercombe and a sewer outfall above the Tarnside bathing place. Between the minutes and the promise there is a ledger only he has read. This volume follows the emissary from his first clause to the April morning he waits in the same hall as the old man of the delegation. It is a study of the emissary function rather than of any one man: what it costs to answer for people who will never read what was said.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-004-prodigy.jpg" alt="Cover of The Prodigy" loading="lazy">
+<span class="tw"><b>The Prodigy</b><span class="vol"> · Vol. 4</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Too Good Too Early</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On 30 September 1888 a girl of fourteen draws the new bridge at the low marsh and wins the county competition, and the judges assume the signature R. Calloway is her father&#x27;s. Ruth Calloway spends the next thirty-three years in the Borough Surveyor&#x27;s office at Barrowmere, from tracer at twelve shillings a week to a senior tracer&#x27;s bench at a hundred and fifty pounds a year. She draws the Swan Stairs footbridge, calculates the Cold Harbour wall, works out the Hollow Lane spans, designs the Harrow Hill tank, warns that the Marsh Bridge pier is settling, and draws the single arch of the Ferry Road Memorial Bridge. Every drawing goes out under another man&#x27;s name. This volume follows the prodigy function from a kitchen table to the opening of her last bridge in October 1922: what it costs to be early, and what a town owes to work it is glad to use and will not sign.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-005-nightwatch.jpg" alt="Cover of The Nightwatch" loading="lazy">
+<span class="tw"><b>The Nightwatch</b><span class="vol"> · Vol. 5</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Rooftop and the Rope</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On 14 March 1889 a waxed hemp line is found strung between the foundry stack and the corn exchange roof in Hobbs Lane, thirty feet above the street, and nobody admits to owning it. Elias Corbin, a roofer turned watchman for the Barrowmere Insurance Patrol, splices the cut line and uses it to put out fires the town never hears about. For thirty-eight years he walks the commercial streets at night and the roofs above them, stopping a smouldering heap of shavings, a tramp&#x27;s fire at a timber yard, a candle in a hayloft, a leaking gas joint, a boiler running dry and a smouldering gallery curtain. Then one night in November 1894 a decoy draws him onto the wrong roof while the corn exchange strong room is robbed and a porter dies. This volume follows the nightwatch function from the line on Hobbs Lane to the last round of 31 December 1922: what a town owes to work that can only be seen when it fails.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-006-detective.jpg" alt="Cover of The Detective" loading="lazy">
+<span class="tw"><b>The Detective</b><span class="vol"> · Vol. 6</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Fact That Will Not Fit</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On the morning of 6 October 1884 a dock watchman&#x27;s brown fustian coat is found folded on a coping stone at Lighter&#x27;s Reach with its pockets turned out, and the river is dragged for three days for a man who walked to the next county. Gideon Parr reads the coat at once and makes his name on the reading. For thirty-eight years he walks Barrowmere from the towpath to the courthouse, building cases out of ink, cloth, keys and small lies. In 1887 his certainty convicts a clerk named Septimus Hale of stealing money from the courthouse box; the clerk is innocent, serves five years and dies in the workhouse infirmary, while the real thief makes a deathbed confession too late to matter. This volume follows the detective function across the Tredgold half-crowns, the boy who vanished from the towpath, the offer of a desk and the last coat of 1922: what a city asks of the man who must always know, and what the answer costs the people he is certain about.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-007-sentinel.jpg" alt="Cover of The Sentinel" loading="lazy">
+<span class="tw"><b>The Sentinel</b><span class="vol"> · Vol. 7</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Standing Where Nothing Happens</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On the night of 14 October 1890 Solomon Vane stands in the rain at the Mill Bank gate of Harland and Fell for eleven hours while the town expects trouble, and nothing happens. At six in the morning he writes one word in a penny notebook: Nothing. He stays at that gate for thirty-two years, through strikes, floods and the bright years of war work, writing nothing most nights and standing where the works needs him. In 1902 the new manager moves him off the night gate to save a wage, and in January 1903 the pay office is robbed. In 1903 his wife dies at home while he keeps his post, and from that year his daughter will not stay in the room with him. This volume follows the sentinel function from the eleven hours of 1890 to the last night of 1922: what a town owes to a man whose work is invisible each time it succeeds, and what standing still costs him and the people nearest the gate.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-008-marshal.jpg" alt="Cover of The Marshal" loading="lazy">
+<span class="tw"><b>The Marshal</b><span class="vol"> · Vol. 8</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Authority on a Street</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On a March afternoon in 1888 four hundred gasworkers stand at the gate on Gas Lane, and Ephraim Dodd, marshal of the Barrowmere borough court, reads the Riot Act from the step of the weighbridge. The wind carries his voice away, and only the front rank hears him; the crowd goes home when the rain comes, and the court book records that the proclamation was read. For thirty-six years Dodd serves the court for fees and no pension, carrying an ash stick and a leather wallet of warrants inside a parish bounded by four stones. He holds a polling door, stands between a bailiff and a crowd at an eviction, loses the man he arrests over the river bridge, and watches the borough police grow into the force that will replace him. This volume follows the marshal from the reading of 1888 to the last day of 1922: what a town owes to borrowed authority, and what the bill costs the man who carries it and the people in the street.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-009-ranger.jpg" alt="Cover of The Ranger" loading="lazy">
+<span class="tw"><b>The Ranger</b><span class="vol"> · Vol. 9</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Long Walk Back</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-010-constable.jpg" alt="Cover of The Constable" loading="lazy">
+<span class="tw"><b>The Constable</b><span class="vol"> · Vol. 10</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the First Uniform</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-011-coroner.jpg" alt="Cover of The Coroner" loading="lazy">
+<span class="tw"><b>The Coroner</b><span class="vol"> · Vol. 11</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Naming the Cause</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-012-paragon.jpg" alt="Cover of The Paragon" loading="lazy">
+<span class="tw"><b>The Paragon</b><span class="vol"> · Vol. 12</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being the Best Known Thing</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-013-bulwark.jpg" alt="Cover of The Bulwark" loading="lazy">
+<span class="tw"><b>The Bulwark</b><span class="vol"> · Vol. 13</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Body Between</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-014-dynamo.jpg" alt="Cover of The Dynamo" loading="lazy">
+<span class="tw"><b>The Dynamo</b><span class="vol"> · Vol. 14</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Engine That Cannot Stop</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-015-tempest.jpg" alt="Cover of The Tempest" loading="lazy">
+<span class="tw"><b>The Tempest</b><span class="vol"> · Vol. 15</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Weather With a Temper</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-016-ember.jpg" alt="Cover of The Ember" loading="lazy">
+<span class="tw"><b>The Ember</b><span class="vol"> · Vol. 16</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Fire That Keeps</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-017-vanguard.jpg" alt="Cover of The Vanguard" loading="lazy">
+<span class="tw"><b>The Vanguard</b><span class="vol"> · Vol. 17</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Going First</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-018-aegis.jpg" alt="Cover of The Aegis" loading="lazy">
+<span class="tw"><b>The Aegis</b><span class="vol"> · Vol. 18</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Shield and Its Terms</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-019-titan.jpg" alt="Cover of The Titan" loading="lazy">
+<span class="tw"><b>The Titan</b><span class="vol"> · Vol. 19</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Size and the Room It Needs</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-020-machinist.jpg" alt="Cover of The Machinist" loading="lazy">
+<span class="tw"><b>The Machinist</b><span class="vol"> · Vol. 20</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Making the Tool Fit</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-021-chemist.jpg" alt="Cover of The Chemist" loading="lazy">
+<span class="tw"><b>The Chemist</b><span class="vol"> · Vol. 21</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Dose</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-022-registrar.jpg" alt="Cover of The Registrar" loading="lazy">
+<span class="tw"><b>The Registrar</b><span class="vol"> · Vol. 22</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Keeping What Is Not Wanted</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-023-bombardier.jpg" alt="Cover of The Bombardier" loading="lazy">
+<span class="tw"><b>The Bombardier</b><span class="vol"> · Vol. 23</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Loud Solution</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-024-aeronaut.jpg" alt="Cover of The Aeronaut" loading="lazy">
+<span class="tw"><b>The Aeronaut</b><span class="vol"> · Vol. 24</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Going Up and Getting Down</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-025-cryptographer.jpg" alt="Cover of The Cryptographer" loading="lazy">
+<span class="tw"><b>The Cryptographer</b><span class="vol"> · Vol. 25</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Lock Nobody Sees</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-026-usurper.jpg" alt="Cover of The Usurper" loading="lazy">
+<span class="tw"><b>The Usurper</b><span class="vol"> · Vol. 26</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Seat Taken</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-027-parasite.jpg" alt="Cover of The Parasite" loading="lazy">
+<span class="tw"><b>The Parasite</b><span class="vol"> · Vol. 27</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Living on Another</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-028-mirror.jpg" alt="Cover of The Mirror" loading="lazy">
+<span class="tw"><b>The Mirror</b><span class="vol"> · Vol. 28</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being the Copy</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-029-hollow.jpg" alt="Cover of The Hollow" loading="lazy">
+<span class="tw"><b>The Hollow</b><span class="vol"> · Vol. 29</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Man With Nothing Inside</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-030-apostate.jpg" alt="Cover of The Apostate" loading="lazy">
+<span class="tw"><b>The Apostate</b><span class="vol"> · Vol. 30</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Leaving the Creed</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-031-addict.jpg" alt="Cover of The Addict" loading="lazy">
+<span class="tw"><b>The Addict</b><span class="vol"> · Vol. 31</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Thing That Helps</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-032-renegade.jpg" alt="Cover of The Renegade" loading="lazy">
+<span class="tw"><b>The Renegade</b><span class="vol"> · Vol. 32</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Rule Broken on Purpose</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-033-protege.jpg" alt="Cover of The Protege" loading="lazy">
+<span class="tw"><b>The Protege</b><span class="vol"> · Vol. 33</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Chosen</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-034-confidant.jpg" alt="Cover of The Confidant" loading="lazy">
+<span class="tw"><b>The Confidant</b><span class="vol"> · Vol. 34</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Knowing and Not Saying</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-035-chronicler.jpg" alt="Cover of The Chronicler" loading="lazy">
+<span class="tw"><b>The Chronicler</b><span class="vol"> · Vol. 35</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Writing It Down</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-036-companion.jpg" alt="Cover of The Companion" loading="lazy">
+<span class="tw"><b>The Companion</b><span class="vol"> · Vol. 36</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Staying</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-037-handler.jpg" alt="Cover of The Handler" loading="lazy">
+<span class="tw"><b>The Handler</b><span class="vol"> · Vol. 37</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Managing a Dangerous Friend</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-038-successor.jpg" alt="Cover of The Successor" loading="lazy">
+<span class="tw"><b>The Successor</b><span class="vol"> · Vol. 38</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Waiting for the Chair</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-039-bystander.jpg" alt="Cover of The Bystander" loading="lazy">
+<span class="tw"><b>The Bystander</b><span class="vol"> · Vol. 39</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Seeing and Testifying</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-040-benefactor.jpg" alt="Cover of The Benefactor" loading="lazy">
+<span class="tw"><b>The Benefactor</b><span class="vol"> · Vol. 40</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Paying for It</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-041-surveyor.jpg" alt="Cover of The Surveyor" loading="lazy">
+<span class="tw"><b>The Surveyor</b><span class="vol"> · Vol. 41</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Mapping Ground Nobody Owns</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Surveyor follows Samuel Dodd through thirty years in the Barrowmere survey office at 4 Bell Yard, from chain-man in 1874 and city surveyor in 1876 to his final line in 1906. Built from the field books, day books, fair copies and the minutes of the council, the volume sets the cost of a city&#x27;s lines against the salary book that priced them: 142 miles chained in one season, a flood line run in 1878 that the finance committee refused to pay for, the Sheet 9 credit in six-point type, and eleven days of walking to replace a map the city had never copied after the fire of 1902. It ends in 1946, when the brass bolt at Gasworks Lane still agrees with the field book to a tenth of an inch.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-042-ferryman.jpg" alt="Cover of The Ferryman" loading="lazy">
+<span class="tw"><b>The Ferryman</b><span class="vol"> · Vol. 42</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Carrying People Across Water</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Ferryman follows Arod Pike, who held the Mill Street crossing on the river Senn at Barrowmere from 1868 to 1890, and the punt, the fare box and the ledger that made his office exact. Built from his ferry book, the quarter sessions licence roll, the parish rate book and the inquiry into one lost boat, the volume counts 58,214 passages and 205,274 paid pennies across twenty-two years, and 2,940 crossings given on trust. It sets the one-penny fare against the cost of timber, tar and a body that aged on the water, follows the rival green boat and the iron bridge that ended the trade, and ends with the gauge board taken down and the ferry house pulled down, leaving the iron rings in the second step.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-043-sexton.jpg" alt="Cover of The Sexton" loading="lazy">
+<span class="tw"><b>The Sexton</b><span class="vol"> · Vol. 43</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Keeping the Dead in Order</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Sexton follows Amos Ryle through thirty years at the municipal cemetery in Fennick Lane, Barrowmere, from his appointment in January 1867 at sixty pounds a year to his retirement in December 1897 on a pension of eighteen. The volume is built from the burial register, the governors&#x27; minutes, the fee book, the surveyor&#x27;s plan and the sexton&#x27;s own day books, which nobody asked him to keep. It shows an office that looked like caretaking and was in fact record keeping: 6,914 entries in one hand, 2,186 graves cut by the same man, and 226 in an unmarked pauper strip whose positions survived only on his private sheet. It prices the winter grave at one and nine, follows the drainage estimated at four hundred and ten pounds and never laid, and ends with a stone that gives 1,847 where the register gives 1,614.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-044-harbormaster.jpg" alt="Cover of The Harbormaster" loading="lazy">
+<span class="tw"><b>The Harbormaster</b><span class="vol"> · Vol. 44</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Knowing What the Tide Will Bring</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the office that reads a harbour rather than rules it: the sounding returns of the Barrowmere bar, the printed tide book and its errors, the berth ledger and the pilotage register, the dredge and its debt, and the night a gale forced one signal that was a judgement and not an order.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-045-undertaker.jpg" alt="Cover of The Undertaker" loading="lazy">
+<span class="tw"><b>The Undertaker</b><span class="vol"> · Vol. 45</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Trade Nobody Wants to Inherit</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-046-schoolmaster.jpg" alt="Cover of The Schoolmaster" loading="lazy">
+<span class="tw"><b>The Schoolmaster</b><span class="vol"> · Vol. 46</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Teaching a City Its Manners</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Schoolmaster follows Elias Rusk through nineteen years in the second room behind the town hall in Barrowmere, from September 1871 to July 1893. Built from the roll, the ledger of the room, the primer proofs, the certificate stubs and the minutes of the committee and the board, the volume sets a method against a rate: a sixteen-page primer and a form of four sentences for stating a dispute, taught to boys of seven and to grown men in the evening class, measured by the mill at eighteen pence a week and by the board at thirty-two seats and forty-six degrees. It ends in a store room with four steel cupboards, and in the two boxes and a key deposited in 1961.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-047-physician.jpg" alt="Cover of The Physician" loading="lazy">
+<span class="tw"><b>The Physician</b><span class="vol"> · Vol. 47</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Called Too Late</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the Physician as the figure a city calls too late: thirty years of one dispensary physician in Barrowmere, drawn from eleven case books, a letter book, an obstetric register and a weekly return of deaths, and arguing that the interval between the harm and the help is the only thing a physician actually controls.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-048-magistrate.jpg" alt="Cover of The Magistrate" loading="lazy">
+<span class="tw"><b>The Magistrate</b><span class="vol"> · Vol. 48</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Room That Decides</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A stipendiary magistrate sits alone in a room on the first floor of a courthouse in a river city, and decides. Edmund Thrale took that bench at Michaelmas 1884 and was still on it in the autumn of 1922, and in the years between he fined, bound over, committed and sent away the small cases a city produces every morning: a loaf taken from a baker&#x27;s shelf, a wage held back for breakage, a boy absent from school, a man drunk in the market hall. This study follows the function rather than the man. It measures what a decision costs when it is made in eleven minutes in public, what the record keeps and what it loses, and what a city quietly pays for a room that clears its list by four o&#x27;clock. Barrowmere, its flood line, its foundry and its newspaper are all here, and so is the arithmetic of a bench that cannot adjourn the list.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-049-banker.jpg" alt="Cover of The Banker" loading="lazy">
+<span class="tw"><b>The Banker</b><span class="vol"> · Vol. 49</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Lending What Is Not Yours</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Banker follows the Barrowmere Bank as an institution rather than a man: the long banking room on the corner of the market place, the mahogany counter with its brass rail worn pale in the middle, the screen through which a passbook passes and a voice is answered, and the desks, presses and strongroom door behind it. Built from the ledgers, minute book, discount book, deed boxes and valuer&#x27;s notebooks, the volume follows the margin between what the bank paid for money and what it charged for it, the mortgage on a terrace of cottages, the reserve that was a judgement and not a rule, the Tuesday run paid out in coin, and the winding-up that returned six shillings and eightpence in the pound to 1,140 depositors and creditors in February 1868.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/sentinel-archetypes/dca-050-lighthousekeeper.jpg" alt="Cover of The Lighthouse Keeper" loading="lazy">
+<span class="tw"><b>The Lighthouse Keeper</b><span class="vol"> · Vol. 50</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Light That Cannot Be Ignored</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Lighthouse Keeper follows Arod Pike through thirty-six years on the north head at the mouth of the river Senn, from 1855 to the night of 14 September 1891, when he lit the lamp for the last time and handed the tower to a younger man. Built from seventy log books, the Harbour Commissioners&#x27; minutes, the fine book, the oil accounts and a folded page of notes left in the 1891 volume, the study prices what the office priced — the wage, the colza, the lens, the ten-shilling fine — and sets it against the hours nobody counted: fifteen and a half of them on a November night, the bell every half minute in fog, the second filling of the reservoir at half past twelve, and the ninety-four slate steps climbed four times a night in winter.</p>
+</div>
+</details>
+</section>
+<footer>PutraBooks — DRM-free e-books. <a href="/" style="color:var(--gold)">All titles</a></footer>
+</div>
+</body>
+</html>

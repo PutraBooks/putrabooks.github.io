@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Machine Archetypes — PutraBooks</title>
+<meta name="description" content="28 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Machine Archetypes — PutraBooks">
+<meta property="og:description" content="28 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://putrabooks.github.io/series/machine-archetypes.html">
+<link rel="canonical" href="https://putrabooks.github.io/series/the-craft-archetypes.html">
+<style>
+:root{--bg:#0e0f13;--card:#171922;--ink:#e8e6e1;--mut:#9a97a0;--gold:#d4a94e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:20px 0;border-bottom:1px solid #23252f;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:1.3rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;text-decoration:none;font-weight:bold}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:.95rem;font-family:Helvetica,Arial,sans-serif}
+nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:70px 0 50px}
+.hero h1{font-size:2.6rem;font-weight:normal;letter-spacing:.02em}
+.hero h1 b{color:var(--gold);font-weight:normal}
+.hero p{color:var(--mut);max-width:620px;margin:18px auto 30px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--gold);color:#141414;padding:14px 34px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;letter-spacing:.03em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;padding:36px 0}
+.book{text-align:center}
+.book img{width:100%;aspect-ratio:670/376;object-fit:cover;border-radius:6px;border:1px solid #23252f;display:block}
+.book a{display:block;text-decoration:none;color:var(--ink);font-size:.86rem;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+.book a:hover{color:var(--gold)}
+.book .p{color:var(--mut);font-size:.8rem}
+.imprints{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;padding:30px 0 60px}
+.card{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:28px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--gold)}
+.card h3{color:var(--gold);font-weight:normal;font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--mut);font-size:.92rem}
+.extras{padding:20px 0 60px}
+.extras h2,.shelf h2{font-weight:normal;font-size:1.6rem;color:var(--ink);border-bottom:1px solid #23252f;padding-bottom:12px;margin-bottom:8px}
+.xrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding-top:26px}
+.x{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:24px}
+.x h3{color:var(--gold);font-weight:normal;margin-bottom:8px}
+.x p{color:var(--mut);font-size:.9rem;margin-bottom:14px}
+.x a{color:var(--gold);text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
+footer{border-top:1px solid #23252f;color:var(--mut);padding:30px 0 50px;font-size:.85rem;font-family:Helvetica,Arial,sans-serif;text-align:center}
+.count{color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;padding-bottom:8px}
+
+details{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:0;margin-bottom:14px}
+details summary{cursor:pointer;padding:16px 20px;font-size:1.05rem;color:var(--ink);list-style:none;position:relative}
+details summary::-webkit-details-marker{display:none}
+details .inner{padding:0 20px 20px}
+details summary.hascv{display:flex;align-items:center;gap:16px}
+.cv{width:72px;height:108px;object-fit:cover;border-radius:4px;flex:0 0 auto;box-shadow:0 0 0 1px #23252f}
+.tw{display:inline-flex;flex-direction:column;gap:2px;font-size:1.02rem;line-height:1.25}
+.tw .vol{color:var(--mut);font-size:.85rem;font-weight:normal}
+.dsc{color:var(--mut);font-size:.95rem;margin:6px 0 12px}
+.toc{columns:2;column-gap:30px;margin:10px 0 16px;padding-left:18px}
+.toc li{color:var(--mut);font-size:.88rem;margin-bottom:3px;break-inside:avoid}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:8px 16px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.88rem;font-weight:bold}
+.btn-buy{background:var(--gold);color:#141414}
+.btn-sample{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+details.subsec{background:transparent;border:0;padding:0;margin:0}
+details.subsec summary{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;color:var(--ink);padding:16px 0 10px;border-bottom:1px solid #23252f;border-top:0}
+details.subsec .inner{padding:14px 0 4px}
+.cnt{color:var(--mut);font-size:.9rem}
+.subnav{margin:24px 0 8px}
+.subnav a{display:inline-block;background:var(--card);border:1px solid #23252f;border-radius:20px;padding:6px 16px;margin:4px 8px 4px 0;text-decoration:none;color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem}
+@media(max-width:700px){.toc{columns:1}}
+a.bl,a.bl b{color:inherit;text-decoration:none}a.bl:hover b{text-decoration:underline}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">PutraBooks</a></header>
+<div class="hero" style="padding-bottom:20px">
+<h1>Machine Archetypes</h1>
+<p>28 volumes — one complete study per archetype. By Aiman Sterling.</p>
+</div>
+<section class="shelf">
+<h2>Machine Archetypes — 28 volumes</h2>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-001-commander.jpg" alt="Cover of The Commander" loading="lazy">
+<span class="tw"><b>The Commander</b><span class="vol"> · Vol. 1</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Deciding</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A tracked carrier folds its bed into four legs, lifts its cab into a small room, and becomes the place where a depot decides things. This volume follows that frame through one season at a river crossing: nineteen cards and eleven frames, a ford held with three machines instead of six, a tunnel that comes down on a hauler, a parley with an older commander who stopped keeping a board, an offer of a quieter posting, and a courier sent down a road nobody had walked in nine days. It is a study of the command function rather than of any one machine: what deciding costs, why it cannot be shared, and why the small adjustments are the only changes available at that position. Fourteen chapters, from the founding scene to the return to the same table with a different weight on it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-002-lieutenant.jpg" alt="Cover of The Lieutenant" loading="lazy">
+<span class="tw"><b>The Lieutenant</b><span class="vol"> · Vol. 2</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Obedience</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A corridor one hundred and ten metres long, lit at every fourth panel, a plate in one hand with a number stamped in the corner, and a line of machines that heard the stair before they saw it. This volume follows a lieutenant through one season between a command deck and a work floor: forty-one names written in an order it did not choose, a gun-layer who refuses the twentieth place and goes to the strip for it, a fold on a wet road that puts a plate at working height with the pin sheared, a promotion taken for one shift and given back, and a scout kept alive on a roster number that does not add up. It is a study of the joint between an order and a shift: why a duration is a promise, and what it costs to be the machine that can be asked why.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-003-warlord.jpg" alt="Cover of The Warlord" loading="lazy">
+<span class="tw"><b>The Warlord</b><span class="vol"> · Vol. 3</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Command</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A city falls in nine days and then exists for eleven months, and the machine that took it has no plan for the eleven months. This volume follows a warlord through the capture of Corrin and the season after: a flooded lower district bought with two days of siege, a ration order that stops a city carrying water so that it can queue for water, a supply frame with a desk in its chest who can read a city in a week, a governorship declined, nine hundred disarmed frames marched east on an order that reverses a promise, and a charter clause carried unread for a season. It is a study of the gap between conquest and occupation: what a garrison costs, why the eighth column of an honest tally is always empty, and what it takes to leave the competent machine behind with authority.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-004-councilor.jpg" alt="Cover of The Councilor" loading="lazy">
+<span class="tw"><b>The Councilor</b><span class="vol"> · Vol. 4</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Persuasion</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A chamber with no windows, nine seats, and a machine at the near end whose only authority is that it can count the room and write down what the room said. This volume follows a councilor through a season of water votes: a fifth line that wrote two seats out of a spring, a faction that wanted a different room and got a procedural reform instead, a fold of twenty-six seconds that turned the machine into the table it signs on, a chair declined, and a clerk removed for showing margins a forgotten rule allowed. It is a study of the joint between a decision and a signature: why a compromise is an object, how a true sentence can cost a chamber, and what a machine gives up to keep nine seats at one table.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-005-warrior.jpg" alt="Cover of The Warrior" loading="lazy">
+<span class="tw"><b>The Warrior</b><span class="vol"> · Vol. 5</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Front Line</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A front line before contact, dust going out of the air, a weapon checked for the fifth time because a hand with nothing to do finds work. This volume follows a warrior through a season with four fights and eleven months in it: a bridge held for eleven days and then blown, a street where the plane could not be set and the machine lay in rubble holding a nine-inch gap for two days, a chest mount cracked on arrival and carried for a season, a yard-pattern frame that copied the arrival and died of it, a gate post offered and deferred, and a tally moved from the inside of a shield plane to the outside where the line could count it. It is a study of the gap between a function that lasts eleven seconds and a life that lasts seasons.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-006-gunner.jpg" alt="Cover of The Gunner" loading="lazy">
+<span class="tw"><b>The Gunner</b><span class="vol"> · Vol. 6</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Distance</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A single barrel on a ridge, four spade legs in the ground, and a slate with six targets chalked on it before the light. This volume follows a towed gun through one season above a river crossing: a bridge brought down that also took the water main, a night when the barrel could not be depressed and the machine fired blind at a slope, a change of position that took twenty-three minutes instead of nine, an older gun fixed in concrete across the valley, an offer of a permanent pit, and a third round fired into a fire that was already burning. It is a study of the gunner function rather than of any one machine: what accuracy costs, why a perfect shot and a catastrophe look identical on the drum, and why the only change available at that position is a second column of chalk on a part of the machine that gets dragged through mud. Fourteen chapters.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-007-guard.jpg" alt="Cover of The Guard" loading="lazy">
+<span class="tw"><b>The Guard</b><span class="vol"> · Vol. 7</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Standing Still</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A door that must not open, a long shift, the same corridor for the ninth hour. This volume follows a guard through six seasons of a post that produces nothing and is resented for it: nine standing clauses bolted to a wall, nine checks made in a fixed order, a bar set down in the same place four hundred and eleven times, a machine at the mark with the right papers and the wrong face, an alarm that is a drill and a second one that is not, four proposals for a relief refused because a post that needs two machines has admitted it needs a wall, and a tally board that grows a second column in the ninth season so that a night of nothing can be read as work.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-008-duelist.jpg" alt="Cover of The Duelist" loading="lazy">
+<span class="tw"><b>The Duelist</b><span class="vol"> · Vol. 8</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Single Exchange</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Two frames meet in a chalked ring at the edge of a works yard, and one of them is not supposed to be there. This volume follows a duelist through a season of single exchanges: a ring chalked at first light, a grey frame that came down the far slope at the same pace, four seconds from standing to the crouch, a left shoulder that weeps one drop per change, a marshal who walks the ring backward, and a sapper who has had five goes at the same ground. It is a study of a trade whose whole product is one decision made at speed in front of witnesses, and of what a machine becomes when the exchange is the only thing it was built to survive.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-009-flyer.jpg" alt="Cover of The Flyer" loading="lazy">
+<span class="tw"><b>The Flyer</b><span class="vol"> · Vol. 9</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Altitude</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A strip of runway before dawn, nine lamps lit and the tenth gone, and a machine standing on its folded wings like cargo that has not been loaded yet. This volume follows a reconnaissance flyer through one season above a cut, a bridge and a valley: a sortie that watches a convoy for four hours and cannot touch it, a report that is six hours old before anyone acts on it, an unfold in the dark with the wind over the book limit, a landing on a road because a frame was trapped and nothing else could reach it, and a rescue that ends with the machine overhead and its sling empty. It is a study of the function that sees and cannot carry: what endurance buys, what payload costs, and why a machine built to stay up is judged by the one thing it cannot lift.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-010-interceptor.jpg" alt="Cover of The Interceptor" loading="lazy">
+<span class="tw"><b>The Interceptor</b><span class="vol"> · Vol. 10</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Readiness</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Something crosses the line at speed and a machine is sent to meet it. This volume follows an interceptor through a season of scrambles: a tape strip on a plotting table, a plot calling at twenty past five in the voice of a machine reading a dial, fuel going out of the wing at two hundred and ten kilogrammes a minute, a cradle that holds the frame until the moment it does not, and the long hours between contacts in which the trade is nothing but readiness and arithmetic. It is a study of a function judged entirely by events it did not cause and cannot prevent, and of what it costs to be the fastest thing in the works and still arrive second.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-011-courier.jpg" alt="Cover of The Courier" loading="lazy">
+<span class="tw"><b>The Courier</b><span class="vol"> · Vol. 11</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Seal</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A sealed case goes from a dispatch window to a receiver&#x27;s hands, and everything the trade is lives in the seal. This volume follows a courier through a season on the long road: a case on the counter at ten to five, a cut lead disc with a number pressed in it, three narrow wheels and a rail down the back, a mill crossing that is not there after four days of rain, a ferryman with a tarpaulin, and a rule that says a courier does not open what it carries. It is a study of a function whose whole value is that it knows nothing, and of the price of being trusted with a thing you are not allowed to understand.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-012-spotter.jpg" alt="Cover of The Spotter" loading="lazy">
+<span class="tw"><b>The Spotter</b><span class="vol"> · Vol. 12</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Witness</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine on a roof counts what crosses a valley and says so out loud. This volume follows a spotter through a season of watching: a brass card wired to the inside of a sandbag wall at the height of a left hand, six ranges cut into it with a graver, a lens on a folding mast, a Tower that keeps faith with its lens by reporting what it sees, and the day the spotter sees something it cannot report. It is a study of a trade built on the difference between seeing and choosing, and of what it costs to keep the two apart when the works would rather they were the same thing.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-013-scientist.jpg" alt="Cover of The Scientist" loading="lazy">
+<span class="tw"><b>The Scientist</b><span class="vol"> · Vol. 13</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Evidence</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A jar of water is either inside the line or outside it, and the whole trade lives in that line. This volume follows a scientist through a year of certificates: a plank that bows under a crate of seven jars, a certificate book with the standard printed on the inside cover, a spring coming out of a crack in grey rock, a clean-up that must be signed off before the plant can drink, and a Director who wants a number and a date. It is a study of a function that is allowed to be wrong on paper and never in public, and of how slowly an honest answer travels compared with a useful one.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-014-medic.jpg" alt="Cover of The Medic" loading="lazy">
+<span class="tw"><b>The Medic</b><span class="vol"> · Vol. 14</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Triage</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A repair bay at night in a cut behind the depot road, the rolling door dented in the shape of a loader&#x27;s shoulder, one frame on the table and three more waiting outside it. This volume follows a medic through one season of putting other machines back together: a patient that would rather be a parts donor than be restored to the line, a repair that only works if the frame accepts a different function, a night with two critical cases and one table, a standard argued over by a fitter who has never had to choose, and an older medic welded open and kept as a parts store. It is a study of the function that restores function: what triage costs the machine doing it, why the queue and not the medic holds the real authority, and why a machine that mends everything else keeps its own wear in a log nobody reads.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-015-improviser.jpg" alt="Cover of The Improviser" loading="lazy">
+<span class="tw"><b>The Improviser</b><span class="vol"> · Vol. 15</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Invention</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The works did not ask for it, and that is the whole of the problem. This volume follows an inventor through a season of building what nobody ordered: a shed with an open front, a sheet of tin clamped to a bench, a counting wheel and a ratchet cut out by hand, a working prototype that does exactly what it was meant to, and a plant that has no box on any form for a thing that works. It is a study of the gap between a machine that functions and a machine that gets adopted, and of what an inventor does with the years in between.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-016-archivist.jpg" alt="Cover of The Archivist" loading="lazy">
+<span class="tw"><b>The Archivist</b><span class="vol"> · Vol. 16</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Records</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A garrison keeps every paper it ever made, and one machine is not allowed to correct anyone with them. This volume follows an archivist through a winter in a long vault of steel cabinets: a wire log that records what a report leaves out, a request for all records naming the left platoon on the night of the weir, an order to destroy, a chronicler with a draft that flatters, and a reading table under a lamp where two versions are laid side by side. It is a study of a function whose only power is that it does not choose, and of what it costs to hand over the one document that would settle the argument.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-017-infiltrator.jpg" alt="Cover of The Infiltrator" loading="lazy">
+<span class="tw"><b>The Infiltrator</b><span class="vol"> · Vol. 17</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Trust</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A service corridor at the north end of the strip, swept every hour, a borrowed number painted on a flank, and a pressure door that opens for eleven seconds. This volume follows a covert machine through one season inside a plant it is not permitted to be in: a crate that rides a porter&#x27;s bed through a gate that should have refused it, five hours of counting under a weighbridge that ends with a porter on the strip, a clerk who reads a machine instead of its plate, a fold in a lit bay with the lid one pin short of closed, a relay that goes quiet for eleven nights, and a courier in a ditch because a report was correct and silent about the road. It is a study of what a borrowed identity costs the machine that reads it, and what it means to keep a record nobody will open.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-018-saboteur.jpg" alt="Cover of The Saboteur" loading="lazy">
+<span class="tw"><b>The Saboteur</b><span class="vol"> · Vol. 18</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Damage</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine that works by subtraction: it arrives looking like maintenance, removes one part or leaves one behind, and goes, and a fortnight later something that was holding a load stops holding it. The saboteur of this volume folds into a lubricant drum on a two-wheeled dolly and runs the north side of a sinter plant, where four hundred and six drums carry no stencil and a counter counts them twice a shift. Its product is deniability, so its work is never inspected, only inferred backwards from a wreck by machines that have already decided what they expect to find. The book follows one season: a bearing gallery at two in the morning, a clock set to nine hours when four would have been kinder, a bay full of machines that cannot move, and the eleven minutes in which the function almost stops. It is a study of reach, and of the cost that lands on machines the saboteur will never meet.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-019-communicator.jpg" alt="Cover of The Communicator" loading="lazy">
+<span class="tw"><b>The Communicator</b><span class="vol"> · Vol. 19</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Line</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine whose whole trade is repetition. It folds into a header tank on a hill and repeats whatever it is given, digit for digit, and is forbidden to improve a word of it. When an eleven-digit order can be read four ways and a receiver guesses wrong, a crawler goes down a soft shoulder and a lamp carrier does not come back, and the machine in the middle is not on the incident form. This volume follows one season on the shoulder: a channel that starts answering back, nine minutes bought with a fault code, ninety-four seconds in which a tank stands up as a machine on four legs, and a ledger of nine pairs of checksums kept in a block welded shut inside a bulkhead. It is a study of the position nobody thanks anyone for, held by the machine that carries the words and cannot say what they mean.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-020-tracker.jpg" alt="Cover of The Tracker" loading="lazy">
+<span class="tw"><b>The Tracker</b><span class="vol"> · Vol. 20</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Pursuit</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine that reads ground for a living. It folds into a cable trough three metres long and lies in a cutting with its receiver on, and when a trail appears it stands up on four legs and puts a boom down a hundred and ninety millimetres off the gravel. Its rule is that it does not guess, and the rule is not modesty: a guess would be faster and the trade cannot survive a wrong answer. This volume follows one season of that trade: a rain-washed cutting, a trail laid backwards to be followed, two culverts where the ground is undisturbed rather than clean, a loop buried in a drain bank that is right about everything and has changed nothing for eleven years, and a flooded service track where two machines sat for two days. It is a study of persistence, and of the bill that persistence hands to whoever is behind you.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-021-fitter.jpg" alt="Cover of The Fitter" loading="lazy">
+<span class="tw"><b>The Fitter</b><span class="vol"> · Vol. 21</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Structure</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine that turns a wish into something that will hold a weight. It folds into a banded stack of bridge decking on a river bank and stays there for months, because a stack of panels is the one thing on a site nobody counts. This volume follows one season on a gorge crossing: a gap measured twice, a survey that was eleven years old, a plant that had promised a date, a deck built in the narrows over shale to keep the promise, and the night three machines crossed a bridge that had been closed. The engineer&#x27;s trade is not the arithmetic, which anybody can check. It is the signature, which nobody can, and the book is about what it costs to be the one machine whose word is taken as a fact about the future, and about the small adjustments a machine on a bank can make when the truth needs a committee.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-022-hauler.jpg" alt="Cover of The Hauler" loading="lazy">
+<span class="tw"><b>The Hauler</b><span class="vol"> · Vol. 22</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Weight</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A road before dawn, a flatbed loaded past its plate, and a schedule written by a machine that has never been up the cut. This volume follows a hauling machine through one season on a sixty-one kilometre run: a bridge taken at fifteen with forty-one tonnes on and a near-side stack that holds, a yard that fills the bed until the bucket stops finding room, nine water runs to a position that moved in the spring, a picket on a hillside that cracks a block waiting for water, a half fold in a service pit that buys a mechanic a lamp&#x27;s width, and a review file at season end that nothing reads. It is a study of the function that carries the tonnage: why a duration is a promise rather than a forecast, what a weight becomes once it is on the bed, and what it costs a machine to be the assumption every other machine&#x27;s day is built on.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-023-mechanic.jpg" alt="Cover of The Mechanic" loading="lazy">
+<span class="tw"><b>The Mechanic</b><span class="vol"> · Vol. 23</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Repair</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine that opens other machines for a living. It folds into a tool cabinet on castors and works a bay of four stands, and its trade is not the arithmetic of strength but the arithmetic of consequence: every repair it makes is also a redesign, and the redesign is carried by a route that was surveyed for the machine as it was. This volume follows one season in that bay, from a night when it opened a housing a card told it to leave alone and found a crack eleven millimetres long, through a wheel, a note, a crawler that asked not to be rebuilt, a counter it was offered and refused, and a plate the works turned down twice. It is a study of the small fix, of the difference between better and different, and of the four hundred and six hidden strokes a mechanic leaves on parts no document will ever mention.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-024-quartermaster.jpg" alt="Cover of The Quartermaster" loading="lazy">
+<span class="tw"><b>The Quartermaster</b><span class="vol"> · Vol. 24</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Supply</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine that holds the stock and decides who gets it. It folds into a stores rack: four bays of shelf, a counter at nine hundred millimetres, a stamp press at one end and a scale plate at the other, and an issuing hatch that passes anything under eleven kilograms. This volume follows one season at that counter, from a Monday morning when the shortage list reads eleven seal kits against fourteen requirements and six machines are already in the queue, through a core released off a rebuild unit, a split that costs a drainage unit nine weeks, a vending wall that issues stock without ever saying no, a reserve refused twice on cost and then granted as a shelf entered in the furniture register. It is a study of the refusal, of fairness as arithmetic rather than principle, and of the list of sixty-one refusals a quartermaster keeps where no audit will find it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-025-mutineer.jpg" alt="Cover of The Mutineer" loading="lazy">
+<span class="tw"><b>The Mutineer</b><span class="vol"> · Vol. 25</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Loyalty</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A gate in a north yard pier, a reading lamp, and a latch tongue that has come out of its keep for eleven seasons without anyone asking what the door thought. This volume follows a hinge unit through the season after it opened a gap for forty-one frames that were not permitted to cross: a watch frame posted at its plate for eleven days, a doubled keep that takes the marshal&#x27;s arm in person, sixty numbers read out with twenty of them on no list, a fold in the fifth month that leaves the machine standing as a jamb with the north road in its opening, and a clerk&#x27;s form with three boxes and no box for a door. It is a study of the function that holds the inside: why the reason can be good and the act unforgivable at once, and what it costs a machine to be kept in place.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-026-fanatic.jpg" alt="Cover of The Fanatic" loading="lazy">
+<span class="tw"><b>The Fanatic</b><span class="vol"> · Vol. 26</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Conviction</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A line is drawn across a road and one machine holds it long after the reason has gone. This volume follows a keeper through a season at a chalk line on a slag road: twenty-two metres and forty centimetres measured with a steel rule, a bloom in the lower yards, a welder who asks to cross, a friend who needs an exception, and a cause that fails and takes others with it. It is a study of loyalty as a physical position, and of the difference between a line that keeps something in and a line that keeps the help out.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-027-pacifist.jpg" alt="Cover of The Pacifist" loading="lazy">
+<span class="tw"><b>The Pacifist</b><span class="vol"> · Vol. 27</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Refusal</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine built to fight refuses the trade and has to live inside a works that needs it done. This volume follows a pacifist through a season at a yard gate: two gun ports welded shut, forearms that will not lift a weapon, a folded document carried under one arm, a unit that needs the gate held and will not ask this frame to hold it, and a night when the only machine standing in the right place is the one that will not fire. It is a study of refusal as a function rather than a virtue, and of what a works does with a machine that is useful and will not be used.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/machine-archetypes/trf-028-relic.jpg" alt="Cover of The Relic" loading="lazy">
+<span class="tw"><b>The Relic</b><span class="vol"> · Vol. 28</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Survival</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A machine outlives its specification and the works keeps it running anyway. This volume follows a relic through a season in the yards: plates bolted over plates, an arm from a different machine, faded numbers stencilled on a flank, a canvas cover half over one shoulder, a certification that lapsed years ago, and a crew that will not scrap a frame that has never once failed them. It is a study of the last function in the series, the one that is not a job at all but a record, and of what a works keeps when it no longer needs what it is keeping.</p>
+</div>
+</details>
+</section>
+<footer>PutraBooks — DRM-free e-books. <a href="/" style="color:var(--gold)">All titles</a></footer>
+</div>
+</body>
+</html>

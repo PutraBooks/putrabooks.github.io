@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Persona Encyclopedia — PutraBooks</title>
+<meta name="description" content="40 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="The Persona Encyclopedia — PutraBooks">
+<meta property="og:description" content="40 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://putrabooks.github.io/series/persona-encyclopedia.html">
+<link rel="canonical" href="https://putrabooks.github.io/series/the-craft-archetypes.html">
+<style>
+:root{--bg:#0e0f13;--card:#171922;--ink:#e8e6e1;--mut:#9a97a0;--gold:#d4a94e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:20px 0;border-bottom:1px solid #23252f;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:1.3rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;text-decoration:none;font-weight:bold}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:.95rem;font-family:Helvetica,Arial,sans-serif}
+nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:70px 0 50px}
+.hero h1{font-size:2.6rem;font-weight:normal;letter-spacing:.02em}
+.hero h1 b{color:var(--gold);font-weight:normal}
+.hero p{color:var(--mut);max-width:620px;margin:18px auto 30px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--gold);color:#141414;padding:14px 34px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;letter-spacing:.03em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;padding:36px 0}
+.book{text-align:center}
+.book img{width:100%;aspect-ratio:670/376;object-fit:cover;border-radius:6px;border:1px solid #23252f;display:block}
+.book a{display:block;text-decoration:none;color:var(--ink);font-size:.86rem;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+.book a:hover{color:var(--gold)}
+.book .p{color:var(--mut);font-size:.8rem}
+.imprints{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;padding:30px 0 60px}
+.card{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:28px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--gold)}
+.card h3{color:var(--gold);font-weight:normal;font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--mut);font-size:.92rem}
+.extras{padding:20px 0 60px}
+.extras h2,.shelf h2{font-weight:normal;font-size:1.6rem;color:var(--ink);border-bottom:1px solid #23252f;padding-bottom:12px;margin-bottom:8px}
+.xrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding-top:26px}
+.x{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:24px}
+.x h3{color:var(--gold);font-weight:normal;margin-bottom:8px}
+.x p{color:var(--mut);font-size:.9rem;margin-bottom:14px}
+.x a{color:var(--gold);text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
+footer{border-top:1px solid #23252f;color:var(--mut);padding:30px 0 50px;font-size:.85rem;font-family:Helvetica,Arial,sans-serif;text-align:center}
+.count{color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;padding-bottom:8px}
+
+details{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:0;margin-bottom:14px}
+details summary{cursor:pointer;padding:16px 20px;font-size:1.05rem;color:var(--ink);list-style:none;position:relative}
+details summary::-webkit-details-marker{display:none}
+details .inner{padding:0 20px 20px}
+details summary.hascv{display:flex;align-items:center;gap:16px}
+.cv{width:72px;height:108px;object-fit:cover;border-radius:4px;flex:0 0 auto;box-shadow:0 0 0 1px #23252f}
+.tw{display:inline-flex;flex-direction:column;gap:2px;font-size:1.02rem;line-height:1.25}
+.tw .vol{color:var(--mut);font-size:.85rem;font-weight:normal}
+.dsc{color:var(--mut);font-size:.95rem;margin:6px 0 12px}
+.toc{columns:2;column-gap:30px;margin:10px 0 16px;padding-left:18px}
+.toc li{color:var(--mut);font-size:.88rem;margin-bottom:3px;break-inside:avoid}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:8px 16px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.88rem;font-weight:bold}
+.btn-buy{background:var(--gold);color:#141414}
+.btn-sample{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+details.subsec{background:transparent;border:0;padding:0;margin:0}
+details.subsec summary{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;color:var(--ink);padding:16px 0 10px;border-bottom:1px solid #23252f;border-top:0}
+details.subsec .inner{padding:14px 0 4px}
+.cnt{color:var(--mut);font-size:.9rem}
+.subnav{margin:24px 0 8px}
+.subnav a{display:inline-block;background:var(--card);border:1px solid #23252f;border-radius:20px;padding:6px 16px;margin:4px 8px 4px 0;text-decoration:none;color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem}
+@media(max-width:700px){.toc{columns:1}}
+a.bl,a.bl b{color:inherit;text-decoration:none}a.bl:hover b{text-decoration:underline}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">PutraBooks</a></header>
+<div class="hero" style="padding-bottom:20px">
+<h1>The Persona Encyclopedia</h1>
+<p>40 volumes — one complete study per archetype. By Aiman Sterling.</p>
+</div>
+<section class="shelf">
+<h2>The Persona Encyclopedia — 40 volumes</h2>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-001-younger-sister.jpg" alt="Cover of The Younger Sister" loading="lazy">
+<span class="tw"><b>The Younger Sister</b><span class="vol"> · Vol. 1</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Watching</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Nell Archer is fifteen and has spent her whole life one wall away from her older sister, listening, learning, and writing it all down in a diary she keeps under the mattress. She knows how Corinne answers the phone, which word she uses when she is lying, and how many times she says it. When a green wool coat is handed down and fits too well, when Corinne asks her to intercept a run of letters from the university, and when the family gathers at the kitchen table to work out who should have seen it coming, Nell is the one person in the house who knew, and the one nobody thinks to ask. Told across one spring and summer in a small estuary town, The Younger Sister follows the quiet craft of being no trouble, and what that craft costs the people it protects. Nothing is transformed. One sentence is written at the back of a book.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-002-middle-child.jpg" alt="Cover of The Middle Child" loading="lazy">
+<span class="tw"><b>The Middle Child</b><span class="vol"> · Vol. 2</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Translation</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Tess Mallory is thirteen, the middle of three, and the only person in the house on Lock Lane who speaks everybody&#x27;s language. She knows what her father means when he says fine with a hard end, what her brother means when he shuts the garage door instead of leaving it open, and what her little sister wants before her sister has found the word. Across one winter she brokers a peace at Sunday dinner between a bus driver and the son he cannot talk to, watches her best ever school report disappear under an electricity bill, and gives up her bedroom so her brother can have a bench for his tools. Then a letter from her sister&#x27;s school shows her what all that translating has cost somebody else. The Middle Child follows the invisible work that holds a family together, and the girl nobody thinks to ask. Nothing is transformed. A salt cellar crosses a table.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-003-smallest.jpg" alt="Cover of The Smallest" loading="lazy">
+<span class="tw"><b>The Smallest</b><span class="vol"> · Vol. 3</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">The Child Everyone Confides In</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Nell Hartigan is six, and in a house with four children, a grandmother and two working parents she has found the one position nobody else wants: the height of the coat pockets. Adults talk over her, in front of her, and then to her, and the talking feels safe precisely because she seems not to count. She is carried, lifted, called and confided in all day long, and never once consulted. Three occasions test the arrangement: a wake where she is the only person in the room who heard the argument in the hall, a Sunday dinner where the table settles something about her future without her, and a school week that shows her what happens when a small person repeats what she has heard. Set in a terraced house in a wet Pennine town across one autumn. Nothing is mended. She learns where the good hiding places are.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-004-father.jpg" alt="Cover of The Father" loading="lazy">
+<span class="tw"><b>The Father</b><span class="vol"> · Vol. 4</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">The Man on the Driveway</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Alan Pryce keeps the roof on, the boiler lit and the car running, and he has done it so quietly and for so long that the household has stopped noticing the work. His authority rests entirely on being the man who can fix things, so when his two daughters begin fixing things themselves he reads their competence as a verdict on him, months before the letter from work arrives. Three situations test him: a driveway he lays single-handed while a neighbour watches, a Christmas Eve when the boiler goes and nobody calls him, and a hospital corridor where the useful thing is not the thing he knows how to do. The Father is set on a new-build close at the edge of a Yorkshire town, across the year the ground moves under him. He is not cured and not abandoned. The blocks are still level.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-005-mother.jpg" alt="Cover of The Mother" loading="lazy">
+<span class="tw"><b>The Mother</b><span class="vol"> · Vol. 5</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">The Woman with the Calendar</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ros Penhale carries the invisible calendar of the house: who needs the dentist, whose card must be posted on Wednesday, which tablets go in Tuesday&#x27;s compartment, where the passports live. She has carried it so long that her family believes it carries itself. Her love is real, practical and tireless, and its flaw is that it leaves nobody else any practice. Three situations press on the arrangement: her son&#x27;s boxes arriving back from a life that did not work out, a fortnight when she is the one who needs the doses counted, and a wedding seating plan that shows her exactly how much of the family she has been holding up. The Mother runs through one winter in a Cornish town that empties in November. Nothing is handed over. She writes one name on the list that is not hers.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-006-cousin.jpg" alt="Cover of The Cousin" loading="lazy">
+<span class="tw"><b>The Cousin</b><span class="vol"> · Vol. 6</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Kept</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Nell Garvey comes to Ashfold at ten to live with her mother&#x27;s sister on Mill Row, a terrace of millworkers&#x27; houses above the river and below the sawmill. Her mother has gone to work in a hotel in Leeds and will ring on Sundays. Nell is given the box room, a place at the end of the table on the low piano stool, and an account kept in a different book from her cousin Kathleen&#x27;s. Her school reports are read beside Kathleen&#x27;s, her gratitude is expected and her complaints are not, and she learns within a month that the house forgives its own children almost anything. Fourteen chapters, one town, one family that is kind to her and measures her anyway. Nothing is transformed. Years later the table leaves come out from under the stairs, and the place at the end is hers.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-007-older-cousin.jpg" alt="Cover of The Older Cousin" loading="lazy">
+<span class="tw"><b>The Older Cousin</b><span class="vol"> · Vol. 7</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Leaving</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Mags Kearney left Ashfold at eighteen for an advertising office in Manchester, and she has kept a car outside it ever since. When her sixteen-year-old cousin rings at midnight, she drives forty miles over the moor, leaves the engine running, and asks nothing. She brings money. She does not stay. The family has learned to use her, and she has learned to be used in exactly one way. Over nine years she makes one rescue that works and one that does not, sits three nights by her grandmother&#x27;s bed and finds she is no good at it, meets the great-aunt who sent a cheque from Toronto every Christmas for thirty-four years, and misses her sister&#x27;s wedding for a sales fair in Frankfurt. Fourteen chapters, one valley town, one woman whose freedom is paid for by absence. Nothing is transformed. Nine years later she is outside the same house at midnight, and she turns the key the other way.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-008-best-friend.jpg" alt="Cover of The Best Friend" loading="lazy">
+<span class="tw"><b>The Best Friend</b><span class="vol"> · Vol. 8</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Loyalty</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Della Pryor keeps the books for six businesses in a river town and remembers, with a precision nobody asked for, what each of them said they were going to do. Her oldest friend opens a salvage and upholstery shop on Ferry Street, marries well, and begins to need things: an alibi, a loan, a witness. Della supplies all three, in the order they are asked for, and files the receipts. Told across two years and fourteen chapters, The Best Friend follows the small machinery of loyalty, two chairs on a porch, a ledger of other people&#x27;s promises, a ticket stub kept for no good reason, and the people the arrangement costs, a husband who pays in his mother&#x27;s savings, a daughter who stops speaking, and a woman of seventy-four who still keeps a second chair for a friend who died. Nothing is transformed. One page is added at the back of the book.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-009-friend's-husband.jpg" alt="Cover of The Friend&#x27;s Husband" loading="lazy">
+<span class="tw"><b>The Friend&#x27;s Husband</b><span class="vol"> · Vol. 9</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Someone&#x27;s Plus One</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Martin Hale has been at the table for twenty-one years. He knows where the corkscrew lives, he carries the chairs in, he drives people home, and he has never once been asked what he makes of the friendship he married into. This is not a story about a man wronged. It is about a man finding the exact line of a boundary he has lived beside for two decades without ever looking at the deeds. Three situations test the position: a christening where the seating says everything, a January when his wife&#x27;s oldest friend needs something only he can give, and a weekend in a borrowed cottage where the two of them are alone for the first time. Set in a cathedral city and the villages around it. He does not leave and is not asked to. He simply knows where the line is now.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-010-steady-one.jpg" alt="Cover of The Steady One" loading="lazy">
+<span class="tw"><b>The Steady One</b><span class="vol"> · Vol. 10</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Called First</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Nell Ashby runs the only pharmacy in a harbour town, keeps eleven spare keys on a loop in a drawer, and answers on the second ring. She remembers the dates, drives the people who cannot drive, and has never been told what the arrangement weighs. When her oldest friend&#x27;s marriage ends and her mother&#x27;s memory begins to go, the phone starts ringing in a different key, and Nell finds that the person everybody leans on has nobody to lean on and no vocabulary for asking. Three situations carry the book: a friendship that moves from occasional need to daily need, a fall on a wet step, and a guarantor form that asks what love is measured in. Set in a small coastal town across one year. She is not rescued. She says one sentence out loud.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-011-blunt-one.jpg" alt="Cover of The Blunt One" loading="lazy">
+<span class="tw"><b>The Blunt One</b><span class="vol"> · Vol. 11</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Saying It Plainly</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Frankie Doyle is the one who says it. When the table is nodding along to a bad idea she puts her glass down and names it, when a friend asks whether the dress works she answers, and when the new boyfriend is charming in a way that does not add up she says so, in front of him, on a Saturday. She is right about most of it, and being right has already cost her two friendships and a job. Three situations test her: a wedding where the true sentence is not hers to say, a night when the man she warned everybody about turns out to be exactly as described, and a week refereeing on a sloping pitch where the whistle teaches her something about timing. The Blunt One is set in a mill town above a river, across a spring. She does not soften. She learns when to say it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-012-sporty-one.jpg" alt="Cover of The Sporty One" loading="lazy">
+<span class="tw"><b>The Sporty One</b><span class="vol"> · Vol. 12</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Keeping Score</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Jess Kinnear has a watch that measures everything and a diary with a training block in it. She suggests the walk after lunch, the hill after the walk, and the swim in January. She signs up for things and then signs her friends up for them, and most of the time she is right that everybody feels better afterwards. Three situations test the habit: a friend&#x27;s new baby, which cannot be fitted into a plan, an injury that takes the watch away, and a race in bad weather where finishing is not the point and she cannot work out what is. Set on a cold lake and the fells above it, through one winter of early mornings. She is not running from anything and the book does not pretend otherwise. She simply finds the edge of the thing she is good at.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-013-newcomer.jpg" alt="Cover of The Newcomer" loading="lazy">
+<span class="tw"><b>The Newcomer</b><span class="vol"> · Vol. 13</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Learning the Rules</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Nadia Shah arrives in Alnmere on a Sunday night in January with a key on a loop of garden string and a job in a bookshop that stood empty for two years. Gemma, Lou and Becca take her in, feed her, explain the town and defend her to people who call her an incomer. In return they ask the ordinary thing every group asks: that she take their side. Three situations press on that bargain: a shop event that has to choose between the town&#x27;s version and the true one, a quiz league where the answer she knows would settle an old grudge, and a spring night when the group&#x27;s account of itself needs one person to disagree. The Newcomer is set in a stone market town across a year. She is not a victim and they are not a gang. She keeps the key.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-014-traveller.jpg" alt="Cover of The Traveller" loading="lazy">
+<span class="tw"><b>The Traveller</b><span class="vol"> · Vol. 14</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Coming Back</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Rosa Quayle is the one with the stories, the tan in February, the address that changes. She is good company, good in a crisis, and good at finding the right thing in a city whose language she does not speak. What this book asks is smaller than whether she should stay: it asks what happens to the people at home while she is so good at being elsewhere. Three situations carry it: a death on the one weekend she cannot be reached, a return in which the town has quietly rearranged itself without her, and a walk she leads for people who have never left and who know the route better than she does. Set in a northern town and the paths above it, across a year of coming and going. She is not cured of travelling. She leaves a key on the hook.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-015-contender.jpg" alt="Cover of The Contender" loading="lazy">
+<span class="tw"><b>The Contender</b><span class="vol"> · Vol. 15</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Same Trade</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Immy Vance has run the flower shop on Broad Street for eleven years and she is good at it. Then the unit opposite, empty since the building society closed, opens as a rival florist, and Immy discovers that a window is a mirror with a price list in it. Envy wants the other woman to have less. Rivalry, at its best, wants both of them to have more. The distance between those two is the subject of this book. Three situations test it: a funeral order that both shops quote for, a wedding fair where the judges are local, and a broken cooler on the hottest Saturday of the year, when the only person who can help is Corinne. The Rival is set in a small Shropshire town across a summer. Immy is not humbled. She asks a better question.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-016-self-appointed-star.jpg" alt="Cover of The Self-Appointed Star" loading="lazy">
+<span class="tw"><b>The Self-Appointed Star</b><span class="vol"> · Vol. 16</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Taking the Room</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In every town there is a man who will stand up. His chair goes back on the parquet after the speeches, he compères the charity night nobody remembers appointing him, and he is, by his own account, the reason the evening worked. This book refuses the easy shape in which a loud man is humbled and returns gentler, because that is not what happens. What happens is that he meets, one after another, the situations that ought to cure him: a radio slot with two hundred listeners he can never see, a ninety-one-year-old who is perfectly happy without an audience, a hall where the microphone is switched off mid-sentence. Set in a Yorkshire town across a year of functions, raffles and funerals. He is not cured. He learns to hear the room instead of the applause.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-017-doorkeeper.jpg" alt="Cover of The Doorkeeper" loading="lazy">
+<span class="tw"><b>The Doorkeeper</b><span class="vol"> · Vol. 17</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Who Gets In</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Tess Calloway holds the clipboard. On Friday nights there is a queue in front of her, in the rain, and the people in it have dressed carefully and rehearsed what they will say. She reads shoes. She knows within four seconds, she is right, and being right is the whole of her standing in the world. Three situations test it: a night when the person she should refuse is somebody she owes, a list that arrives with two names that cannot both be admitted, and a favour asked by the man who owns the door. The Doorkeeper is set in a northern city across a winter of Friday nights. She ends where she began, on the top step, deciding. Two names go in the guest column beside her own.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-018-trendsetter.jpg" alt="Cover of The Trendsetter" loading="lazy">
+<span class="tw"><b>The Trendsetter</b><span class="vol"> · Vol. 18</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being First</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">There is always one girl who got there first, and you can see her in old school photographs if you know how to look. Tess can see where a uniform will give: which sleeve to push, which collar to turn, which tie to knot short. She is right about it every time but once, and being right has nothing to do with wanting attention. Her method is built to be looked at without being seen looking. Three situations carry the book: a blazer altered on the bus, an account that copies her and then goes further, and a leavers&#x27; assembly where the thing she invented is worn by two hundred people and none of them know her name. Set in a Midlands comprehensive across two years. She is not popular and not lonely. She hands the tie to her grandmother.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-019-cooler-one.jpg" alt="Cover of The Cooler One" loading="lazy">
+<span class="tw"><b>The Cooler One</b><span class="vol"> · Vol. 19</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Talked About</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Romy Hale finds bands for a small record label in a converted Manchester mill, and she is famous for giving nothing away. She sits at the back in sunglasses, speaks last, and never tells a musician their song is good, so when she finally does, they believe her completely. Over one year she wins a young singer from a Pennine mill town away from a warmer, kinder rival by saying almost nothing, keeps a London label waiting seven days for an answer, and visits a once-feared critic who no longer answers her phone. Then her oldest friend, pregnant and frightened, asks her a direct question she cannot deflect. The Cooler One is a short novel about restraint as a career, and about who pays for a silence when it is rarely the person who keeps it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-020-one-left-out.jpg" alt="Cover of The One Left Out" loading="lazy">
+<span class="tw"><b>The One Left Out</b><span class="vol"> · Vol. 20</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Late Invitation</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">For twenty-three years Hazel Dunmore has belonged to a group of eight women who met at sixth-form college in Ludlow, and for twenty-three years the table at their monthly supper has been laid for eight. Hazel sits on the piano stool fetched from the front room, at the corner, a little lower than everyone else, and remembers everything: every birthday, every wedding, the date of the flood. Over one year her invitation arrives late, she overhears a secret in a kitchen that was kept from her by name, and she wins the job the centre of the group needed. Then she misses the one party that matters, and learns what the group sounds like without her. The One Left Out is a short novel about the person at the edge of a circle, and about what her edge is quietly holding up.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-021-face.jpg" alt="Cover of The Face" loading="lazy">
+<span class="tw"><b>The Face</b><span class="vol"> · Vol. 21</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Availability</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">At seven she is a bride. At eleven a swimmer. By half past four she is a widow, and the widow is the work she does best. Nessa Dorn has spent eleven years being the face a valley town puts on its leaflets, its estate agent boards and its pharmacy windows, and the arrangement suits everybody: the photographer who built the light, the booker who calls her reliable, the client with a budget and a schedule. What it does not leave is a fixed self. Told in fourteen chapters across one working year, The Face follows the objects of the trade, a lit mirror, a rail of garment bags, a rate card with a number where a name should be, and the people the function touches, among them a brother at a birthday lunch, an older woman who has already been reduced to hands and necks, and a girl of nineteen who was taught the wrong sentence. Nothing is transformed. Something small is kept.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-022-accessory.jpg" alt="Cover of The Accessory" loading="lazy">
+<span class="tw"><b>The Accessory</b><span class="vol"> · Vol. 22</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Standing By</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Evan Prosser is forty-one and has been holding a coat in a hallway for eleven years. The woman he holds it for plays the cello, and is by any measure the most remarkable thing to have come out of that valley in a generation. He runs the diary, the flights, the hotels, the radiators, the water bottle and the lift at the venue. He is very good at it, and it has no title, no hours and no wage. He also has a shed at the bottom of a garden, a trade he was better at than anyone in his year, and a frame he has not finished since April. This is a book about what a remarkable life costs the person standing beside it: an offer that arrives from the wrong direction, a bench in Glasgow, a father who will not be helped, and a night in Utrecht when a bow breaks and everything is handled without him. Nothing is transformed. He ends in the same hallway, with one small adjustment.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-023-first-friend.jpg" alt="Cover of The First Friend" loading="lazy">
+<span class="tw"><b>The First Friend</b><span class="vol"> · Vol. 23</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Continuity</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ivy Coyle teaches swimming at the baths on Cauley Road, twenty-five metres, water at twenty-nine and a half degrees, and she has taught most of the children in the east of the town to put their faces in. In 1993 she was given locker 41 at Marlbrook Comprehensive to share with a girl called Georgie Marsh, and she got there first. Thirty-three years later Georgie is a face, and Ivy is the person who remembers what happened in 1997, organises the reunion, and appears in the newspaper photograph as a shoulder and a piece of hair. Somebody younger holds the office now. This is a book about what continuity costs the person who provides it: a speech written at one in the morning as an application, a generous offer that would put thirty years of friendship on a payroll, a son raised inside somebody else&#x27;s story, and an old woman with two boxes and a bad hip who asks the question nobody has asked. Nothing is transformed. A woman works out which parts of the record are hers.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-024-other-beauty.jpg" alt="Cover of The Other Beauty" loading="lazy">
+<span class="tw"><b>The Other Beauty</b><span class="vol"> · Vol. 24</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Compared</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Vera Nolan and Cass Devlin are the same height, the same colouring, the same age to within eleven months, and they have been up for the same part perhaps forty times. This is a book about the second chair in the casting room: the woman a market keeps beside the woman it is selling, so that the one can be made to look singular. Vera reads the trade the way other people read weather. She is paid to be the other half of somebody else&#x27;s audition, to stand where the light will fall, to be the before in a before-and-after. She is very good at all of it, and the excellence is the trap. Fourteen chapters, one year, one friendship that survives what it is put through. Nothing is transformed. A woman asks for half an hour in a van, and sits down in the chair where the light falls.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-025-beau.jpg" alt="Cover of The Beau" loading="lazy">
+<span class="tw"><b>The Beau</b><span class="vol"> · Vol. 25</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Reliability</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A man in a valley town who is described, by everybody, in the same three words. Ned Farrelly is forty-six, runs the garage his father left him, and has been with Marie Tobin for eleven years without once saying what he wants. When she is offered a senior post in Dublin he does not argue, or ask, or refuse: he waits, and is useful, and lets the silence do the deciding. This is a book about what reliability costs and who pays for it. Fourteen chapters, one town, a widower with a 1998 Corolla, a girl of fifteen who asks a direct question and gets an answer she did not want, a ring that has sat in a glovebox since 2019, and a car parked outside a house at eight in the evening. Nothing is transformed. A man says one true thing in a kitchen, and declines a second helping of potatoes.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-026-import.jpg" alt="Cover of The Import" loading="lazy">
+<span class="tw"><b>The Import</b><span class="vol"> · Vol. 26</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Novelty</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Tiago Almeida came from Porto at twenty-nine with a case of knives and a job he was hired for because the hotel wanted a review and the review wanted a story. Four years later he is the most interesting man in a valley town: he is in the paper, the restaurant is full, and every conversation he has begins with the same four questions. This is a book about what it costs to be loved as a category rather than as a person, and about the expiry date that nobody announces. There is a visa tied to a post, a seal on a walk-in that nobody will fix, a dying woman who asks him nothing about Portugal, a woman of sixty-two who came from Krakow in 1989 and is now so thoroughly absorbed that the town cannot see her, and a television offer that would pay him for being foreign. Nothing is transformed. A younger chef arrives, the room turns towards him, and Tiago stays at the bench at half past four.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-027-performer.jpg" alt="Cover of The Performer" loading="lazy">
+<span class="tw"><b>The Performer</b><span class="vol"> · Vol. 27</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Looked At</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Alec Verity is thirty-four and has been standing on floors that move since he was nine. He teaches at a former drill hall on Wharf Lane in Ashfold, four classes on a Thursday for eighty-eight pounds before tax, and he is still good enough to be cast, which is a different thing from being able to do it for much longer. His right knee has a grade and a curve on a scan and a letter he has never opened. This is a book about what a body is worth when the body is the work: the audition he wins by telling the truth, the student of nineteen who is better than he was, the former principal who tells him what the next ten years look like, and the sister who long ago stopped asking him to come home. Nothing is transformed. A man makes an appointment he has avoided for five years, and keeps the tape on the floor.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-028-maker.jpg" alt="Cover of The Maker" loading="lazy">
+<span class="tw"><b>The Maker</b><span class="vol"> · Vol. 28</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Hours</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ashfold made chairs for a hundred years and then it stopped, and Ilsa Renner kept making them in a brick workshop behind the hardware. She can read a floor by looking at it and a joint by putting her thumb on it, and she has never once charged for the hours she spends. This is a book about what that costs. A four-metre oak table for a reading room, won and then barely afforded. A cheaper copy of her own chair sold across town. An apprentice who leaves because she never told him his work was good. A sister who has stopped asking about the chair promised eight years ago. Fourteen chapters, one working year, one valley town. Nothing is transformed. A noticeboard is quoted with the hours in it, a chair gets its third leg, and the phone goes on ringing on Sundays.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-029-career-woman.jpg" alt="Cover of The Career Woman" loading="lazy">
+<span class="tw"><b>The Career Woman</b><span class="vol"> · Vol. 29</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being the Only One</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A woman runs the finance function of a family engineering works on the Cauley Road, and she is the proof and the exception at once. Frances Doolan is forty-four, arrives at twenty past seven, leaves at half past seven, and has not had a drink with the firm in sixteen years. The firm needs her to be excellent, because her excellence answers a question nobody wants to ask out loud, and it needs her to be the only one. This is a book about that arrangement: a company secretary title that arrives in the middle of somebody else&#x27;s sentence, a chairman who retires with a clock, a graduate who asks the one question Frances cannot answer, a finance directorship offered in Dublin and turned down on the ninth day, and a partner of nineteen years sitting in a garden on a long Sunday. Nothing is transformed. Four minutes in a yard, twice a week.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-030-artist.jpg" alt="Cover of The Artist" loading="lazy">
+<span class="tw"><b>The Artist</b><span class="vol"> · Vol. 30</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Making and Defending</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Mira Fenwick paints walls in a former pottery drying shed off Mill Lane, and she is good at it, and nobody is buying. Her method is to work from the thing itself, in the room, in its own light, which is why the pictures are alive and why she cannot describe one before it exists. That single fact decides everything: she cannot take a deposit, cannot work to a series, cannot tell a couple in good shoes what the painting means. Fourteen chapters follow nine years of it, through a gallery that says not yet, a commission that pays for a year, a prize that changes what people want rather than what they think, an older painter with thirty four canvases stacked in a front room, and a sister in Wakefield who answered the phone every time. Nothing is transformed. A price goes up by a fifth, an invoice book is bought, and the paint is wet at six in the morning.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-031-editor.jpg" alt="Cover of The Editor" loading="lazy">
+<span class="tw"><b>The Editor</b><span class="vol"> · Vol. 31</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Margin</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A woman sits at a desk in a room above a bookshop with a manuscript in a box and a red pen in her hand. She has spent thirty-eight years improving sentences she did not write, and her name appears in almost none of the books that came out of that room. Vera Nunn can see, within forty pages, exactly where a novel&#x27;s weight should sit. What she cannot do is write one, and there are forty-one pages in her drawer that have been waiting since 1998 to prove it. This is a book about the function that leaves no trace: the structural report nobody pays for, the cut that saves a book, the author who resents the advice that worked, and the one manuscript she damaged with a judgement that was correct. Fourteen chapters, one working year, a canal town that used to make the paper for other people&#x27;s books.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-032-narrator.jpg" alt="Cover of The Narrator" loading="lazy">
+<span class="tw"><b>The Narrator</b><span class="vol"> · Vol. 32</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Believed</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A room of stacking chairs, a standard lamp with a brass column, and a voice. Nessa Corry has held that room on the first Thursday of every month for eighteen years, in a moor-edge town where the quarry closed and the reservoir drowned two farms. Her method is stillness and a dropped voice and a silence she hands back at the end, and it works so well that the town has begun to treat what she invents as its own history. This is a book about the function that has no audit: a wedding story that lands wrong, a school week that teaches her to sit down, a radio commission that puts a made-up detail into two hundred thousand houses, a woman of ninety-one corrected in public about her own grandfather, and the kindest lie she tells all week. Fourteen chapters, one year, one lamp.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-033-songmaker.jpg" alt="Cover of The Songmaker" loading="lazy">
+<span class="tw"><b>The Songmaker</b><span class="vol"> · Vol. 33</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Playing for the Room</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Joel Thwaite is thirty and has a guitar case, a hundred and forty pounds in his shirt pocket and a room that empties at midnight. He plays for the room and not for the record: he reads a temperature, turns the guitar down when it goes cold, and gives people the song they came for. It is the reason he is worth hearing and the reason he cannot say no. Fourteen chapters follow eleven years of Thursdays, weddings, care homes and car parks: a nine year old daughter who stops waiting up, a song sold for eight thousand pounds and heard over an advert for a sofa with the guitar taken out, thirty two thousand a year turned down, and a sixty four year old still loading in at midnight with a wire hinge on his case. Nothing is transformed. He buys a pair of earplugs and moves one song to the end of the set.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-034-coach.jpg" alt="Cover of The Coach" loading="lazy">
+<span class="tw"><b>The Coach</b><span class="vol"> · Vol. 34</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Standing Where You Can See It All</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Vince Crowther has managed Ashfold Victoria for nine seasons, stands eight yards inside the touchline with his hands behind his back, and can tell from the set of a boy&#x27;s shoulders whether the afternoon is lost. He is good at it. That is the whole problem. His success has somebody else&#x27;s name on it: when the Vics win, the paper names the scorer and the goalkeeper, and when Ryan Naylor goes to Halifax at eighteen, the headline is about the boy. Fourteen chapters follow nine seasons of a valley side with a pitch that floods, a committee that counts the diesel, a talented one he cannot hold, a team that stops listening, and a season he is blamed for. Nothing is transformed. He buys an invoice book and gives a substitute ten minutes on a wet Tuesday.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-035-kid-brother.jpg" alt="Cover of The Kid Brother" loading="lazy">
+<span class="tw"><b>The Kid Brother</b><span class="vol"> · Vol. 35</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Told</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Denny Odell is the youngest of three in a house on the lane behind the pump works, and he knows what is happening in it before anybody tells him. He learns it from the floor: which boots are missing from the mat, how many cups the kettle is filled for, whether the hall light has been left on. By ten he has a map of the house that no adult knows exists, and the first time he uses it he loses his sister&#x27;s trust. At fifteen, with his father in hospital, his mother offers him the truth on the condition that his older sister does not get it. Fourteen chapters, one valley town, one family that protects itself by not saying things out loud. Nothing is transformed. A chair is set for him at the table, and a pencil mark goes on the door frame.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-036-neighbour-kid.jpg" alt="Cover of The Neighbour Kid" loading="lazy">
+<span class="tw"><b>The Neighbour Kid</b><span class="vol"> · Vol. 36</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Belonging to Two Houses</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Wilf Ackroyd does not knock at either door. He goes through the gap worn in the fence panel between number 11 and number 13, and both kitchens keep a mug for him, and this works beautifully until it does not. Fourteen chapters follow one boy on one terrace from seven to twenty one: the divorce next door that nobody announces and he assembles from a mattress and a missing car, the key he is trusted with at nine and the day it snaps in the lock, the afternoon at fifteen when a neighbour asks him to watch a house and be a witness to a marriage, and the family that moves away and takes the arrangement with it. Nothing is transformed. At the end he stands at the fence and knocks on the front door instead.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-037-boy-next-door.jpg" alt="Cover of The Boy Next Door" loading="lazy">
+<span class="tw"><b>The Boy Next Door</b><span class="vol"> · Vol. 37</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being On Hand</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Toby Renshaw holds the door at number six for nine minutes at the age of nine, and then he holds doors for the next twenty years. He mends the gate, carries the chairs, drives the aunt home, and is never the person anybody is looking for. Fourteen chapters follow one boy on one close in a West Yorkshire valley from nine to twenty nine: the lay-off he is not told about, the vet&#x27;s bill his mother pays, the offer at seventeen that costs him the girl next door, the wedding at table nine, and the Boxing Day he eats his dinner standing up because there is no chair for him. Nothing is transformed. He learns to put a price on the back of an invoice, and then sits down at his mother&#x27;s table with a cup and no job in front of him.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-038-playmate.jpg" alt="Cover of The Playmate" loading="lazy">
+<span class="tw"><b>The Playmate</b><span class="vol"> · Vol. 38</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Running the Game</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Cora Wray arrives with the box and the rules and a part for everybody, including the part of the dog. She is not a bully. She is the child who runs the game, and she is good at it, and being the one who hands out the parts is the only way she has ever found of being wanted. Fourteen chapters follow her from eight to twenty nine on one street in a West Yorkshire valley: two chairs and a tea set in a garden, the rota she keeps in a notebook, the fete she saves and ruins, the friend who learns at eighteen to want an evening of her own, and the wedding she plans for somebody else. Nothing is transformed. She sits down in the second chair at the end and lets somebody else deal.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-039-twin.jpg" alt="Cover of The Twin" loading="lazy">
+<span class="tw"><b>The Twin</b><span class="vol"> · Vol. 39</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being One of Two</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ada Sykes has a sister who answers for her, finishes her sentences and takes the second half of every invitation. They share a bedroom with two of everything, one birthday, one fee, one appointment for two people. Fourteen chapters follow one twin from eight to twenty nine in a West Yorkshire valley: the freezer and the timesheet nobody explains, the third ticket nobody thought to buy, the exam that separates them by two marks, the blue folder that makes one of them the one who is asked, the year in Leeds, and the christening at the Weir Rooms where she is introduced alone for the first time. Nothing is transformed. She says her own name first, once, and the room takes a second to understand it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/persona-encyclopedia/bar-040-baby.jpg" alt="Cover of The Baby" loading="lazy">
+<span class="tw"><b>The Baby</b><span class="vol"> · Vol. 40</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Looked After</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Nell Aldersley is the youngest of six on Mill Row and she is loved loudly. She is also the last to be told anything and the first to be protected from it, and every decision about her life is made in a room she is not in, kindly, by people who would be hurt to hear it described that way. Fourteen chapters follow her from six to thirty in a West Yorkshire valley: the plate handed down to her in a kitchen where three adults argue over her head, the short-time working nobody mentions, the driving lessons her brother books and cancels, the suitcase she packs and the suitcase brought back, the anniversary she is asked to run at seventeen, and the christening where somebody finally asks her to hold something. Nothing is transformed. She is thirty, and she answers a question about the roof before anyone else can, and the room hears her.</p>
+</div>
+</details>
+</section>
+<footer>PutraBooks — DRM-free e-books. <a href="/" style="color:var(--gold)">All titles</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assembly Archetypes — PutraBooks</title>
+<meta name="description" content="50 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Assembly Archetypes — PutraBooks">
+<meta property="og:description" content="50 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://putrabooks.github.io/series/assembly-archetypes.html">
+<link rel="canonical" href="https://putrabooks.github.io/series/the-craft-archetypes.html">
+<style>
+:root{--bg:#0e0f13;--card:#171922;--ink:#e8e6e1;--mut:#9a97a0;--gold:#d4a94e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:20px 0;border-bottom:1px solid #23252f;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:1.3rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;text-decoration:none;font-weight:bold}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:.95rem;font-family:Helvetica,Arial,sans-serif}
+nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:70px 0 50px}
+.hero h1{font-size:2.6rem;font-weight:normal;letter-spacing:.02em}
+.hero h1 b{color:var(--gold);font-weight:normal}
+.hero p{color:var(--mut);max-width:620px;margin:18px auto 30px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--gold);color:#141414;padding:14px 34px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;letter-spacing:.03em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;padding:36px 0}
+.book{text-align:center}
+.book img{width:100%;aspect-ratio:670/376;object-fit:cover;border-radius:6px;border:1px solid #23252f;display:block}
+.book a{display:block;text-decoration:none;color:var(--ink);font-size:.86rem;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+.book a:hover{color:var(--gold)}
+.book .p{color:var(--mut);font-size:.8rem}
+.imprints{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;padding:30px 0 60px}
+.card{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:28px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--gold)}
+.card h3{color:var(--gold);font-weight:normal;font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--mut);font-size:.92rem}
+.extras{padding:20px 0 60px}
+.extras h2,.shelf h2{font-weight:normal;font-size:1.6rem;color:var(--ink);border-bottom:1px solid #23252f;padding-bottom:12px;margin-bottom:8px}
+.xrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding-top:26px}
+.x{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:24px}
+.x h3{color:var(--gold);font-weight:normal;margin-bottom:8px}
+.x p{color:var(--mut);font-size:.9rem;margin-bottom:14px}
+.x a{color:var(--gold);text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
+footer{border-top:1px solid #23252f;color:var(--mut);padding:30px 0 50px;font-size:.85rem;font-family:Helvetica,Arial,sans-serif;text-align:center}
+.count{color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;padding-bottom:8px}
+
+details{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:0;margin-bottom:14px}
+details summary{cursor:pointer;padding:16px 20px;font-size:1.05rem;color:var(--ink);list-style:none;position:relative}
+details summary::-webkit-details-marker{display:none}
+details .inner{padding:0 20px 20px}
+details summary.hascv{display:flex;align-items:center;gap:16px}
+.cv{width:72px;height:108px;object-fit:cover;border-radius:4px;flex:0 0 auto;box-shadow:0 0 0 1px #23252f}
+.tw{display:inline-flex;flex-direction:column;gap:2px;font-size:1.02rem;line-height:1.25}
+.tw .vol{color:var(--mut);font-size:.85rem;font-weight:normal}
+.dsc{color:var(--mut);font-size:.95rem;margin:6px 0 12px}
+.toc{columns:2;column-gap:30px;margin:10px 0 16px;padding-left:18px}
+.toc li{color:var(--mut);font-size:.88rem;margin-bottom:3px;break-inside:avoid}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:8px 16px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.88rem;font-weight:bold}
+.btn-buy{background:var(--gold);color:#141414}
+.btn-sample{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+details.subsec{background:transparent;border:0;padding:0;margin:0}
+details.subsec summary{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;color:var(--ink);padding:16px 0 10px;border-bottom:1px solid #23252f;border-top:0}
+details.subsec .inner{padding:14px 0 4px}
+.cnt{color:var(--mut);font-size:.9rem}
+.subnav{margin:24px 0 8px}
+.subnav a{display:inline-block;background:var(--card);border:1px solid #23252f;border-radius:20px;padding:6px 16px;margin:4px 8px 4px 0;text-decoration:none;color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem}
+@media(max-width:700px){.toc{columns:1}}
+a.bl,a.bl b{color:inherit;text-decoration:none}a.bl:hover b{text-decoration:underline}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">PutraBooks</a></header>
+<div class="hero" style="padding-bottom:20px">
+<h1>Assembly Archetypes</h1>
+<p>50 volumes — one complete study per archetype. By Aiman Sterling.</p>
+</div>
+<section class="shelf">
+<h2>Assembly Archetypes — 50 volumes</h2>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-001-captain.jpg" alt="Cover of The Captain" loading="lazy">
+<span class="tw"><b>The Captain</b><span class="vol"> · Vol. 1</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Weight of the Watch Bell</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A bell on a watch house roof in the harbour city of Brackwater, rung by hand at three in the morning, and eleven men who get out of bed because they have decided to. This volume follows Captain Abel Curnow through thirty-four years of a volunteer watch: a boy drowned in 1889, a ledger with two columns in it, a night spent on a sound in fog, nineteen men taken off a barque in 1901, an old captain nine miles along the coast ringing a bell nobody answers, and a house on the North Terrace refused in three days. It is a study of borrowed authority rather than of any one man: what it costs to command men you cannot order, why a record of being right is spent rather than kept, and why the only change available at that position is a sentence said early, in front of the people who will pay.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-002-bosun.jpg" alt="Cover of The Bosun" loading="lazy">
+<span class="tw"><b>The Bosun</b><span class="vol"> · Vol. 2</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being the Second Voice</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In the harbour city of Brackwater, an order is given once and then belongs to whoever repeats it. This volume follows Thomas Marrack, grain porter turned watchman, through thirty-three years as the second voice of a volunteer watch: a reversed boat order in a gale in 1894, a message he dressed in braver words in 1898 and the coxswain censured for them, a tin trumpet that carried west as east, an hour lost in fog, and a rescue in 1912 whose credit cost him his captain&#x27;s trust. He meets an older second voice at Carnhaven who cannot answer a question in his own words, refuses the captaincy in 1921, and passes an order in 1916 that costs a young watchman his leg. It is a study of loyalty to a sentence, and of what lands on the man who carries it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-003-scout.jpg" alt="Cover of The Scout" loading="lazy">
+<span class="tw"><b>The Scout</b><span class="vol"> · Vol. 3</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Seeing First</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In the harbour town of Brackwater, the first person to see a ship in trouble is the scout on East Head, seven miles from anyone who can act. This volume follows Silas Nancarrow, a fisherman&#x27;s son who joins the volunteer watch in 1898 and spends thirty-two years at a brass telescope, keeping an exact daybook of every sighting: hour, wind, tide, bearing, distance. He warns of a brigantine on the Longstone ledge in 1898, a false lantern on the Gull&#x27;s Back, a steamer heading for the wrong light, and a trawler crossing without lamps while the watch house sleeps. Each time he is right too early to be believed and too far away to be obeyed. He refuses the pilot&#x27;s berth, turns away three young successors, and watches a visitor&#x27;s photograph win the credit his page had earned. It is a study of seeing first, and of what a record costs when nobody reads it in time.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-004-marksman.jpg" alt="Cover of The Marksman" loading="lazy">
+<span class="tw"><b>The Marksman</b><span class="vol"> · Vol. 4</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Steady Hand</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In the harbour town of Brackwater, the volunteer watch trusts one man with a rifle. Reuben Kitto joins in 1901 and spends twenty-nine years standing still on quays and walls, counting his cartridges and recording every shot in a notebook: range, light, wind and what the ball did. On a winter night in 1904 he fires at a swinging lantern and hits a deckhand behind the man he aimed at. He cuts a runaway cart trace, ends a rabid dog, refuses a shot on a roof, wins a match against a visiting sergeant, and is ordered to fire on a crowd during the coal strike. This study follows what the steady hand asks of him, what the town demands of it, and what it costs him to hold still long after the rifle is back in its case.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-005-bruiser.jpg" alt="Cover of The Bruiser" loading="lazy">
+<span class="tw"><b>The Bruiser</b><span class="vol"> · Vol. 5</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Used as a Wall</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In the harbour town of Brackwater, the volunteer watch keeps one large man for the work that has to be stopped by standing still. Abel Gow joins in 1903 and becomes the watch&#x27;s doorway man after holding the North Quay steps against a crowd of three hundred in 1907. For twenty-six years he plants his feet in arches, on slips and at the watch house door while the town sends for him more often each year. He clears a bread line, puts a husband against a wall without asking a question, stands eleven nights during a coal strike and is beaten at last by twenty men. This study follows what a wall is asked to do, what it cannot ask in return, and what the standing costs the man inside the coat.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-006-rigger.jpg" alt="Cover of The Rigger" loading="lazy">
+<span class="tw"><b>The Rigger</b><span class="vol"> · Vol. 6</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Building the Way Through</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In the harbour city of Brackwater, the volunteer watch keeps one man whose work is to make a way through before anybody needs it. Elias Trewin is a fitter at the Harbour Works when he cuts four inches of iron from a graving dock gate by hand in a single night in October 1903. He joins the watch as its engineer and spends thirty years on the town&#x27;s doors, ladders, bridges, sluices, pumps and gates. He builds a hinged ladder for the lifeboat and a counterweight for a swing bridge, widens a boat house door and cuts a second dock gate to fit. He also leaves one brace out of a landing stage to save eleven days, and the eleven days it costs four years later stay with him longer than any of his repairs. This study follows what a town asks of the person who builds the way through, and why nobody thinks to thank a door for opening.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-007-surgeon.jpg" alt="Cover of The Surgeon" loading="lazy">
+<span class="tw"><b>The Surgeon</b><span class="vol"> · Vol. 7</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Working in the Blood</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">In the harbour town of Brackwater the volunteer watch keeps one woman whose trade is the worst hour of somebody else&#x27;s life. Maren Vellick is twenty-eight in March 1905 when a strand lets go in the ropewalk and a spinner&#x27;s hand is crushed against the jack rail, and she keeps the hand in ninety seconds of failing light with a boy holding the lantern. She holds the watch&#x27;s bag for twenty-nine years and is never given a title that matches the work: thirty-one pounds a year, no licence, no theatre, and every night call in the town. This study follows what a town asks of the person who is certain at two in the morning, what it pays her, and who pays instead. It ends in the same ropewalk, thirty years on, with a hand that would mend with a rag.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-008-signaller.jpg" alt="Cover of The Signaller" loading="lazy">
+<span class="tw"><b>The Signaller</b><span class="vol"> · Vol. 8</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Believed at Distance</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On the headland above Brackwater harbour stands a stone hut, a sixty-two-foot mast and a locker of flags, and in it a volunteer watch keeps one man whose trade is to be believed at a distance. Henry Semmens, called Hal, came to the station at eighteen in 1902 and held it alone from 1908 to 1938, hoisting the state of the bar to every vessel standing in from seaward and writing each message in a chained log book with the hour and the wind beside it. This study follows the squall of February 1909 and the brig that went on the rocks after his hoist, the lifeboat crew kept waiting two hours by a shutter board misread on the watch house steps, the night of snow in 1917 when his lamp brought a collier home and a boatman drowned, the wireless room he refused, the boy he trained to keep a rule that cost the boy his post, and the last ordinary hoist of October 1938.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-009-shipwright.jpg" alt="Cover of The Shipwright" loading="lazy">
+<span class="tw"><b>The Shipwright</b><span class="vol"> · Vol. 9</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Making the Thing That Leaves</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the shipwright, told through one working life at a small yard on the north quay at Brackwater. Abel Truscott was bound apprentice at fourteen with his parentage entered as none, and spent thirty-nine years building boats he was never meant to keep. The volume follows him from the saw pit and the pump to the loft floor, where a boat is drawn full size in red lead before any timber is bought, and then to the pilot cutter Perseverance, launched in 1891 and lost with four men in January 1901. She was found waterlogged and sound, with not a fastening started in her, and she outlived her crew by nine years before being broken up for her oak. The book is about the trade&#x27;s central difficulty: every good thing a shipwright makes is designed to go away from him, and the going away is the proof that it was made right.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-010-ropemaker.jpg" alt="Cover of The Ropemaker" loading="lazy">
+<span class="tw"><b>The Ropemaker</b><span class="vol"> · Vol. 10</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Strength Nobody Sees</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the ropemaker, told through one working life at the Long Shed on the East Quay at Brackwater. Silas Curnow was bound apprentice at fourteen in 1876 and spent thirty-five years in one building two hundred and ten yards long, laying the hawsers and cables that held the buoys, the dredgers and the watch house boat. The volume follows him from the hackle and the spinning frames to the laying machine, where the closing point must be kept still for four hours, and to the night of 19 December 1893, when a nine-inch cable he had passed in the dark parted at a splice under the service, a dredger went onto the Coal Staith wall and a lighterman drowned. The book is about a trade whose work is judged only when it fails, in a place the maker never stands.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-011-diver.jpg" alt="Cover of The Diver" loading="lazy">
+<span class="tw"><b>The Diver</b><span class="vol"> · Vol. 11</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Going Under</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A character study of the diver: the heavy dress and the air line, the cold, the search pattern on the bottom, and thirty years of a volunteer watch recovering what the harbour takes. One harbour, twelve divers, and the arithmetic of a working dive.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-012-pilot.jpg" alt="Cover of The Pilot" loading="lazy">
+<span class="tw"><b>The Pilot</b><span class="vol"> · Vol. 12</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Bringing Them Home</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A harbour town has a bar across its mouth, a northern spur of sand that moves in every gale, and a board of five men who meet when there is business. This study follows Ivy Tarrant, who holds the pilot&#x27;s licence over a working life of thirty years and conducts ships over that bar. The chapters take the work in the order the water takes it: the bar and the licence, the handover at the ladder, the lead in the tallow, the kedge carried out in a boat, the fog, the cargo that goes soft in the hold, and the second attempt six days later. Then the things the office produces without intending to: the log written before a thing goes wrong, the chair on the board that cannot go over a bar, the apprentice who learns the soundings and not the habit, and the morning after the gale when the spur has moved. The town is invented and the trade is not. Every figure in it is a figure a working pilot would have set down in his own hand.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-013-ferryman.jpg" alt="Cover of The Ferryman" loading="lazy">
+<span class="tw"><b>The Ferryman</b><span class="vol"> · Vol. 13</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Crossing Twice a Day</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A ferry is a promise made twice a day. This study follows Will Rennick, who kept the Brackwater crossing from 1871 to 1903, through the boat, the fare, the weather, the passengers and the flood, and then through the years when a bridge took the trade and the promise nobody needed kept. It is a study of work that connects rather than produces, and of what a district loses when it stops needing to be connected.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-014-custodian.jpg" alt="Cover of The Custodian" loading="lazy">
+<span class="tw"><b>The Custodian</b><span class="vol"> · Vol. 14</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Watching a Light</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Custodian is a study of a harbour light and the man who kept it. Hollis Prynne spent twenty-six years at the end of the mole in Brackwater, trimming four wicks at two in the morning, winding a clockwork, counting oil against a filed mark, and writing two-hourly entries in a book that belonged to the Harbour Board. The book was the only proof that he had been reliable, and he wrote it himself. This volume follows the work through the trim, the fog bell, the relief rota, the inspection and the arithmetic of a winter&#x27;s oil, and then through the eleven minutes in March 1892 when the light went out and the log says that it did not. It is a book about prevention, about why good work disappears in proportion to how well it is done, and about how a careful man comes to write a sentence he knows to be false.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-015-smith.jpg" alt="Cover of The Smith" loading="lazy">
+<span class="tw"><b>The Smith</b><span class="vol"> · Vol. 15</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Hand That Reads the Fire</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">For two hundred years there was a smithy at the head of Quay Street, and the last man to keep its fire was Silas Rennie, who came into it at fourteen and owned it from thirty-one. This study follows one forge through a working lifetime: the coke fire and the anvil, the order book, the repair that must hold, the boy who watched, and the coming of the machine. It then follows what the trade left behind when the fire was let out: a set of survey photographs in which the tools stand in a wordless arrangement, an anvil too heavy to move, a rack of tongs given to a technical college, and one Saturday when the old hearth was lit again and a boy of ten was told to hold the tongs.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-016-quarrier.jpg" alt="Cover of The Quarrier" loading="lazy">
+<span class="tw"><b>The Quarrier</b><span class="vol"> · Vol. 16</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Taking Stone From a Hill</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Hailes Hill stands a mile back from the harbour and gave stone to a town for a hundred and thirty-one years. This study follows one quarry from the first jumper hole of 1863 to the afternoon in September 1994 when the pump was switched off and the water came back. At the centre of it is Dan Vellacott, who came south from a quarry that had closed and stayed on the hill for thirty-six years, reading the note of a split through the palm of his hand. The chapters take the work in the order the trade takes it: the rock, the hole, the charge, the split, the tonnage, and the breakwater that the tonnage built. Then the things the trade produced without intending to: the dust and the X-ray van, the men who came and went, the water in the pit, the auction of the plant, and the plaque that names the company and the years and not one man who cut the stone. The hill is invented and the trade is not. Where a number appears, it is the sort of number a quarry manager wrote in a day book.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-017-heiress.jpg" alt="Cover of The Heiress" loading="lazy">
+<span class="tw"><b>The Heiress</b><span class="vol"> · Vol. 17</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Money That Arrives Before You</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A will read aloud in a solicitor&#x27;s office above a chandler&#x27;s shop, and a room deciding what a woman is before she has spoken. Adela Thorne inherits four collier brigs, a coal yard and fourteen thousand pounds in the March of 1878, and spends thirty years learning what the money does to every conversation she enters. This volume follows her through a draft she signs and a letter she does not soften, four hundred pounds given to a harbour watch for a boat that will be called out on a night she cannot choose, a board that votes her down, a cousin who writes asking for four thousand, nineteen days of a coal strike settled at a yard gate, a ship lost on the shelf, a house sold to keep a yard, and a trust deed that gives sixty-one men a veto she never had. It is a study of the pressure rather than of the person: money that answers before you can, and the cost of learning to hear the answer coming.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-018-herald.jpg" alt="Cover of The Herald" loading="lazy">
+<span class="tw"><b>The Herald</b><span class="vol"> · Vol. 18</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Speaking for Others</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A boy of sixteen reads the House&#x27;s water notice from the second step of the market cross in Carrow on the first Thursday of March 1879, and spends thirty years as the voice between a walled compound and a mill town. This volume follows Silas Penn through a strike read two ways, a stone in the dark, an error of four words repaid at three shillings and fivepence, a widow who gives the money back, a newspaper that takes the trade apart without meaning to, a bell with a crack in the rim, and one Tuesday afternoon in 1905 when he is told he is only a reader and says no. It is a study in speaking for others: what a community owes the mouth it agrees to hear, and what the mouth loses by being one.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-019-monarch.jpg" alt="Cover of The Monarch" loading="lazy">
+<span class="tw"><b>The Monarch</b><span class="vol"> · Vol. 19</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Inheriting Authority</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The watch house at Brackwater stands on the mole, and for sixty-one years the name beside its door was a Vasey. This study follows the fourth of them: Perrin Vasey, twenty-three when the board was repainted in his favour, fifty-three when he had the brush out to strike his own name through. In between he commanded sixty volunteers and the small authority a harbour grants whoever is awake at three in the morning. The volume works through the arithmetic of inherited authority: a dues book that subsidised the harbour for nineteen years, eleven paid berths and the favours they cost, a wreck that killed two men, a fire where a brigade captain told him to get off a roof, and a vote that failed by five to four and that he then turned into written procedure. It ends with a letter asking that his own post be opened to merit.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-020-oracle.jpg" alt="Cover of The Oracle" loading="lazy">
+<span class="tw"><b>The Oracle</b><span class="vol"> · Vol. 20</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Knowing Before the Bell</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-021-chameleon.jpg" alt="Cover of The Chameleon" loading="lazy">
+<span class="tw"><b>The Chameleon</b><span class="vol"> · Vol. 21</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Whatever the Room Needs</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ambrose Treen came to Brackwater in 1868 with a letter of introduction and no other qualification, and for twenty-five years he was the man the town sent for: at the funeral, at the christening, in the back room where the creditors met. He was a comfort to the bereaved, a steady arm to the frightened and a flat voice in a difficulty, and he was good at every room and belonged to none of them. This study follows him from the firm&#x27;s outer office to the room off the Coal Quay where he died at fifty-five, through the fourteen names in his memorandum book, the eleven pounds four shillings paid at the custom house in 1880, and the town that read the book as the record of a swindler because a record of occasions looks, on paper, like a record of frauds. It closes at the wall on the east end of the harbour, where the only monument is a bench.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-022-colossus.jpg" alt="Cover of The Colossus" loading="lazy">
+<span class="tw"><b>The Colossus</b><span class="vol"> · Vol. 22</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Body as a Public Building</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A capstan on a fitting-out quay, a crowd of two thousand, and a man lifted onto the drum so that he can be seen. This volume follows twenty-five years of Abel Rusk&#x27;s working life at a harbour yard, from the note a clerk wrote beside his rate in 1886 to the plate on the quay rail that does not carry his name. It is a study of a body treated as a public building: the launchings he was paid two shillings and sixpence to attend, the tonnage he carried, the wagers the town put on him, the knee he would not go down on in the third year, the certificate the company surgeon wrote, the boy hired to stand where he had stood, and the four books that add him up. The argument is economic rather than sentimental. A body that costs a yard less than any other hand has been consumed rather than employed, and the consumption is so quiet that the man himself enters it in his own book as four hundred and eleven crosses and no words.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-023-wraith.jpg" alt="Cover of The Wraith" loading="lazy">
+<span class="tw"><b>The Wraith</b><span class="vol"> · Vol. 23</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Man Nobody Can Place</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-024-attendant.jpg" alt="Cover of The Attendant" loading="lazy">
+<span class="tw"><b>The Attendant</b><span class="vol"> · Vol. 24</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Kept</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the attendant, told through one woman&#x27;s twenty-two years in a room above a chandler&#x27;s shop at Brackwater. Norah Kellick was taken in at seventeen in 1885 and kept the ledger, the counter and the man himself until his death in 1907, and the volume follows the arrangement from the inside: the knock at the door that is never for her, the errand she ran in 1894 because she was the one who could be asked, the fire of 1901 that produced a codicil, and the will that left her an annuity charged on a shop and not the room she asked for eleven times. It ends with the counter of her own, the charge at risk in 1928, and the four words on her death certificate that finally describe what she did rather than what she was.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-025-drunkard.jpg" alt="Cover of The Drunkard" loading="lazy">
+<span class="tw"><b>The Drunkard</b><span class="vol"> · Vol. 25</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Evening After</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A harbour watch runs on men who can be woken at any hour, and one of them is the best on the wall because nothing frightens him after ten at night. This study follows him across a working life: the room at ten, the chair in the pub, the morning he could not be found, the night he was needed most and was not sober, the dry month counted on a calendar, the lie the town preferred to believe, and the evening after, when the watch house has changed and the chair is empty.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-026-shirker.jpg" alt="Cover of The Shirker" loading="lazy">
+<span class="tw"><b>The Shirker</b><span class="vol"> · Vol. 26</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Work Not Done</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Garthmoor is a small town where the upland road crosses the salt marsh, and it governed itself by rota: the sea-wall watch, the clearing of the culvert, the bell at dusk, the hook and bucket at every gable, each turning among the households in its season and each written into a linen-bound book kept in the parish chest. This study follows the column the clerk ruled for the man who did not come: Abel Hesketh, placed at the marsh gate on the night of the great breach, tried and found not at fault, and then quietly passed over at every Michaelmas reading of the list. It reads the rota book&#x27;s names, fines, substitutes and margins, and asks what the town could record and what it could only remember.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-027-boaster.jpg" alt="Cover of The Boaster" loading="lazy">
+<span class="tw"><b>The Boaster</b><span class="vol"> · Vol. 27</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Loud Account</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Hender Bray went over the side eleven times and the day book says six. The figure he told in the Chain and Anchor said fourteen, then nineteen, then twenty-two, and every man in the room paid a shilling a quarter to hear it. Six, seven, nine, eleven, fourteen: the number moved one step at a time over five years, in a room where nobody had the log and everybody had the story, and it moved in a man who could still produce the true tally for anyone who arrived with a pencil instead of a pint. This is a study of the boaster, and of the difference between a man who invents and a man who enlarges. It follows a volunteer watch, four cupboards of records, one boat rated for six in a breaking sea, and a nineteen-year-old who asked for the bow pair because of a number. Nobody was killed. The bill came in over twenty-two years.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-028-turncoat.jpg" alt="Cover of The Turncoat" loading="lazy">
+<span class="tw"><b>The Turncoat</b><span class="vol"> · Vol. 28</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Loyalty That Moves</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-029-devotee.jpg" alt="Cover of The Devotee" loading="lazy">
+<span class="tw"><b>The Devotee</b><span class="vol"> · Vol. 29</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Certainty With a Torch</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the devotee: the man who is certain, and what his certainty costs the people who stand near him. Abel Sorrell clears an empty warehouse on the north quay in one night in 1889, and the town lets him. Over the next thirty years the same certainty takes a cooperage, refuses the one building that needed clearing, and ends in a fire, an inquest and a rate demand. Fourteen chapters, every figure derived on the page, every bill traced to the person who paid it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-030-gambler.jpg" alt="Cover of The Gambler" loading="lazy">
+<span class="tw"><b>The Gambler</b><span class="vol"> · Vol. 30</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Odds You Choose</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the gambler as a role: the clerk of a harbour volunteer watch who priced the harbour&#x27;s weather, arrivals and rescues for thirty years, held the watch&#x27;s money and its record in the same hand, and broke his own rule once on a night in March 1901.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-031-thug.jpg" alt="Cover of The Thug" loading="lazy">
+<span class="tw"><b>The Thug</b><span class="vol"> · Vol. 31</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Force for Hire</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">He was paid to be the last argument. In a harbour city where the watch kept the quay and the courts kept the office hours, there was a gap between them, and a man could be hired to stand in it. This volume follows Daniel Rusk across thirty years of that work, from a broken arm on the North Quay in 1880 to the job he refused in 1908, through the warnings that cost two pounds and the accounts settled with a word. It studies the craft rather than the violence: how a man reads another before he touches him, what a creditor is really buying, why good at the work is not the same as safe in it, and what the wages bought and did not buy. Fourteen chapters, a conclusion that states what the thirty years cost, and a glossary of the trade.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-032-ghost.jpg" alt="Cover of The Ghost" loading="lazy">
+<span class="tw"><b>The Ghost</b><span class="vol"> · Vol. 32</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Name Struck Out</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Ghost follows Silas Rennie, a Brackwater cooper certified drowned with the Ellen May in February 1894 and returned up the lower quay in November 1898 with his bundle on his shoulder and his name intact. Built from the harbour day-book, register of deaths, coroner&#x27;s depositions, the rule book and minutes of the Brackwater Mutual Burial and Assurance Society, the chapel roll and the town clerk&#x27;s out-letter book, the volume sets the struck-through entry 214 beside the two hundred and forty pounds paid to his widow and the wife, child and house that the law could not untangle. It closes on the red line through the register and the stone in the chapel yard that puts the names back under one date.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-033-challenger.jpg" alt="Cover of The Challenger" loading="lazy">
+<span class="tw"><b>The Challenger</b><span class="vol"> · Vol. 33</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Race With One Other</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the challenger, told through thirty years of a race between two ferry boats at Barrowmere. Martin Quaife strokes a twenty-two-foot skiff and Hedley Voss a thirteen-foot one, and from 1879 they row out to the same tarred barrel off the mole while a hundred and forty people on the stone decide that the distance between two stems is a fact about the men. The volume follows the arithmetic of that: eleven mornings a year in which the water does the work, a lane of slack along the mole that is known and not shared, one season in which the faster man wins by three quarters of a length so that the boats will look even, and a notebook of margins that gives the weather and the tide and the crew weights and never once gives a reason.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-034-understudy.jpg" alt="Cover of The Understudy" loading="lazy">
+<span class="tw"><b>The Understudy</b><span class="vol"> · Vol. 34</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Choosing Somebody Else&#x27;s Fight</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A yard at dawn in March 1889, a licence read over a friend&#x27;s shoulder, and four words said easily at half past five in the morning: I will come with you. This study follows Ewan Pascoe, boatbuilder&#x27;s son of Brackwater, through nine years as the second man in another man&#x27;s fight: four hundred and eleven signatures on a petition, a board room above the Custom House, eleven weeks on the North Wall in the frost, a case at the assizes forty-one miles away, eleven pounds four and sixpence of costs, a partnership at Treloar&#x27;s yard that went to another man, fifteen pounds lent in the March of 1893, and a letter of eleven lines written in October 1894. It is a study of the alliance that has no terms, no end date and no share of the blame, and it says plainly what nine years cost the man who never asked for anything.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-035-guide.jpg" alt="Cover of The Guide" loading="lazy">
+<span class="tw"><b>The Guide</b><span class="vol"> · Vol. 35</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Hand That Lets Go</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A four-inch hawser, wet through, a boy of fourteen with his weight going backwards on it, and an older man&#x27;s hand laid flat over both of the boy&#x27;s for a quarter of a second before the hand comes off. This study follows Tobias Marlow, pilot of Brackwater, for thirty-nine years on a hundred and forty yards of water: six transit marks and a seven-pound hand lead, a cutter held in six shares, a rota book, a brig put on the shingle at the inner elbow in fog in December 1893, an enquiry in a committee room with a fire in the grate, a licence suspended for six months, a printed chart with no name on it, a pension of eleven pounds a year, and a bell that was rung twice in eleven years. It is a study of the hand that lets go rather than of the channel it knows, and it says plainly what the thirty years cost and who paid.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-036-ward.jpg" alt="Cover of The Ward" loading="lazy">
+<span class="tw"><b>The Ward</b><span class="vol"> · Vol. 36</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Protected</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The Ward is a study of a girl who was protected and of what the protection cost. Tilda Marney was fourteen in the spring of 1872 when two men stood on a landing outside her door and bound her for nine years to a milliner on Cinder Lane, and every one of their reasons was sound. This volume follows the whole of the arrangement: the indenture and its clauses, the trade she learned and the prices she kept, the suitor she was not permitted to marry, the draft letter she wrote and never sent, the shop she bought with her father&#x27;s money and the lease next door she did not take, the fever year when she nursed the household that had raised her, and the afternoon at forty-three when she stood on another landing and asked a girl of fourteen what she wanted. It is a book about a kindness that worked, about why competence and authority are not the same thing, and about how long a lesson lasts after the danger that taught it has gone.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-037-stranger.jpg" alt="Cover of The Stranger" loading="lazy">
+<span class="tw"><b>The Stranger</b><span class="vol"> · Vol. 37</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Arriving Unknown</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of what a town does with a man it cannot place. Daniel Vane gets down at a railway halt in March 1889 with a case and a letter, and answers the only question Ellersby asks by claiming a family and a trade he does not have. The book follows the eleven years that answer holds: the ledger he keeps, the chapel that puts his name in its book, the shopkeeper who writes to Wisbech and keeps the reply under the twine, and the rate demand from another county that ends it. It sets out the arithmetic of a small town&#x27;s knowledge, who carries the risk of a version nobody checks, and what a place of eleven hundred people pays when the version comes apart.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-038-returner.jpg" alt="Cover of The Returner" loading="lazy">
+<span class="tw"><b>The Returner</b><span class="vol"> · Vol. 38</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Coming Back Different</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Corin Ainsley left Brackwater at nineteen, on the night the quay wall gave way at the head of the Lower Road, and came back nine years later at twenty-eight with a sea bag, a folding rule, a tide book and brass dividers. The town had already settled its account of that night: two men drowned, a culvert left unbuilt, and a young man who ran. This study follows him through the nine days in which he sets a paper on the harbour board&#x27;s table, corrects the hour of the wall&#x27;s fall from half past eleven to twenty to eleven, and finds that being right is not the same as being received. Built from the board&#x27;s minute book, the harbour watch ledger and a sister&#x27;s account books, it follows a man who returns with the one thing the town never asked for: evidence.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-039-dowager.jpg" alt="Cover of The Dowager" loading="lazy">
+<span class="tw"><b>The Dowager</b><span class="vol"> · Vol. 39</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Ledger of One Loss</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">On 8 March 1888 Ada Trant, of No. 4 Quillet Street, Brackwater, opened a ruled account book on her kitchen table and entered the cost of her husband&#x27;s funeral. Silas Trant, master of the ketch Clarinda, had gone overboard five days before with a pump that had failed twice; the inquest returned accidental drowning and no blame. Ada had in her tin a slip of paper that could have put the blame on the boat, and she chose to keep the boat&#x27;s name clean. This study follows the thirty years that followed: the burial club and its rules, the Dorcas shares, the surveyor&#x27;s report she copied without cutting a line, the register at the Custom House, the rents of five houses and a savings club of twenty-six women. The ledger was given to the Brackwater Free Library in 1919 with the slip still folded inside it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-040-veteran.jpg" alt="Cover of The Veteran" loading="lazy">
+<span class="tw"><b>The Veteran</b><span class="vol"> · Vol. 40</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Last Watch</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-041-lamplighter.jpg" alt="Cover of The Lamplighter" loading="lazy">
+<span class="tw"><b>The Lamplighter</b><span class="vol"> · Vol. 41</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Round Before Dawn</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A harbour keeps thirty-eight lamps and one man lights them. Elias Rennick took the round at Harrowport in 1871 at twenty-three and gave it up in 1902 at fifty-four, and in between he walked two miles and three hundred yards twice a night with a ladder on his shoulder and a can of oil in his hand. The lamps belonged to a volunteer watch that kept a book of the round, and the book is where this study gets its numbers: nine and a half pints a night, wicks trimmed every third night, and fourteen unexplained dashes in the margin of a winter when the oil ran short. This is an account of a trade that left nothing behind it, of the fog night that produced a horn and the fire that produced a line in the minutes, and of what a port owed the man who was its only witness between six in the evening and six in the morning.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-042-caulker.jpg" alt="Cover of The Caulker" loading="lazy">
+<span class="tw"><b>The Caulker</b><span class="vol"> · Vol. 42</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Keeping Water Out</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the caulker, told through one working life at the graveyard dock at Brackwater. Silas Penhale was bound at fourteen in 1876 to a repair trade that had no product to show: his work was a seam closed with tarred oakum and hot pitch, and its only proof was a hull that did not leak. The volume follows him from the picking of oakum out of condemned rope to the heaving down of a hull at low water, through the caulking mallet and the making iron, the pitch kettle, the piece rates in the dock&#x27;s book, and the deafness that the trade gave him by his forties. It ends where the trade ended, with riveted iron plate, welded steel and composition filler, and a man who spent his last ten years closing seams that nobody had asked him to open.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-043-netmaker.jpg" alt="Cover of The Netmaker" loading="lazy">
+<span class="tw"><b>The Netmaker</b><span class="vol"> · Vol. 43</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Holes That Are Kept</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A working harbour is held together by trades that fail quietly. The netmaker sits at a bench above the sail store with four needles, three mesh sticks and a score of pounds of tarred twine, and makes the thing that has to be full of holes to work. This study follows thirty-one years at that bench, from the drift nets of the 1870s to the trawl gear of the 1900s, through the mesh measured knot to knot, the bark that stains a hand for a week, the nine days a sixty-fathom net takes to make and the single night that ruins it. It is an account of maintenance as a form of seamanship, and of a man whose work is only ever visible when it has already failed.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-044-sailmaker.jpg" alt="Cover of The Sailmaker" loading="lazy">
+<span class="tw"><b>The Sailmaker</b><span class="vol"> · Vol. 44</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Cloth That Holds the Wind</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A sail is a machine made of cloth with no moving parts, and it is cut by eye. This study follows the sailmaker of the Lower Quay loft through thirty years of bolts, seams, ropings and reefs, from the chalked floor to the day the loft closed, and the harbour that stopped asking for new canvas.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-045-cooper.jpg" alt="Cover of The Cooper" loading="lazy">
+<span class="tw"><b>The Cooper</b><span class="vol"> · Vol. 45</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Staves That Must Not Slip</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">This study follows thirty years of one cooperage at the top of Quay Street in Brackwater, from the setting-up floor and the seasoned oak to the fire, the croze and the curved plane, and then to the steel drum that came up the hill on a dray. It records the eleven-year leak, the truss rings, the brewery orders that fell from six hundred butts to forty, the last twelve casks for the tap room, the hoops sold inland, and the key handed back on a Tuesday. The last two chapters follow the cooper into his years at the boatyard and the nineteen-year life of his final butt, whose marked head outlived the brewery and became a kitchen table forty miles away.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-046-stevedore.jpg" alt="Cover of The Stevedore" loading="lazy">
+<span class="tw"><b>The Stevedore</b><span class="vol"> · Vol. 46</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Weight Carried for Other People</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the man who takes the weight off the ship and puts it on the quay: the gang and its hook, the load line read before the first lift, the tally that decides who is paid, the bales that must not be cut and the sacks that must not be dropped, thirty years of piecework on the Brackwater quays, and the day the rope went and the weight came down.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-047-chandler.jpg" alt="Cover of The Chandler" loading="lazy">
+<span class="tw"><b>The Chandler</b><span class="vol"> · Vol. 47</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Shop That Keeps the Fleet at Sea</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A chandler&#x27;s counter on a harbour quay, and the standing inventory a fleet cannot sail without. Albert Rooke keeps a shop that opens before daylight and closes after dark: cordage and canvas, paint and plugs, oil and oakum, charts and clocks, biscuit and bolts, tallow candles and red lead primer. This volume follows thirty years of a working life spent turning a ship&#x27;s need into a written line in a ledger, a pound of nails weighed on a brass scale, a chain cut by the link, and the memory of which shackle went to which boat. It is a study of the pressure rather than the person: a shop held in the town as an argument against the sea&#x27;s indifference, and the cost of being the man who always has the thing in stock.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-048-engineer.jpg" alt="Cover of The Engineer" loading="lazy">
+<span class="tw"><b>The Engineer</b><span class="vol"> · Vol. 48</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Building the Way Through Before It Is Needed</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the engineer, told through one working life in the harbour city of Brackwater. Merrow Ainsley was apprenticed at fourteen to a yard that built culverts and small bridges, and spent thirty-one years on the harbour works: a tide gate, a retaining wall at the graveyard dock, a fire break in the ropewalk, a stair at the signal station, and a bridge over the fort road that was argued for ten years and used lightly for forty. The volume follows the trade from rule-of-thumb culverts and salt-soaked oak to the survey book and the board minute, through the night the quay wall gave way, the plan that was never built, and the report she refused to soften. It ends with the ordinary morning when the water goes where it was told to go and nobody looks up.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-049-tidewaiter.jpg" alt="Cover of The Tidewaiter" loading="lazy">
+<span class="tw"><b>The Tidewaiter</b><span class="vol"> · Vol. 49</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Cargo Nobody Admits To</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A customs tidewaiter boards a ship on the tide, stays aboard while her cargo is worked, and is paid for the waiting rather than the finding. Michael Rennie waits on the bar at Barrowmere for thirty-eight years, from 1868 to 1906, reading manifests, sounding ballast with a rod of ash, weighing casks against their declared tare, and sealing packages into the King&#x27;s warehouse. This volume follows the tide books, the pocket books and the sealing records that survived in a box in the reference library, and the long, unremarkable work of being present so that nothing should happen. It is a study of the invisible enforcement of a revenue, of the arithmetic that caught what the search missed, and of the cost of being the officer the port preferred to avoid.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/assembly-archetypes/avr-050-drayman.jpg" alt="Cover of The Drayman" loading="lazy">
+<span class="tw"><b>The Drayman</b><span class="vol"> · Vol. 50</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Last Mile Every Fortune Travels</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the last mile of every cargo, told through twenty-six years of one drayman&#x27;s round in the harbour town of Brackwater. Twelve doors, one hill, a horse, a sheet, a waybill and a rate book: the book sets out what the work actually required, why the last hundred yards cost more than the thousand miles before them, and why the men who did the stopping were paid only for the distance.</p>
+</div>
+</details>
+</section>
+<footer>PutraBooks — DRM-free e-books. <a href="/" style="color:var(--gold)">All titles</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mutant Archetypes — PutraBooks</title>
+<meta name="description" content="50 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Mutant Archetypes — PutraBooks">
+<meta property="og:description" content="50 volumes — one complete study per archetype. By Aiman Sterling.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://putrabooks.github.io/series/mutant-archetypes.html">
+<link rel="canonical" href="https://putrabooks.github.io/series/the-craft-archetypes.html">
+<style>
+:root{--bg:#0e0f13;--card:#171922;--ink:#e8e6e1;--mut:#9a97a0;--gold:#d4a94e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:20px 0;border-bottom:1px solid #23252f;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:1.3rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;text-decoration:none;font-weight:bold}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:.95rem;font-family:Helvetica,Arial,sans-serif}
+nav a:hover{color:var(--ink)}
+.hero{text-align:center;padding:70px 0 50px}
+.hero h1{font-size:2.6rem;font-weight:normal;letter-spacing:.02em}
+.hero h1 b{color:var(--gold);font-weight:normal}
+.hero p{color:var(--mut);max-width:620px;margin:18px auto 30px;font-size:1.05rem}
+.cta{display:inline-block;background:var(--gold);color:#141414;padding:14px 34px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-weight:bold;letter-spacing:.03em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;padding:36px 0}
+.book{text-align:center}
+.book img{width:100%;aspect-ratio:670/376;object-fit:cover;border-radius:6px;border:1px solid #23252f;display:block}
+.book a{display:block;text-decoration:none;color:var(--ink);font-size:.86rem;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+.book a:hover{color:var(--gold)}
+.book .p{color:var(--mut);font-size:.8rem}
+.imprints{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;padding:30px 0 60px}
+.card{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:28px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--gold)}
+.card h3{color:var(--gold);font-weight:normal;font-size:1.15rem;margin-bottom:10px}
+.card p{color:var(--mut);font-size:.92rem}
+.extras{padding:20px 0 60px}
+.extras h2,.shelf h2{font-weight:normal;font-size:1.6rem;color:var(--ink);border-bottom:1px solid #23252f;padding-bottom:12px;margin-bottom:8px}
+.xrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding-top:26px}
+.x{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:24px}
+.x h3{color:var(--gold);font-weight:normal;margin-bottom:8px}
+.x p{color:var(--mut);font-size:.9rem;margin-bottom:14px}
+.x a{color:var(--gold);text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.9rem}
+footer{border-top:1px solid #23252f;color:var(--mut);padding:30px 0 50px;font-size:.85rem;font-family:Helvetica,Arial,sans-serif;text-align:center}
+.count{color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;padding-bottom:8px}
+
+details{background:var(--card);border:1px solid #23252f;border-radius:10px;padding:0;margin-bottom:14px}
+details summary{cursor:pointer;padding:16px 20px;font-size:1.05rem;color:var(--ink);list-style:none;position:relative}
+details summary::-webkit-details-marker{display:none}
+details .inner{padding:0 20px 20px}
+details summary.hascv{display:flex;align-items:center;gap:16px}
+.cv{width:72px;height:108px;object-fit:cover;border-radius:4px;flex:0 0 auto;box-shadow:0 0 0 1px #23252f}
+.tw{display:inline-flex;flex-direction:column;gap:2px;font-size:1.02rem;line-height:1.25}
+.tw .vol{color:var(--mut);font-size:.85rem;font-weight:normal}
+.dsc{color:var(--mut);font-size:.95rem;margin:6px 0 12px}
+.toc{columns:2;column-gap:30px;margin:10px 0 16px;padding-left:18px}
+.toc li{color:var(--mut);font-size:.88rem;margin-bottom:3px;break-inside:avoid}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:8px 16px;border-radius:4px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.88rem;font-weight:bold}
+.btn-buy{background:var(--gold);color:#141414}
+.btn-sample{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+details.subsec{background:transparent;border:0;padding:0;margin:0}
+details.subsec summary{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;color:var(--ink);padding:16px 0 10px;border-bottom:1px solid #23252f;border-top:0}
+details.subsec .inner{padding:14px 0 4px}
+.cnt{color:var(--mut);font-size:.9rem}
+.subnav{margin:24px 0 8px}
+.subnav a{display:inline-block;background:var(--card);border:1px solid #23252f;border-radius:20px;padding:6px 16px;margin:4px 8px 4px 0;text-decoration:none;color:var(--mut);font-family:Helvetica,Arial,sans-serif;font-size:.85rem}
+@media(max-width:700px){.toc{columns:1}}
+a.bl,a.bl b{color:inherit;text-decoration:none}a.bl:hover b{text-decoration:underline}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="/">PutraBooks</a></header>
+<div class="hero" style="padding-bottom:20px">
+<h1>Mutant Archetypes</h1>
+<p>50 volumes — one complete study per archetype. By Aiman Sterling.</p>
+</div>
+<section class="shelf">
+<h2>Mutant Archetypes — 50 volumes</h2>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-001-convener.jpg" alt="Cover of The Convener" loading="lazy">
+<span class="tw"><b>The Convener</b><span class="vol"> · Vol. 1</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Weight of the Deciding Voice</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A walled compound on a hill above a mill town, and one woman who answers its door for thirty-two years. This volume follows Alma Cray from the frozen morning of 1889, when eleven people waited on one word from her, through a boy&#x27;s hand at an unguarded press, a night at the lower weir, a charter that made her errors public, and an offer of the bench at Marden that she refused in eleven lines. It is a study of the leader function rather than of any one woman: what it costs to be the deciding voice in a small place, why the room will do what she says even when she is wrong, and why the only change available at that position is one sentence said early, in front of the people who will pay.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-002-telepath.jpg" alt="Cover of The Telepath" loading="lazy">
+<span class="tw"><b>The Telepath</b><span class="vol"> · Vol. 2</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Knowing What Was Not Offered</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A woman sits with her back to a window for thirty-five years and hears what the room does not say. This volume follows Maud Tiller, clerk at a walled compound above the mill town of Marden, from a gate interview in 1884 to a blank line in the register in 1919: a friendship ended in four words over tea, a stone man moved off his wall on a theory, a boy sent to a reformatory for a fire he never lit, a girl of nineteen moved off the hill by a woman who could not have moved the man, and a paid post at the county asylum refused in three lines. It is a study of the reader rather than of any one reading: what it costs to know what was not offered, why telling the truth early is the wrong tool, and why the only correction available is a nine-word question asked about once every eight months.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-003-telekinetic.jpg" alt="Cover of The Telekinetic" loading="lazy">
+<span class="tw"><b>The Telekinetic</b><span class="vol"> · Vol. 3</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Force Held at a Distance</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A young storekeeper stands at the end of a refectory table with one hand open, and a china cup hangs in the air above the flags. This volume follows Jonas Fenn across thirty-three years at the walled compound above Marden, from the staff tea of 1889 to the last cup in 1919: a lobby door held shut on a girl who was not dangerous, a boy lifted off a roof without anyone climbing the ladder, a falling beam turned aside into another man, a shop in town he almost left for, and a glass of water raised to a dying friend&#x27;s lips from six feet away. It is a study of a gift that works from a distance and of the one lesson distance never teaches: what a hand on a shoulder is for, why a useful man can be kept at arm&#x27;s length for a lifetime, and why the only change he manages is one sack carried across the yard by hand.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-004-shapeshifter.jpg" alt="Cover of The Shapeshifter" loading="lazy">
+<span class="tw"><b>The Shapeshifter</b><span class="vol"> · Vol. 4</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Face That Is Not Yours</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A young housemaid comes up the lane from Marden wearing another woman&#x27;s face, and the gatekeeper lets her in with a nod. This volume follows Nessa Trow across thirty-two years at the walled compound above Marden, from that September afternoon in 1891 to the closing of the house in 1919: a face she keeps in a photograph, a dying mother comforted by a smooth cheek with no scar, a wedding at Marle where she stands as a dead woman, a travelling actress who shows her a mirror, the offer of a house and a name she cannot promise to keep, and the old woman at the gate who learns her daughter&#x27;s grave was real. It is a study of a gift that borrows trust and cannot hold it, and of the bill that falls on the people whose faces are worn.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-005-mender.jpg" alt="Cover of The Mender" loading="lazy">
+<span class="tw"><b>The Mender</b><span class="vol"> · Vol. 5</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Mending What Will Not Mend</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Tessa Bray comes up the lane from Marden in May 1885, fifteen years old, to work in the laundry of a walled compound above the mill town. On a hot August afternoon in 1890 a cooper&#x27;s son falls from the yard wall with a broken arm, and Tessa kneels on the flags in front of the town and knits the bone under her hands. That afternoon makes her the house healer and begins thirty-four years of kneeling with her sleeves rolled up: a fever ward she cannot touch, a mill hand who asks her to let him go, a mother&#x27;s growth, a girl whose saved leg is not a saved life, a visitor offering money for a miracle, and the war ward where the wounded outnumber her hands. This volume follows one working life from its founding scene to the closing of the house in 1919, and measures what a narrow gift can mend and what it cannot.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-006-speedster.jpg" alt="Cover of The Speedster" loading="lazy">
+<span class="tw"><b>The Speedster</b><span class="vol"> · Vol. 6</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Cost of Arriving First</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Amos Liddell runs a bill of lading from Cobb&#x27;s Mill to the railway at Marle and back in four minutes on a June afternoon in 1891, and the whole valley turns to look at him. He is twenty-two, a yard porter at the walled compound above Marden, and from that day the house sends him everywhere first: a half-made strike notice to the mill office in 1893, a jar of medicine to a fevered child in 1894, a love letter into a woman&#x27;s hand before she has taken off her coat, a bottle of quinine fetched six miles round a fallen wall in the dark. The telegraph and the railway catch up with him, his own knee tears under the miles, and the war turns him into the slow carrier of yellow envelopes up lanes where families learn to see him coming. This volume follows one working life from its founding scene to a locked gate in 1923 and measures what a narrow gift of speed buys and what it costs.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-007-berserker.jpg" alt="Cover of The Berserker" loading="lazy">
+<span class="tw"><b>The Berserker</b><span class="vol"> · Vol. 7</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Rage That Saves the Room</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Gideon Marsh is a wall hand at the compound above Marden, a slow-spoken man of twenty-seven, when a timber cart loses its brake on the hill lane and comes down at the gate in the dark. He holds the bar and the gate holds, and the valley learns what he is. When he is cornered, or someone near him is in danger, his strength rises past the ordinary and pain recedes; afterward he shakes, is sick and remembers nothing of the middle of the hour. He cannot aim it. In 1897 a mill hand with a message is struck down in the yard, and the same gift that saved a gate begins to send its bills: to a brother whose arm he broke, to a man in a cellar, to his own heart and hands. This volume follows one working life from 1868 to 1912 and measures what the rage buys and what it costs.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-008-seer.jpg" alt="Cover of The Seer" loading="lazy">
+<span class="tw"><b>The Seer</b><span class="vol"> · Vol. 8</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Knowing Before the Room Does</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Elias Corbin is a registry clerk of twenty-six at the compound above Marden when, on the morning of 11 March 1896, he writes a sentence that has no business being in a registry: that the boiler at the lower mill will go on the fourteenth and take the two men on the fire door. He blots it, puts the book back on the shelf and returns to the coal weights. Three days later the boiler goes. One man loses a hand and then his name, a boy of seventeen is killed, and the clerk who wrote it down three days early has said nothing at all. This volume follows one working life from 1870 to 1914 through eighteen years of sentences that arrive before the room is ready for them: a daybook ruled with columns for the hour and the weather, a sealed envelope that buys one conversation, an omnibus that was broken up before the warning was written, a flood that saves twelve houses and costs eleven men their winter, a laundress who tells people what to do instead of what will happen, and the daughter of the ruined fireman, who asks him not for an apology but for the truth. It measures what knowing early is worth when being believed cannot be arranged.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-009-steward.jpg" alt="Cover of The Steward" loading="lazy">
+<span class="tw"><b>The Steward</b><span class="vol"> · Vol. 9</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Hand That Must Let Go</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ambrose Killick is a writing master of thirty-two at the compound above Marden when, in the spring of 1884, he takes a boy into the corridor outside the registry and gives the whole of his method in nine words. He is not a schoolmaster and does not claim to be one; he is a man with a good italic and a long patience, hired for the letter books and given the class by accident, and by 1890 he has twenty-eight clerks at his table and the cleanest records in the county. Then a pupil rules an examination sheet in pencil, as he was taught to, and the county marks him down for defacing the form, and the master defends the rule in front of the registry instead of admitting that it was wrong on that sheet. Eighteen years follow: a boy who cannot be taught to write and does not need to be, a clerkship decided by three marks, a flood of pupils who need the master&#x27;s hours and never win the prize, two offers of a better life, and a woman who fills the ink wells every Monday for eleven years after she has been told the truth. This volume follows one working life from 1879 to 1929 and measures what a teacher is owed and what he can never collect.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-010-recruiter.jpg" alt="Cover of The Recruiter" loading="lazy">
+<span class="tw"><b>The Recruiter</b><span class="vol"> · Vol. 10</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Door Opened for Another</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Mattie Nancarrow is a clerk of twenty-five at the compound above Marden when she is sent out in 1889 to find people whose difference the house can use, and she spends thirty-six years on the roads between the wall and the coast. She carries a japanned deed box with a list in it, knocks with her hat on and takes it off before the second knock, counts to a hundred between attempts, and asks every candidate the same three questions. She is good at it: a laundry girl found at Marle in 1893 hears a roof before it falls and gets eleven people out of a shed at the mill. She is also the instrument by which a boy who feels water underground is taken out of a town that has stopped answering doors, made useful for three years, and then written out of the house in her own hand. This volume follows one working life from 1884 to 1930 and measures what a person who opens a door for somebody else owes to the person who walks through it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-011-warden.jpg" alt="Cover of The Warden" loading="lazy">
+<span class="tw"><b>The Warden</b><span class="vol"> · Vol. 11</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Keeping of Dangerous People</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Abel Thorne is a clerk of thirty-eight at the compound above Marden when he is made warden in February 1881, and the first thing he does with the authority is order a ledger of his own design: one page for every person inside the wall, with a wide column at the right for the date they go out. He keeps the keys in a drawer so that nobody has to look at them, reads a caller&#x27;s own words back to them until they say what they actually know, and builds the cleanest set of records in the county, and the better the records get the longer people stay. A cooper who went into the keeping room for twenty-one days comes out after forty-four and never speaks again. A young man is discharged on the correct date and drowns at a ford. In February 1901 the warden opens a sluice and saves forty-one people in Mill Row by putting four hundred pounds of barley under four feet of water, and in April 1901, away at the assizes, he lets an entry stand that he could have struck out in four words. This volume follows one working life from 1866 to 1929 and measures what a man owes to the people he is keeping.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-012-envoy.jpg" alt="Cover of The Envoy" loading="lazy">
+<span class="tw"><b>The Envoy</b><span class="vol"> · Vol. 12</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Words Between Two Fires</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Joel Nankivell is a solicitor&#x27;s clerk of twenty-six when he minutes a settlement in Exeter in November 1876 and notices that the table has been laid for five and that the fifth chair, at the end, stays empty for two hours: the person the paper is about is not a party to it. He spends the next forty-five years as the compound&#x27;s correspondent, drafting two hundred and eleven documents, and his skill is that he can see what each party actually wants and which want can be traded against which. In March 1879 he buys the compound&#x27;s water for a generation with a schedule naming three paupers, and one of them goes up the lane believing he was chosen. An inquiry in 1893 costs him the house&#x27;s privacy and caps it at forty persons. In 1907 he brings a man to the table and the settlement collapses. This volume follows one working life from 1866 to 1927 and measures the clause that was correctly drafted and had a person&#x27;s name in it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-013-soldier.jpg" alt="Cover of The Soldier" loading="lazy">
+<span class="tw"><b>The Soldier</b><span class="vol"> · Vol. 13</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Orders That Outlive Their Givers</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Eli Lanyon is a private of the 32nd Foot at eighteen when a colour-sergeant posts him at a hospital door at Dinapore and tells him to let nobody through, and he stands there five hours and a woman sits on the step, and her husband dies inside. He buys his discharge in 1871, takes the new post of night watchman at the compound above Marden in 1872, and holds it for forty-two years on fourteen shillings a week and a card of seven standing orders. In March 1879 a warden writes an emergency order on a slip of paper during a typhoid outbreak, and never repeals it, and eleven years later a man comes back late from his dying mother&#x27;s cottage and finds the north door locked. This volume follows one working life from 1859 to 1931 and measures what happens when an order outlives the man who gave it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-014-informant.jpg" alt="Cover of The Informant" loading="lazy">
+<span class="tw"><b>The Informant</b><span class="vol"> · Vol. 14</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Living Inside a Lie</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Godfrey Moyle is a reporter of thirty-two who goes into the casual ward of the house above Marden on a January night in 1877 under a false name, eats the broth and the bread, and writes three unsigned columns that rebuild the ward, raise the diet twice and get a matron dismissed. On the second night a mason called Abel Kneebone gives him half his bread and teaches him how to break stone. Six weeks later the second column puts a number on that man&#x27;s history, and Kneebone is convicted of a theft he did not commit on the strength of a newspaper description. This volume follows one working life from 1877 to 1924: eleven institutions, four names, thirty-one columns, a wife who was loved and not told, an inquiry, a corridor, and an unsigned letter. It is a study of the person who is trusted by the people he is describing, and of what that trust costs.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-015-defector.jpg" alt="Cover of The Defector" loading="lazy">
+<span class="tw"><b>The Defector</b><span class="vol"> · Vol. 15</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Loyalty That Splits</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-016-outsider.jpg" alt="Cover of The Outsider" loading="lazy">
+<span class="tw"><b>The Outsider</b><span class="vol"> · Vol. 16</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Room You Were Not Built For</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Ellen Bolitho is a schoolmistress of thirty-six in a Devon village who is asked to stand for the board of guardians in 1895 and sits on it for twenty-seven years. She enters a boardroom built in 1861 for eleven men, brings her own cushion because the chairs are three inches too low, declines a supper invitation in 1896 on three true grounds that nobody believes, and pays for it with the committee that governed the wards for a year and a quarter. This volume follows one working life from a poll of four hundred and three votes to a cupboard in a staff dining room in 1931: the diet raised twice, an infirmary built by trading away a chairmanship, eleven girls a year trained into service, and a girl of fifteen who was not saved in time.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-017-escapee.jpg" alt="Cover of The Escapee" loading="lazy">
+<span class="tw"><b>The Escapee</b><span class="vol"> · Vol. 17</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Life After the Wall</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-018-waif.jpg" alt="Cover of The Waif" loading="lazy">
+<span class="tw"><b>The Waif</b><span class="vol"> · Vol. 18</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Named by Strangers</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A foundling left in a mended ash basket on the steps of a Yorkshire orphan house in April 1869 is given a name by a clerk, four seconds&#x27; work that follows him for fifty-seven years. The name belongs to a tea merchant who paid fifty pounds for the place and never met him. This study follows the boy from the nursery at Bellwether Green to a joiner&#x27;s bench in Back Lane, through a marriage register that invents a father, a subscription paid back to the house for twenty years, and a February morning in 1913 when a firm&#x27;s solicitor asks for a birth certificate and there is none. It is a book about what a man owes an institution that named him, and what he can never prove about himself.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-019-relic.jpg" alt="Cover of The Relic" loading="lazy">
+<span class="tw"><b>The Relic</b><span class="vol"> · Vol. 19</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being the Last of Something</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the relic: Silas Ordway, the last iron moulder in Ashet, who poured one thousand four hundred and twelve street lamps and kept the last one in a case for fifteen years after the city stopped needing it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-020-forgotten.jpg" alt="Cover of The Forgotten" loading="lazy">
+<span class="tw"><b>The Forgotten</b><span class="vol"> · Vol. 20</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Erased and Remembering</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-021-prey.jpg" alt="Cover of The Prey" loading="lazy">
+<span class="tw"><b>The Prey</b><span class="vol"> · Vol. 21</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Hunted and Staying Kind</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-022-pursuer.jpg" alt="Cover of The Pursuer" loading="lazy">
+<span class="tw"><b>The Pursuer</b><span class="vol"> · Vol. 22</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Man Who Is Sent After</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Every compound keeps a man who is sent after the ones who leave. This study follows Abel Quist, the pursuer at Ashet from 1874 to 1905, through the print, the hire, the road and the name: how ground is read, how a strange town is worked, what happens when the wrong man is taken, and what the work costs a man who must be feared in order to ask his questions. It closes in the years when the railway and the telegraph made escape faster than walking, and the trade that remained was not the trade he had learned.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-023-refugee.jpg" alt="Cover of The Refugee" loading="lazy">
+<span class="tw"><b>The Refugee</b><span class="vol"> · Vol. 23</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Arriving With Nothing</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A man comes up a hill road in November 1898 with a cloth bundle holding three chisels, a horn comb, a tin spoon, a stub of chalk and a knife with a broken point. He is written into a register over a gate, his name misspelt and scraped out and written again, and given a bed in an attic, a place at the second table and work at a bench. This study follows thirty years inside a walled compound above a mill town: the day book that made his name a quantity of work, the card in a drawer that had to say continued every March, a winter when the coal ran out and the queue at the store taught him more than the register did, the letters home that stopped, and the second arrival at the gate in 1911, when he was the man they sent for. Twelve chapters on what a person who arrives with nothing is actually given, and what the giving costs him.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-024-prophet.jpg" alt="Cover of The Prophet" loading="lazy">
+<span class="tw"><b>The Prophet</b><span class="vol"> · Vol. 24</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Future Nobody Wants Told</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A walled compound above a mill town keeps two hundred and forty people and a steward&#x27;s locked drawer. This study follows the laundry hand who spent thirty-one years inside that wall saying what was about to happen: the boiler, the coal train, the stair, the wall. She was right two hundred and forty times and wrong six, and the compound punished her for the saying rather than the knowing, because the saying was the part it could see. The volume works through the arithmetic of prevention, in which a disaster avoided leaves nothing behind but a bill, and through the case that broke her, a cistern flushed on her word and called a lie because nothing happened. It ends with the mill&#x27;s closure, the eighteen months nobody took, and a mill ledger that outlasted the compound and settled the argument after she was dead.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-025-zealot.jpg" alt="Cover of The Zealot" loading="lazy">
+<span class="tw"><b>The Zealot</b><span class="vol"> · Vol. 25</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Certainty and Its Bill</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-026-questioner.jpg" alt="Cover of The Questioner" loading="lazy">
+<span class="tw"><b>The Questioner</b><span class="vol"> · Vol. 26</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Question That Keeps You Useful</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">One woman spends thirty years inside a walled compound asking whether its records are still true, and learns what the asking costs and what it keeps alive.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-027-martyr.jpg" alt="Cover of The Martyr" loading="lazy">
+<span class="tw"><b>The Martyr</b><span class="vol"> · Vol. 27</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Paying With Yourself</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-028-dove.jpg" alt="Cover of The Dove" loading="lazy">
+<span class="tw"><b>The Dove</b><span class="vol"> · Vol. 28</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Refusing the Obvious Weapon</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-029-guardian.jpg" alt="Cover of The Guardian" loading="lazy">
+<span class="tw"><b>The Guardian</b><span class="vol"> · Vol. 29</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Standing Between</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A gate at the end of a marsh road, an iron bell cracked at the rim, and a man who stands at the door with nothing in his hands but a lamp and a book. This volume follows Isaac Pellow, night porter at the Berrow Isolation Hospital from 1889 to 1911, through eighteen years of standing between a town and its fevers. It holds a crowd on the road in November 1893, a smallpox case left in a cart in the yard, a farmer sent eleven miles with his wife in labour, a boy shaken in the yard in February 1896 while the porter&#x27;s key lay on a shelf, a Board that finds the porter acted within the rules, a shut ward and a hand pump, and a last night walking a wall that will be sold for brick. It is a study of the position rather than the person: what a threshold promises, what it can deliver, and what it costs to learn the difference.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-030-anarchist.jpg" alt="Cover of The Anarchist" loading="lazy">
+<span class="tw"><b>The Anarchist</b><span class="vol"> · Vol. 30</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Breaking the Thing You Serve</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Corin Vale set type for eleven months in a northern city and printed nine leaflets that asked about a guard, a rent and a wage. In March 1890 six men carried his press down a stair in Prior&#x27;s Yard and a superintendent wrote a memorandum about the timing of the warrant. This study follows the file rather than the legend: a penny subscription with two columns, a rent book for eleven cottages in Skinner&#x27;s Row, a statement taken in December from a man the record declines to name, two days of shorthand at the assizes, and nine months of prison. What it finds is not a theorist but a trade turned against the institution that taught it, at a scale the city could not measure and so doubled. The Anarchist is the thirtieth volume of Mutant Archetypes, a series of character studies written in plain prose.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-031-remnant.jpg" alt="Cover of The Remnant" loading="lazy">
+<span class="tw"><b>The Remnant</b><span class="vol"> · Vol. 31</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in What Is Left Standing</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The laundress of a walled compound above a mill town gets out of a fire in the drying loft with a wet sheet over her head and burns her hands. The morning after, she walks the block with the steward and counts who is left: two hundred and eight, out of two hundred and fourteen. Six names go on a folded sheet of ruled paper, and the sheet goes into a shallow drawer with a brass handle. For the next thirty years Hester Bray keeps that count, at six o&#x27;clock, on the yard bell, and the compound decides she has a gift for coming through. The Remnant is a study of what surviving is worth to the people who were not there, of the arithmetic that balances when it should not, and of an office held long after the woman holding it could have set it down.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-032-emulator.jpg" alt="Cover of The Emulator" loading="lazy">
+<span class="tw"><b>The Emulator</b><span class="vol"> · Vol. 32</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Measured Against Another</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The second fitter in a walled compound&#x27;s pump house spends thirty years being measured against the man who taught him. Every April a water-board inspector runs both pumps on the same gauge tank, times them with a stopwatch whose bezel has been cracked since 1879, and a clerk writes two names in one column of a book with a green spine. Silas Renn is seventeen when he holds the priming can in 1884 and forty-seven when he hands it on. In between he is quicker than Ansel Pike and says nothing, keeps exact counts in his head, and lets a public measure stand in place of a standard of his own. The Emulator is a study of a working life spent inside a comparison nobody agreed to and nobody refused, and of the narrow door that stays shut.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-033-accomplice.jpg" alt="Cover of The Accomplice" loading="lazy">
+<span class="tw"><b>The Accomplice</b><span class="vol"> · Vol. 33</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Choosing Someone Else&#x27;s Fight</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A copyist of twenty-three in a walled charitable compound above the mill town of Ashet has one chance of her own: a letter from the Board of Guardians offering her a clerkship at forty pounds a year. On the morning she is to take it up she meets a laundress at the gate whose husband was killed at the mill, and who has a paper in her hand that she cannot read out. Hester Vellacott goes up the hill with her, and the letter stays folded in three in her pocket for thirty years. The Accomplice is a study of a working life spent choosing somebody else&#x27;s fight: the petitions in a japanned tin box, the rule book that does not answer, the salaried office declined in one sentence, and one letter of two hundred words written for herself that she never sends.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-034-mountebank.jpg" alt="Cover of The Mountebank" loading="lazy">
+<span class="tw"><b>The Mountebank</b><span class="vol"> · Vol. 34</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Joke That Opens a Door</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the mountebank: the figure who gets a door opened by making the person at it laugh, and who is paid in the ten minutes after the laugh. Volume 34 of the Mutant Archetypes series.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-035-tormentor.jpg" alt="Cover of The Tormentor" loading="lazy">
+<span class="tw"><b>The Tormentor</b><span class="vol"> · Vol. 35</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Force Without Authority</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-036-craven.jpg" alt="Cover of The Craven" loading="lazy">
+<span class="tw"><b>The Craven</b><span class="vol"> · Vol. 36</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Fear That Keeps You Alive</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-037-inheritor.jpg" alt="Cover of The Inheritor" loading="lazy">
+<span class="tw"><b>The Inheritor</b><span class="vol"> · Vol. 37</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Inheriting the Wrong Thing</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-038-angel.jpg" alt="Cover of The Angel" loading="lazy">
+<span class="tw"><b>The Angel</b><span class="vol"> · Vol. 38</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Seen as Better Than You Are</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">Clara Nunn carries a child down four steps out of a burning mill in May 1889 and a town decides she is an angel. This volume follows the twenty-three years she spends in the room that decision builds: an infirmary of four beds and then six, a shelf of eleven bottles of which four hold what the labels say, a subscription box that is not a fund, a medal bought with other people&#x27;s pennies, two newspaper columns that are wrong, and an inquest rider that is right. It is a study in being seen as better than you are, and in what a reputation costs the person whose face is on it, told in twelve chapters and one plain hand.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-039-deviser.jpg" alt="Cover of The Deviser" loading="lazy">
+<span class="tw"><b>The Deviser</b><span class="vol"> · Vol. 39</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Building the Way Out</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-040-beast.jpg" alt="Cover of The Beast" loading="lazy">
+<span class="tw"><b>The Beast</b><span class="vol"> · Vol. 40</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Body That Frightens the Room</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A walled compound above a mill town keeps a boiler house, eleven tons of coal a winter and two hundred and forty people. This study follows the stoker who filled its doorways for thirty years: six feet eleven, nineteen stone, a scar down one cheek, and a body that arrived in every room before he did. The compound made eleven small arrangements for him in his first week and never asked him another question. He carried coal, lifted the grate, freed the pump, stood in a cell corridor because a warden asked him to, and sat on a heap of coal for two hours and eleven minutes while a man came down off a rope. The volume works through the arithmetic of access, in which fairness and exclusion can be the same measurement, and through the slow discovery, at fifty-one, that he could have run the place if anyone had asked.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-041-counterpart.jpg" alt="Cover of The Counterpart" loading="lazy">
+<span class="tw"><b>The Counterpart</b><span class="vol"> · Vol. 41</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Someone&#x27;s Second Copy</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-042-attestor.jpg" alt="Cover of The Attestor" loading="lazy">
+<span class="tw"><b>The Attestor</b><span class="vol"> · Vol. 42</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Named by Strangers</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A foundling left in a mended ash basket on the steps of a Yorkshire orphan house in April 1869 is given a name by a clerk, four seconds&#x27; work that follows him for fifty-seven years. The name belongs to a tea merchant who paid fifty pounds for the place and never met him. This study follows the boy from the nursery at Bellwether Green to a joiner&#x27;s bench in Back Lane, through a marriage register that invents a father, a subscription paid back to the house for twenty years, and a February morning in 1913 when a firm&#x27;s solicitor asks for a birth certificate and there is none. It is a book about what a man owes an institution that named him, and what he can never prove about himself.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-043-mediator.jpg" alt="Cover of The Mediator" loading="lazy">
+<span class="tw"><b>The Mediator</b><span class="vol"> · Vol. 43</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Ground Both Sides Can Stand On</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of the mediator as an archetype: the person who builds a floor both sides can stand on, and what it costs to hold a room that has no power of its own.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-044-apprentice.jpg" alt="Cover of The Apprentice" loading="lazy">
+<span class="tw"><b>The Apprentice</b><span class="vol"> · Vol. 44</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in Being Someone Else&#x27;s Unfinished Work</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A boy of twelve is written into the yard book of Corrin Yard on 14 April 1884 and bound for seven years to a clockmaker who is building a tower clock for the market square of the mill town below. The clock is not finished. It will not be finished for another eighteen years, and by then the man who began it is dead and the boy who filed its brass is the only person alive who knows what it is doing. This study follows thirty years from that line in the book: the bench, the lathe turned by a leg, the tower whose bell shakes the floor, the committee that changed what it had bought, the widow who asked to be asked, and the winter the mill stopped. It is a book about being somebody&#x27;s unfinished work, and about the day a person stops being that and has to finish the thing himself. The cost is stated plainly, and it is not the thirty years.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-045-quartermaster.jpg" alt="Cover of The Quartermaster" loading="lazy">
+<span class="tw"><b>The Quartermaster</b><span class="vol"> · Vol. 45</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Ledger Behind the Wall</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A walled compound above a mill town keeps two hundred people alive on a monthly lorry, a cold store cut into rock and a ledger with five columns. This study follows the man who kept it for thirty years: the count he made on his first morning, the reserve he hid behind a water tank, the two-kilo weight that was wrong for eleven years, and the four hundred and eleven requisitions he refused with a reason written on the same day. It stays inside the building. There are no battles here, and no speeches from a platform. There is a form with five lines, a workshop that turns hours into matter, a warden who carries rope out and never says where it goes, and a handover conducted in a corridor with eleven keys on a ring. Twelve chapters on what exactness costs the person who practises it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-046-interpreter.jpg" alt="Cover of The Interpreter" loading="lazy">
+<span class="tw"><b>The Interpreter</b><span class="vol"> · Vol. 46</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Word Between Two Rooms</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of one working life inside a walled compound: the interpreter who stood between the registry&#x27;s language and the people it recorded, for thirty years, at the second Thursday hearings.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-047-registrar.jpg" alt="Cover of The Registrar" loading="lazy">
+<span class="tw"><b>The Registrar</b><span class="vol"> · Vol. 47</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Name That Decides the Door</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A walled compound above a mill town keeps its own register of who is inside the wall and under what name, and the town below keeps another. This study follows the man who held the pen for thirty years: the first entry he wrote on a Tuesday morning, the two hundred and nineteen names he struck out, the card index he built in his nineteenth year and never trusted, and the one change that would have made the book truer than he could bear it to be. It stays inside the building and the yard. There are no battles here, and no speeches from a platform. There is a locked ledger under a river cobble, a hatch in the wall, a card in a coat pocket with a list of nails on it, and a handover conducted at a desk with the shutters open. Twelve chapters on what exactness costs the person who practises it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-048-surveyor.jpg" alt="Cover of The Surveyor" loading="lazy">
+<span class="tw"><b>The Surveyor</b><span class="vol"> · Vol. 48</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Line That Decides Who Is Inside</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A walled yard stands on a shelf of rock above the mill town of Ashet, and its boundary is not a fact of the ground but a decision taken with a chain. This study follows Elias Vane, the surveyor who ran that line for thirty years, from the cold morning of March 1884 when he set his level inside the gate and drove the first red-ragged stake, to the November afternoon in 1914 when he carried the chain case out through the same gate. His kit is small: a brass-bound chain, a level by Gurney and Small of London with a cracked bubble glass, a linen-backed plan folded in four, boundary stones chiselled with an S. His assistant is Ned Corfe, nineteen at the start, who learns to read the mark rather than the man. Across twelve chapters the volume holds a house the line puts outside, an old plan that no longer fits the ground, a spring that will not hold a stone, a boundary won at a cost, and an offer to redraw the line that the surveyor refuses. It stays close to the work and says plainly what certainty costs the person who makes it.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-049-archivist.jpg" alt="Cover of The Archivist" loading="lazy">
+<span class="tw"><b>The Archivist</b><span class="vol"> · Vol. 49</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Memory a House Refuses to Lose</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">The record room at the House above Marden held one hundred and forty-one volumes, four hundred and six marginal notes in red and pencil, an index that stopped at the letter M, and a stub where a page was cut out. This volume follows the clerk who kept those books from 1861 to 1901: what a register can say about a person, what it refuses to say, how a fire forced the habit of marking every repair, and why a house that records its own procedure completely can be silent about the people inside it. It ends with the case against reading an institution&#x27;s paperwork as testimony, and names the sources that can answer the question a reader actually has.</p>
+</div>
+</details>
+<details>
+<summary class="hascv">
+<img class="cv" src="/covers/mutant-archetypes/xma-050-locksmith.jpg" alt="Cover of The Locksmith" loading="lazy">
+<span class="tw"><b>The Locksmith</b><span class="vol"> · Vol. 50</span></span>
+</summary>
+<div class="inner">
+<p class="dsc">A Study in the Doors That Decide Who Belongs</p>
+<p class="dsc" style="color:var(--ink);font-size:.88rem">A study of one working life inside a walled compound: the locksmith who cut the keys, changed the cylinders and kept the register of doors for thirty years, and who learned that a lock is never a question about metal but a decision about people.</p>
+</div>
+</details>
+</section>
+<footer>PutraBooks — DRM-free e-books. <a href="/" style="color:var(--gold)">All titles</a></footer>
+</div>
+</body>
+</html>
