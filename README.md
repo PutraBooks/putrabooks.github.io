@@ -67,7 +67,7 @@ the fulfillment runbook `Documents/carousell-order-fulfillment.md`).
 | The Nurone | 164 |
 | The Sky and History | 157 |
 | The Solar System and Earth | 141 |
-| The Archetype Series | 133 |
+| The Archetype Series | 134 |
 | The Dark Mysteries (relisted) | 50 |
 | Building Infrastructure of Tomorrow | 48 |
 | Building of Tomorrow | 40 |
