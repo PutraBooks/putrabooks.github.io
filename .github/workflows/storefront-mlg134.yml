@@ -1,0 +1,38 @@
+name: storefront-mlg134
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch assets and apply script
+        run: |
+          set -euo pipefail
+          UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'
+          get() {
+            land="$1"; out="$2"; want="$3"
+            page=$(curl -fsSL -A "$UA" "$land")
+            dl=$(printf '%s' "$page" | grep -o 'https://tmpfiles.org/dl/[^"]*' | head -1)
+            test -n "$dl"
+            curl -fsSL -A "$UA" -e "$land" -o "$out" "$dl"
+            echo "$want  $out" | sha256sum -c -
+          }
+          get https://tmpfiles.org/wOekeQ5xJkuM/the-blunt-truth-teller.jpg covers/the-archetype-series/the-blunt-truth-teller.jpg e3230385da0a19c741fedc025659197d6c580bd855b65f28215482e95b28203a
+          get https://tmpfiles.org/wheLee5qJMQM/the-blunt-truth-teller-sample-qr.png samples/the-archetype-series/the-blunt-truth-teller-sample-qr.png 08ec7daed113a9a5577e651dcbae6c744fc8dd97f759ac034ad2867e497a2b81
+          get https://tmpfiles.org/wveWeY5vJWFl/the-blunt-truth-teller-sample.pdf samples/the-archetype-series/the-blunt-truth-teller-sample.pdf c3dfc29811b9ea30fb19aef468d26c9b23797b90de753cc75eae411333c44d6b
+          get https://tmpfiles.org/woeQeI5D1I60/apply_all.zip /tmp/apply_all.zip 3d2fe6ede7d6ece9606a88f1d8574ccf41edb588cef1fec33fc1e94b03d37b19
+          python3 -c "import zipfile; zipfile.ZipFile('/tmp/apply_all.zip').extract('apply_all.py','/tmp')"
+      - name: Apply storefront changes
+        run: python3 /tmp/apply_all.py
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Add MLG-134 The Blunt Truth-Teller cover, sample PDF, QR and book page"
+          git push
